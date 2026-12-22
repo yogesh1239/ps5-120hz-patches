@@ -1,5 +1,7 @@
 # Silent Hill f: 120 fps (PS5)
 
+**Tested on a PS5 Pro, firmware 14.00.**
+
 Silent Hill f already contains Unreal Engine's 120 Hz support, switched off. This patch switches it on. It adds no code and changes 18 bytes of the game program, plus one setting.
 
 ## Requirements
