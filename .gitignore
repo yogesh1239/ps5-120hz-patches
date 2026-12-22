@@ -1,0 +1,13 @@
+# game files and build output never belong in this repo
+eboot.bin
+*.esbak
+*.pkg
+*.prx
+*.sprx
+*.pak
+*.ucas
+*.utoc
+param.json
+out/
+staging/
+__pycache__/
