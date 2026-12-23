@@ -5,6 +5,7 @@ Small patches that let games on a jailbroken PS5 run at 120 Hz. Reaching 120 fps
 | Game | Version | What it does | Status |
 |-|-|-|-|
 | [Silent Hill f](silent-hill-f/) (PPSA21159) | 01.003.000 | 120 Hz output, frame rate unlocked up to 120 fps | Tested on PS5 Pro, firmware 14.00 |
+| [Lost Soul Aside](lost-soul-aside/) (PPSA26358) | 01.102.000 | 120 Hz output, frame rate unlocked up to 120 fps | Tested on PS5 Pro, firmware 14.00 |
 
 ## Disclaimer
 
