@@ -7,6 +7,15 @@ Small patches that let games on a jailbroken PS5 run at 120 Hz. Reaching 120 fps
 | [Silent Hill f](silent-hill-f/) (PPSA21159) | 01.003.000 | 120 Hz output, frame rate unlocked up to 120 fps | Tested on PS5 Pro, firmware 14.00 |
 | [Lost Soul Aside](lost-soul-aside/) (PPSA26358) | 01.102.000 | 120 Hz output, frame rate unlocked up to 120 fps | Tested on PS5 Pro, firmware 14.00 |
 | [Scarlet Nexus](scarlet-nexus/) (PPSA02174) | 01.008.000 | Requests 120 Hz output and adjusts frame timing for up to 120 fps | Tested on PS5 as a package |
+| [Granblue Fantasy: Relink](granblue-fantasy-relink/) (PPSA06955) | 02.000.006 | 120 Hz output, frame rate limit raised to 120 fps | Tested on PS5 Pro, firmware 14.00, about 90 fps |
+| [Oblivion Remastered](oblivion-remastered/) (PPSA21203) | 01.512.105 | Stutter fixes, optional 120 Hz | Unfinished, only partly tested |
+
+PS4 games on a PS5 Pro, as memory patches for Illusion Patch Manager:
+
+| Game | Version | What it does | Status |
+|-|-|-|-|
+| [Bloodborne](bloodborne/) (CUSA03173) | 01.09 | 1440p, 90 fps limit, 120 Hz with VRR | Tested on PS5 Pro, firmware 14.00 |
+| [The Last Guardian](the-last-guardian/) (CUSA03745) | 01.03 | 1440p or 4K, unlocked frame rate, 120 Hz with VRR | First part of the game tested on PS5 Pro, firmware 14.00 |
 
 ## Disclaimer
 
@@ -14,4 +23,6 @@ Unofficial, and not connected to Sony or any game publisher. For games you own. 
 
 ## License
 
-[MIT](LICENSE), by [yogesh1239](https://github.com/yogesh1239).
+[MIT](LICENSE), by [yogesh1239](https://github.com/yogesh1239), for the scripts and texts.
+
+The two XML files for the PS4 games also hold patches by other authors. They are named in each entry and in the README of the game. Their own licenses apply, for example GPL-3.0 for NeoEnabler.

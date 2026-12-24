@@ -1,0 +1,1630 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+    <TitleID>
+        <ID>CUSA00900</ID>
+        <ID>CUSA00207</ID>
+        <ID>CUSA03173</ID>
+        <ID>CUSA00208</ID>
+        <ID>CUSA01363</ID>
+        <ID>CUSA03014</ID>
+        <ID>CUSA03023</ID>
+    </TitleID>
+    <Metadata Title="Bloodborne" Name="60 FPS++ with speed fixes" Note="ONLY ONE FRAME-RATE PATCH may be on. RECOMMENDED. Kyo's newest version (2026-10-28). It already holds the sprint, animation, enemy AI, grass and camera speed fixes. Do not add the three speed fixes below. Needs no vblank setting at 60 FPS." Author="Kyo" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x00A3FC3F" Value="8988883C" />
+            <Line Type="bytes" Address="0x00F383CA" Value="8988883C" />
+            <Line Type="bytes" Address="0x012B5458" Value="8988883C" />
+            <Line Type="bytes" Address="0x012B55B6" Value="8988883C" />
+            <Line Type="bytes" Address="0x013734F3" Value="8988883C" />
+            <Line Type="bytes" Address="0x013EF51C" Value="00007042" />
+            <Line Type="bytes" Address="0x013EF6EC" Value="00007042" />
+            <Line Type="bytes" Address="0x016EFE5C" Value="8988883C" />
+            <Line Type="bytes" Address="0x01972A80" Value="8988883C" />
+            <Line Type="bytes" Address="0x01AB67EF" Value="00007042" />
+            <Line Type="bytes" Address="0x01C0CA9A" Value="8988883C" />
+            <Line Type="bytes" Address="0x01DAA65E" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EA4003" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EA40A0" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EA4146" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EA49CE" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EA4BDA" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EA5248" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EA5476" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EA552D" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EA57C0" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EA5AC5" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EA6015" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EA6045" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EA6275" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EA62A5" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EA632F" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EB540B" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EB54DC" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EB90AA" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EB9117" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EBB111" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EBF0D3" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EC3F69" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EC3F9A" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EC3FD8" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EC4009" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EC404E" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EC40A4" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EC40E0" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EC4136" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EC4167" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EC41A5" Value="8988883C" />
+            <Line Type="bytes" Address="0x01EC41DC" Value="8988883C" />
+            <Line Type="bytes" Address="0x01F032F2" Value="8988883C" />
+            <Line Type="bytes" Address="0x01F03762" Value="8988883C" />
+            <Line Type="bytes" Address="0x01F6AA32" Value="8988883C" />
+            <Line Type="bytes" Address="0x01F96D9A" Value="8988883C" />
+            <Line Type="bytes" Address="0x0200D8E2" Value="8988883C" />
+            <Line Type="bytes" Address="0x0200E142" Value="8988883C" />
+            <Line Type="bytes" Address="0x0200E2D4" Value="8988883C" />
+            <Line Type="bytes" Address="0x0200FA52" Value="8988883C" />
+            <Line Type="bytes" Address="0x020119D2" Value="8988883C" />
+            <Line Type="bytes" Address="0x02012652" Value="8988883C" />
+            <Line Type="bytes" Address="0x020127CC" Value="8988883C" />
+            <Line Type="bytes" Address="0x02012932" Value="8988883C" />
+            <Line Type="bytes" Address="0x02012AC4" Value="8988883C" />
+            <Line Type="bytes" Address="0x02012C32" Value="8988883C" />
+            <Line Type="bytes" Address="0x0203ACB7" Value="00007042" />
+            <Line Type="bytes" Address="0x023DD026" Value="00007042" />
+            <Line Type="bytes" Address="0x023DEDE6" Value="00007042" />
+            <Line Type="bytes" Address="0x02418E39" Value="8988883C" />
+            <Line Type="bytes" Address="0x02418F38" Value="8988883C" />
+            <Line Type="bytes" Address="0x0243460C" Value="8988883C" />
+            <Line Type="bytes" Address="0x025DF519" Value="8988083C" />
+            <Line Type="bytes" Address="0x04BEFDCC" Value="8988883C" />
+            <Line Type="bytes" Address="0x04C9F358" Value="00007042" />
+            <Line Type="bytes" Address="0x04CAD65C" Value="8988883C" />
+            <Line Type="bytes" Address="0x04CAD660" Value="8988883C" />
+            <Line Type="bytes" Address="0x04CAD664" Value="8988883C" />
+            <Line Type="bytes" Address="0x04CCC3F4" Value="8988883C" />
+            <Line Type="bytes" Address="0x04CF6420" Value="CDCC4C3D" />
+            <Line Type="bytes" Address="0x04CF6424" Value="CDCC4C3D" />
+            <Line Type="bytes" Address="0x04CF6428" Value="CDCC4C3D" />
+            <Line Type="bytes" Address="0x04CF642C" Value="CDCC4C3D" />
+            <Line Type="bytes" Address="0x04D2577C" Value="8988883C" />
+            <Line Type="bytes" Address="0x04D265FC" Value="8988883C" />
+            <Line Type="bytes" Address="0x04D26618" Value="8988883C" />
+            <Line Type="bytes" Address="0x04D27554" Value="8988883C" />
+            <Line Type="bytes" Address="0x04D275F4" Value="8988883C" />
+            <Line Type="bytes" Address="0x04D27C4C" Value="8988883C" />
+            <Line Type="bytes" Address="0x04D28E98" Value="8988883C" />
+            <Line Type="bytes" Address="0x04D29170" Value="8988883C" />
+            <Line Type="bytes" Address="0x04D29B80" Value="8988883C" />
+            <Line Type="bytes" Address="0x04D29E74" Value="8988883C" />
+            <Line Type="bytes" Address="0x0192C405" Value="14000000" />
+            <Line Type="bytes" Address="0x01929676" Value="0A000000" />
+            <Line Type="bytes" Address="0x025629F1" Value="74400000" />
+            <Line Type="bytes" Address="0x04B33C51" Value="3136363636" />
+            <Line Type="bytes" Address="0x00B6E67A" Value="BB01000000909090909090" />
+            <Line Type="bytes" Address="0x00B6FBD4" Value="047DF603" />
+            <Line Type="bytes" Address="0x00EB9F11" Value="F3098A04" />
+            <Line Type="bytes" Address="0x00FBC40F" Value="EB" />
+            <Line Type="bytes" Address="0x01444947" Value="BD5F3104" />
+            <Line Type="bytes" Address="0x01BF9D2A" Value="DA0BB6" />
+            <Line Type="bytes" Address="0x01C0F64B" Value="B9B2B4" />
+            <Line Type="bytes" Address="0x01CBC4FB" Value="09E4A9" />
+            <Line Type="bytes" Address="0x01CBC511" Value="F3E3A9" />
+            <Line Type="bytes" Address="0x021BC184" Value="70437803488B3FC5FA59876402000090909090909090909090E96E0100" />
+            <Line Type="bytes" Address="0x021BC308" Value="E974FEFFFF909090" />
+            <Line Type="bytes" Address="0x02418E3D" Value="F30F108364020000F30F5F4318F30F5D0512D59002F30F1145C8F30F1105A91A3403488D05AA7652039090909090" />
+            <Line Type="bytes" Address="0x0267784F" Value="B5300E03" />
+            <Line Type="bytes" Address="0x02677896" Value="6E300E03" />
+            <Line Type="bytes" Address="0x02713DB1" Value="536B0403" />
+            <Line Type="bytes" Address="0x02713DBB" Value="496B0403" />
+            <Line Type="bytes" Address="0x02715D75" Value="8F4B0403" />
+            <Line Type="bytes" Address="0x03ABC208" Value="01" />
+            <Line Type="bytes" Address="0x03ABC42D" Value="EB" />
+            <Line Type="bytes" Address="0x03ABC459" Value="14" />
+            <Line Type="bytes" Address="0x03ABC67E" Value="EB" />
+            <Line Type="bytes" Address="0x03ABC6AA" Value="C8" />
+            <Line Type="bytes" Address="0x03ABC8CF" Value="EB" />
+            <Line Type="bytes" Address="0x03ABC8FB" Value="C8" />
+            <Line Type="bytes" Address="0x03ABCB20" Value="EB" />
+            <Line Type="bytes" Address="0x047DF586" Value="803E" />
+            <Line Type="bytes" Address="0x0575A908" Value="8988883C" />
+            <Line Type="bytes" Address="0x016A4416" Value="C5FA5805EA640B04" />
+            <Line Type="bytes" Address="0x01915FAB" Value="C5FA10055549E403" />
+            <Line Type="bytes" Address="0x01916030" Value="C5FA1005D048E403" />
+            <Line Type="bytes" Address="0x01915F65" Value="488B7B20C5FA2AC9C5F2590DEF034103C5FA10058B49E40331C9F680E1010000040F94C14C89F64C89FA5890" />
+            <Line Type="bytes" Address="0x0222BCBF" Value="488D0D7A404C0348898D40FEFFFF8B0D35EC5203898D48FEFFFF6690" />
+            <Line Type="bytes" Address="0x01BF9B69" Value="8B05990DB6038945B8660F1F440000" />
+            <Line Type="bytes" Address="0x027149EA" Value="C57A10357E546102" />
+            <Line Type="bytes" Address="0x02714B26" Value="448B8548FEFFFFC4412857D2803DC0C22203007508C5796F9590FEFFFF" />
+            <Line Type="bytes" Address="0x02434806" Value="48635108" />
+            <Line Type="bytes" Address="0x024347F3" Value="8B11" />
+            <Line Type="bytes" Address="0x024348A2" Value="EB3D" />
+            <Line Type="bytes" Address="0x024348F0" Value="EB08" />
+            <Line Type="bytes" Address="0x02434907" Value="EB08" />
+            <Line Type="bytes" Address="0x0243491A" Value="EB21" />
+            <Line Type="bytes" Address="0x0243494E" Value="EB0C" />
+            <Line Type="bytes" Address="0x02434D98" Value="9090" />
+            <Line Type="bytes" Address="0x0243480F" Value="41C744241001000000" />
+            <Line Type="bytes" Address="0x02434820" Value="41C744241001000000" />
+            <Line Type="bytes" Address="0x02434831" Value="41C744241001000000" />
+            <Line Type="bytes" Address="0x0243484B" Value="41C744241001000000" />
+            <Line Type="bytes" Address="0x0243486F" Value="41C744241001000000" />
+            <Line Type="bytes" Address="0x024348A4" Value="41C744241001000000" />
+            <Line Type="bytes" Address="0x02434818" Value="41C644241401" />
+            <Line Type="bytes" Address="0x02434829" Value="41C644241401" />
+            <Line Type="bytes" Address="0x0243483A" Value="41C644241401" />
+            <Line Type="bytes" Address="0x02434854" Value="41C644241401" />
+            <Line Type="bytes" Address="0x02434878" Value="41C644241401" />
+            <Line Type="bytes" Address="0x024348AD" Value="41C644241401" />
+            <Line Type="bytes" Address="0x02434840" Value="41C74424188988883C" />
+            <Line Type="bytes" Address="0x0243485A" Value="41C74424188988883C" />
+            <Line Type="bytes" Address="0x0243487E" Value="41C74424188988883C" />
+            <Line Type="bytes" Address="0x024348B3" Value="41C74424188988883C" />
+            <Line Type="bytes" Address="0x024349D5" Value="448B3B" />
+            <Line Type="bytes" Address="0x02434863" Value="48B90000000000000000" />
+            <Line Type="bytes" Address="0x02434887" Value="48B90000000000000000" />
+            <Line Type="bytes" Address="0x0243565E" Value="41C7460C02000000" />
+            <Line Type="bytes" Address="0x0575A920" Value="A2EC9B0500000000" />
+            <Line Type="bytes" Address="0x0575A930" Value="72EC9B0500000000" />
+            <Line Type="bytes" Address="0x02483EC1" Value="C390909090" />
+            <Line Type="bytes" Address="0x02C0118A" Value="EB4E" />
+            <Line Type="bytes" Address="0x02C011EB" Value="EB4A" />
+            <Line Type="bytes" Address="0x02C012CA" Value="EB56" />
+            <Line Type="bytes" Address="0x02434FA8" Value="89F8FFFF" />
+            <Line Type="bytes" Address="0x02434FAC" Value="89F8FFFF" />
+            <Line Type="bytes" Address="0x02434FB0" Value="89F8FFFF" />
+            <Line Type="bytes" Address="0x02434FB4" Value="89F8FFFF" />
+            <Line Type="bytes" Address="0x02434FB8" Value="89F8FFFF" />
+            <Line Type="bytes" Address="0x05491000" Value="0000803F0000803F0000803F0000803FFFFF7F00FFFF7F00FFFF7F00FFFF7F000000803F0000803F0000803F0000803F7F0000007F0000007F0000007F000000F304B53FF304B53FF304B53FF304B53F0000003F0000003F0000003F0000003F398EE33D398EE33D398EE33D398EE33D2549123E2549123E2549123E2549123ECDCC4C3ECDCC4C3ECDCC4C3ECDCC4C3EABAAAA3EABAAAA3EABAAAA3EABAAAA3E3BAA38403BAA38403BAA38403BAA38400000F0410000F0410000F0410000F0410000FCC20000FCC20000FCC20000FCC21872313F1872313F1872313F1872313F010D5039010D5039010D5039010D5039610BB63A610BB63A610BB63A610BB63A8988083C8988083C8988083C8988083CABAA2A3DABAA2A3DABAA2A3DABAA2A3DABAA2A3EABAA2A3EABAA2A3EABAA2A3E0000003F0000003F0000003F0000003F8988883C8988883C8988883C8988883C0000704200007042000070420000704200007A4400007A4400007A4400007A44000070420000704200007042000070428988883C8988883C8988883C8988883C00000040000000400000004000000040BD378635BD378635BD378635BD378635" />
+            <Line Type="bytes" Address="0x05491200" Value="488D6424C0C5F8110C24C5F811542410C5F8115C2420C5F811642430C5F172D017C5F1FA0D07FEFFFFC5F9DB15DFFDFFFFC5E9EB15E7FDFFFFC5E8C21DFEFDFFFF0EC5E8592506FEFFFFC4E3694AD430C5F1FACBC5F85BC9C5E85C1DA0FDFFFFC5E8582598FDFFFFC5E05EDCC5E059E3C5D85915E8FDFFFFC5E85815F0FDFFFFC5E859D4C5E85815F4FDFFFFC5E859D4C5E85815F8FDFFFFC5E859D4C5E858155CFDFFFFC5E859D3C5E85915F0FDFFFFC5F058CAC4E27918154B962C00C5E85915EBFDFFFFC5F059CAC5F05F0DEFFDFFFFC4E37908D100C5F05CCAC5F0590DEDFDFFFFC5F0591DF5FDFFFFC5E0581DFDFDFFFFC5E059D9C5E0581D01FEFFFFC5E059D9C5E0581D05FEFFFFC5E059D9C5E0581D09FEFFFFC5E059D9C5E0581D2DFDFFFFC5E059D9C5E0581DD1FCFFFFC5E059D9C5F95BD2C5E9FE15F1FCFFFFC5E972F217C5E059DAC5E85C15B0FCFFFFC5E058C2C5F8100C24C5F810542410C5F8105C2420C5F810642430488D642440C3488D6424C0C5F8110C24C5F811542410C5F8115C2420C5F811642430C5F172D017C5F1FA0D96FCFFFFC5F9DB156EFCFFFFC5E9EB1576FCFFFFC5E8C21D8DFCFFFF0EC5E8592595FCFFFFC4E3694AD430C5F1FACBC5F85BC9C5E85C1D2FFCFFFFC5E8582527FCFFFFC5E05EDCC5E059E3C5D8591577FCFFFFC5E858157FFCFFFFC5E859D4C5E8581583FCFFFFC5E859D4C5E8581587FCFFFFC5E859D4C5E85815EBFBFFFFC5E859D3C5E859157FFCFFFFC5F058CAC4E2791815DA942C00C5E859157AFCFFFFC5F059CAC5F05F0D7EFCFFFFC4E37908D100C5F05CCAC5F0590D7CFCFFFFC5F0591D84FCFFFFC5E0581D8CFCFFFFC5E059D9C5E0581D90FCFFFFC5E059D9C5E0581D94FCFFFFC5E059D9C5E0581D98FCFFFFC5E059D9C5E0581DBCFBFFFFC5E059D9C5E0581D60FBFFFFC5E059D9C5F95BD2C5E9FE1580FBFFFFC5E972F217C5E0581D43FBFFFFC5E059C2C5F8100C24C5F810542410C5F8105C2420C5F810642430488D642440C3488D6424D0C5F8110C24C5F811542410C5F8115C2420C5F828C8C5E857D2C5E8C2D101C5F0C21DF6FAFFFF01C5E854D3C5F81005EAFAFFFFC5F85CC1E8E1FCFFFFC5E057DBC5E05CC0C4E3714AC020C5F8105C2420C5F810542410C5F8100C24488D642430C3488D6424D0C5F8110C24C5F811542410C5F8115C2420C5F828C8C5E857D2C5E8C2D101C5F0C21D90FAFFFF01C5E854D3E8F8FDFFFFC4E3714AC020C5F8105C2420C5F810542410C5F8100C24488D642430C3488D6424E0C5F8110C24C5F828C8C4C27918853C020000E82CFFFFFFC5F259C0C5F8100C24488D642420E9C2E33AFC488D6424E0C5F8110424C4C27918853C020000E801FFFFFFC5F259C8C5F8100424488D642420E9B8E43AFC488D6424E0C5F8110424C4C279188540020000E8D6FEFFFFC4412857D2C52A10D0C5F8100424488D642420E9F8AC3AFC488D6424E0C5F8110424C4C279188540020000E8A6FEFFFFC5D057EDC5D210E8C5F8100424488D642420E93EB13AFC488D6424E0C5F8110C24C5F828C8C4C2791885A8010000E8D9FEFFFFC5F259C0C5F8100C24488D642420E97BB83AFC488D6424E0C5F8110424C4C279188598010000E848FEFFFFC5F828D8C5F8100424488D642420E9F7A33AFCE830FEFFFFC5F828A5B0FDFFFFE944D13AFC488D6424E0C5F8110424C4C279188530030000E80BFEFFFFC5D857E4C5DA10E0C5F8100424488D642420E994973AFC488D6424E0C5F8110424C4E27918056B4789FFE8DCFDFFFFC5F259C8C5F8100424488D642420E97F983AFCC5F8C6C000E8BFFDFFFFC5D85C95A0FDFFFFE977A53AFC488D6424E0C5F8110C24C5F828C8C4C2791885C4010000E896FDFFFFC5F259C0C5F8100C24488D642420E912D23AFC488D6424E0C5F8110424C4E2791805264789FFE86BFDFFFFC5E857D2C5EA10D0C5F8100424488D642420E930CB3AFCC5FA100576912C00C5FA580572912C00C5FA590DCEF9FFFFC5F2580DF6F9FFFFC4E3710AC909C5F25D0DD8F9FFFFC5F2590DC0F9FFFFC5FA5CC1C5FA110540912C00C5FA110D30912C00C5F857C0C5F82EC87409C5F828C1E96B65EEFCE96865EEFCC5FA102514912C00C5DA592534F9FFFFE9784528FDC5F2590557F9FFFFC5FA5805EF902C00C4E1FA2CC8488D6424F0C5F8111424C4E1EA2AD1C5FA5CC2C5FA1105CF902C00C5F8101424488D642410E9A3018BFCC5FA101DC0902C00C5E2591DE0F8FFFFE9955214FD" />
+            <Line Type="bytes" Address="0x0183F97E" Value="E9131CC50390909090" />
+            <Line Type="bytes" Address="0x0183FA9F" Value="E9211BC50390909090" />
+            <Line Type="bytes" Address="0x0183C30F" Value="E9DC52C50390909090" />
+            <Line Type="bytes" Address="0x0183C784" Value="E9974EC50390909090" />
+            <Line Type="bytes" Address="0x0183CEF0" Value="E95A47C50390909090" />
+            <Line Type="bytes" Address="0x0183BA97" Value="E9E25BC50390909090" />
+            <Line Type="bytes" Address="0x0183E7F7" Value="E9AD2EC503909090" />
+            <Line Type="bytes" Address="0x0183AE75" Value="E94168C50390909090" />
+            <Line Type="bytes" Address="0x0183AF8C" Value="E95967C503909090" />
+            <Line Type="bytes" Address="0x0183BC9B" Value="E9755AC503909090" />
+            <Line Type="bytes" Address="0x0183E964" Value="E9C32DC50390909090" />
+            <Line Type="bytes" Address="0x0183E2B2" Value="E9A434C503909090" />
+            <Line Type="bytes" Address="0x02377D4A" Value="E93B9A1103909090" />
+            <Line Type="bytes" Address="0x02713D8D" Value="E95ADAD702909090" />
+            <Line Type="bytes" Address="0x01D419D6" Value="E926FE74039090909090909090" />
+            <Line Type="bytes" Address="0x025D6AE2" Value="E959ADEB02909090" />
+            <Line Type="bytes" Address="0x05493000" Value="2EF9643F0000000000000000000000008C378C3F000000000000000000000000D0644E3F0000000000000000000000000000003F000000000000000000000000898888BC000000000000000000000000CDCCCC3C000000000000000000000000CDCCCCBC0000000000000000000000000000704200007042000070420000704200007042000070420000704200007042000070420000000000000000000000000000704200000000000000000000000000007042000000000000000000000000000070420000000000000000000000008988883C0000000000000000000000008988883C000000000000000000000000CDCC4CBD000000000000000000000000CDCC4C3D000000000000000000000000" />
+            <Line Type="bytes" Address="0x01914C51" Value="ABE3B703" />
+            <Line Type="bytes" Address="0x01914C7B" Value="91E3B703" />
+            <Line Type="bytes" Address="0x01E46BDA" Value="42C46403" />
+            <Line Type="bytes" Address="0x01E46C56" Value="D6C36403" />
+            <Line Type="bytes" Address="0x016DC84C" Value="F067DB03" />
+            <Line Type="bytes" Address="0x01D32522" Value="2A0B7603" />
+            <Line Type="bytes" Address="0x01D3259F" Value="BD0A7603" />
+            <Line Type="bytes" Address="0x01C60CC7" Value="A5238303" />
+            <Line Type="bytes" Address="0x01C61285" Value="F71D8303" />
+            <Line Type="bytes" Address="0x016AB627" Value="657ADE03" />
+            <Line Type="bytes" Address="0x016AB6D3" Value="B979DE03" />
+            <Line Type="bytes" Address="0x01923A16" Value="86F6B603" />
+            <Line Type="bytes" Address="0x01925986" Value="26D7B603" />
+            <Line Type="bytes" Address="0x01C0F162" Value="5A3F8803" />
+            <Line Type="bytes" Address="0x019DC1FB" Value="D16EAB03" />
+            <Line Type="bytes" Address="0x01B34572" Value="6AEB9503" />
+            <Line Type="bytes" Address="0x01D084F9" Value="F3AB7803" />
+            <Line Type="bytes" Address="0x01D08526" Value="C6AB7803" />
+            <Line Type="bytes" Address="0x01D0851C" Value="E0AB7803" />
+            <Line Type="bytes" Address="0x01D08550" Value="ACAB7803" />
+            <Line Type="bytes" Address="0x01914C24" Value="C5FA5E458C0F1F00" />
+            <Line Type="bytes" Address="0x05490650" Value="C5FA109578F6FFFFC5EA5D1544000000C5EA591540000000C5EA591D3C000000C5FA102D38000000C5D25CDBC5E259DAC5FA102D2C000000C5E25CDDC5E259DAC5E258D5C5E8C6D200C5F859C2E930A59BFC6690CDCCCC3D5EF7C43FABAA2A3E0000003F0000803F" />
+            <Line Type="bytes" Address="0x01E4ABCA" Value="E9815A64030F1F00" />
+            <Line Type="bytes" Address="0x023143AB" Value="E950BD1803909090" />
+            <Line Type="bytes" Address="0x054A0100" Value="813EC3432C00750E837E04017508C5FA5F050E000000C5FA11474C894F50E99042E7FC009A99193F" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="60 FPS (With Deltatime)" Note="ONLY ONE FRAME-RATE PATCH may be on. Fallback: the oldest console 60 FPS patch. Add the three speed fixes below. Turn on Laurence Cutscene Hang Fix too." Author="Lance McDonald (manfightdragon)" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x00fbc40f" Value="eb1d" />
+            <Line Type="bytes" Address="0x013d2e16" Value="eb19" />
+            <Line Type="bytes" Address="0x013d2e18" Value="4156" />
+            <Line Type="bytes" Address="0x013d2e1a" Value="41c746080000003f" />
+            <Line Type="bytes" Address="0x013d2e22" Value="c4c17a5e4608" />
+            <Line Type="bytes" Address="0x013d2e28" Value="415e" />
+            <Line Type="bytes" Address="0x013d2e2a" Value="e933070000" />
+            <Line Type="bytes" Address="0x013d2e2f" Value="90" />
+            <Line Type="bytes" Address="0x013d2e30" Value="90" />
+            <Line Type="bytes" Address="0x013d3557" Value="c4c17a104608" />
+            <Line Type="bytes" Address="0x013d355d" Value="e9b6f8ffff" />
+            <Line Type="bytes" Address="0x01bf9b71" Value="e933010000" />
+            <Line Type="bytes" Address="0x01bf9b76" Value="90" />
+            <Line Type="bytes" Address="0x01bf9b77" Value="90" />
+            <Line Type="bytes" Address="0x01bf9ca9" Value="488d054868d403" />
+            <Line Type="bytes" Address="0x01bf9cb0" Value="488b00" />
+            <Line Type="bytes" Address="0x01bf9cb3" Value="8b8064020000" />
+            <Line Type="bytes" Address="0x01bf9cb9" Value="8945b8" />
+            <Line Type="bytes" Address="0x01bf9cbc" Value="90" />
+            <Line Type="bytes" Address="0x01bf9cbd" Value="90" />
+            <Line Type="bytes" Address="0x01bf9cbe" Value="90" />
+            <Line Type="bytes" Address="0x01bf9cbf" Value="90" />
+            <Line Type="bytes" Address="0x01bf9cc0" Value="90" />
+            <Line Type="bytes" Address="0x01bf9cc1" Value="90" />
+            <Line Type="bytes" Address="0x01bf9cc2" Value="90" />
+            <Line Type="bytes" Address="0x01bf9cc3" Value="90" />
+            <Line Type="bytes" Address="0x01bf9cc4" Value="90" />
+            <Line Type="bytes" Address="0x01bf9cc5" Value="90" />
+            <Line Type="bytes" Address="0x01bf9cc6" Value="90" />
+            <Line Type="bytes" Address="0x01bf9cc7" Value="90" />
+            <Line Type="bytes" Address="0x01bf9cc8" Value="90" />
+            <Line Type="bytes" Address="0x01bf9cc9" Value="90" />
+            <Line Type="bytes" Address="0x01bf9cca" Value="90" />
+            <Line Type="bytes" Address="0x01bf9ccb" Value="90" />
+            <Line Type="bytes" Address="0x01bf9ccc" Value="90" />
+            <Line Type="bytes" Address="0x01bf9ccd" Value="90" />
+            <Line Type="bytes" Address="0x01bf9cce" Value="90" />
+            <Line Type="bytes" Address="0x01bf9ccf" Value="90" />
+            <Line Type="bytes" Address="0x01bf9cd0" Value="90" />
+            <Line Type="bytes" Address="0x01bf9cd1" Value="90" />
+            <Line Type="bytes" Address="0x01bf9cd2" Value="e9a1feffff" />
+            <Line Type="bytes" Address="0x020367c7" Value="488d351cd2c702" />
+            <Line Type="bytes" Address="0x020369e8" Value="488d35b5cfc702" />
+            <Line Type="bytes" Address="0x021bc181" Value="488d3d70437803" />
+            <Line Type="bytes" Address="0x021bc188" Value="488b3f" />
+            <Line Type="bytes" Address="0x021bc18b" Value="c5fa598764020000" />
+            <Line Type="bytes" Address="0x021bc193" Value="90" />
+            <Line Type="bytes" Address="0x021bc194" Value="90" />
+            <Line Type="bytes" Address="0x021bc195" Value="90" />
+            <Line Type="bytes" Address="0x021bc196" Value="90" />
+            <Line Type="bytes" Address="0x021bc197" Value="90" />
+            <Line Type="bytes" Address="0x021bc198" Value="90" />
+            <Line Type="bytes" Address="0x021bc199" Value="90" />
+            <Line Type="bytes" Address="0x021bc19a" Value="90" />
+            <Line Type="bytes" Address="0x021bc19b" Value="90" />
+            <Line Type="bytes" Address="0x021bc19c" Value="90" />
+            <Line Type="bytes" Address="0x021bc19d" Value="e96e010000" />
+            <Line Type="bytes" Address="0x021bc308" Value="e974feffff" />
+            <Line Type="bytes" Address="0x021bc30d" Value="90" />
+            <Line Type="bytes" Address="0x021bc30e" Value="90" />
+            <Line Type="bytes" Address="0x021bc30f" Value="90" />
+            <Line Type="bytes" Address="0x02377cea" Value="eb24" />
+            <Line Type="bytes" Address="0x02377cec" Value="488d1d05885c03" />
+            <Line Type="bytes" Address="0x02377cf3" Value="488b1b" />
+            <Line Type="bytes" Address="0x02377cf6" Value="c5fa108364020000" />
+            <Line Type="bytes" Address="0x02377cfe" Value="90" />
+            <Line Type="bytes" Address="0x02377cff" Value="90" />
+            <Line Type="bytes" Address="0x02377d00" Value="90" />
+            <Line Type="bytes" Address="0x02377d01" Value="90" />
+            <Line Type="bytes" Address="0x02377d02" Value="90" />
+            <Line Type="bytes" Address="0x02377d03" Value="90" />
+            <Line Type="bytes" Address="0x02377d04" Value="90" />
+            <Line Type="bytes" Address="0x02377d05" Value="90" />
+            <Line Type="bytes" Address="0x02377d06" Value="90" />
+            <Line Type="bytes" Address="0x02377d07" Value="90" />
+            <Line Type="bytes" Address="0x02377d08" Value="90" />
+            <Line Type="bytes" Address="0x02377d09" Value="90" />
+            <Line Type="bytes" Address="0x02377d0a" Value="90" />
+            <Line Type="bytes" Address="0x02377d0b" Value="90" />
+            <Line Type="bytes" Address="0x02377d0c" Value="90" />
+            <Line Type="bytes" Address="0x02377d0d" Value="90" />
+            <Line Type="bytes" Address="0x02377d0e" Value="eb42" />
+            <Line Type="bytes" Address="0x02377d48" Value="eba2" />
+            <Line Type="bytes" Address="0x02418e3d" Value="8b8364020000" />
+            <Line Type="bytes" Address="0x02418e43" Value="8945c8" />
+            <Line Type="bytes" Address="0x02418e46" Value="90" />
+            <Line Type="bytes" Address="0x02418e47" Value="90" />
+            <Line Type="bytes" Address="0x02418e48" Value="90" />
+            <Line Type="bytes" Address="0x02418e49" Value="90" />
+            <Line Type="bytes" Address="0x02418e4a" Value="90" />
+            <Line Type="bytes" Address="0x02418e4b" Value="90" />
+            <Line Type="bytes" Address="0x02418e4c" Value="90" />
+            <Line Type="bytes" Address="0x02418e4d" Value="90" />
+            <Line Type="bytes" Address="0x02418e4e" Value="90" />
+            <Line Type="bytes" Address="0x02418e4f" Value="90" />
+            <Line Type="bytes" Address="0x02418e50" Value="90" />
+            <Line Type="bytes" Address="0x02418e51" Value="90" />
+            <Line Type="bytes" Address="0x02418e52" Value="90" />
+            <Line Type="bytes" Address="0x02418e53" Value="90" />
+            <Line Type="bytes" Address="0x02418e54" Value="90" />
+            <Line Type="bytes" Address="0x02418e55" Value="90" />
+            <Line Type="bytes" Address="0x02418e56" Value="90" />
+            <Line Type="bytes" Address="0x02418e57" Value="90" />
+            <Line Type="bytes" Address="0x02418e58" Value="90" />
+            <Line Type="bytes" Address="0x02418e59" Value="90" />
+            <Line Type="bytes" Address="0x02418e5a" Value="90" />
+            <Line Type="bytes" Address="0x02418e5b" Value="90" />
+            <Line Type="bytes" Address="0x02418e5c" Value="90" />
+            <Line Type="bytes" Address="0x02418e5d" Value="90" />
+            <Line Type="bytes" Address="0x02418e5e" Value="90" />
+            <Line Type="bytes" Address="0x02418e5f" Value="90" />
+            <Line Type="bytes" Address="0x02418e60" Value="90" />
+            <Line Type="bytes" Address="0x02418e61" Value="90" />
+            <Line Type="bytes" Address="0x02418e62" Value="90" />
+            <Line Type="bytes" Address="0x02418e63" Value="90" />
+            <Line Type="bytes" Address="0x02418e64" Value="488d05a5765203" />
+            <Line Type="bytes" Address="0x0243487e" Value="41c74424188988883c" />
+            <Line Type="bytes" Address="0x02434887" Value="48b90000000001000000" />
+            <Line Type="bytes" Address="0x02483ec1" Value="c3" />
+            <Line Type="bytes" Address="0x02483ec2" Value="90" />
+            <Line Type="bytes" Address="0x02483ec3" Value="90" />
+            <Line Type="bytes" Address="0x02483ec4" Value="90" />
+            <Line Type="bytes" Address="0x02483ec5" Value="90" />
+            <Line Type="bytes" Address="0x02715d71" Value="e881090000" />
+            <Line Type="bytes" Address="0x02715d76" Value="90" />
+            <Line Type="bytes" Address="0x02715d77" Value="90" />
+            <Line Type="bytes" Address="0x02715d78" Value="90" />
+            <Line Type="utf16" Address="0x04cb39ea" Value="This 60fps patch was" />
+            <Line Type="utf16" Address="0x04cb39a4" Value="Made with love, by Lance McDonald" />
+            <Line Type="bytes" Address="0x02fbf178" Value="4831c0c3" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="30 FPS Fix (Proper Frame Pacing)" Note="ONLY ONE FRAME-RATE PATCH may be on. Keeps 30 FPS with even frame times." Author="illusion, Lance McDonald (manfightdragon)" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="float32" Address="0x02434883" Value="0.016666667" />
+            <Line Type="bytes" Address="0x02ad61df" Value="be010000004989dc9090909090" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="Sprint Fix (only with Deltatime)" Note="Use ONLY with '60 FPS (With Deltatime)'. NEVER with 60 FPS++, which already has this fix." Author="yogesh1239" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x01914c24" Value="c5fa5e458c0f1f00" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="Timing Fix (only with Deltatime)" Note="Use ONLY with '60 FPS (With Deltatime)'. NEVER with 60 FPS++, which already has this fix." Author="yogesh1239" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x02713d76" Value="488b057bc72203c5fa10a064020000c5da5d25d7256102e9e71f00009090909090909090" />
+            <Line Type="bytes" Address="0x05480000" Value="488b05f1044c00c5fa108064020000c5fa5d054d638affe9975f49fc" />
+            <Line Type="bytes" Address="0x01915fab" Value="e950a0b603909090" />
+            <Line Type="bytes" Address="0x05480020" Value="488b05d1044c00c5fa108064020000c5fa5d052d638affe9fc5f49fc" />
+            <Line Type="bytes" Address="0x01916030" Value="e9eb9fb603909090" />
+            <Line Type="bytes" Address="0x05480040" Value="c5f259c8488b7b20488b0da9044c00c5fa108164020000c5fa5d0505638affe9155f49fc" />
+            <Line Type="bytes" Address="0x01915f71" Value="e9caa0b603909090" />
+            <Line Type="bytes" Address="0x05480070" Value="488b0581044c00c5fa108064020000c5fa5d05dd628affc4c17a58452ce98c4322fc" />
+            <Line Type="bytes" Address="0x016a4416" Value="e955bcdd03909090" />
+            <Line Type="bytes" Address="0x01e4abca" Value="e9717763030f1f00" />
+            <Line Type="bytes" Address="0x05482340" Value="c5fa109578f6ffffc5ea5d1544000000c5ea591540000000c5ea591d3c000000c5fa102d38000000c5d25cdbc5e259dac5fa102d2c000000c5e25cddc5e259dac5e258d5c5e8c6d200c5f859c2e940889cfc6690cdcccc3d5ef7c43fabaa2a3e0000003f0000803f" />
+            <Line Type="bytes" Address="0x01c0f647" Value="e9b41d8703909090" />
+            <Line Type="bytes" Address="0x05481400" Value="488b05f1f04b00c5fa108864020000c5f25d0d4d4f8affc5fa58c1e92fe278fc" />
+            <Line Type="bytes" Address="0x0183e2b2" Value="e98931c403909090" />
+            <Line Type="bytes" Address="0x05481440" Value="488b05b1f04b00c5fa109064020000c5ea5d150d4f8affe95ece3bfc" />
+            <Line Type="bytes" Address="0x04caf1bc" Value="8988083d" />
+            <Line Type="bytes" Address="0x04caf1c0" Value="8988083d" />
+            <Line Type="bytes" Address="0x04caf290" Value="8988083d" />
+            <Line Type="bytes" Address="0x04caf294" Value="8988083d" />
+            <Line Type="bytes" Address="0x04caf340" Value="8988083d" />
+            <Line Type="bytes" Address="0x04caf344" Value="8988083d" />
+            <Line Type="bytes" Address="0x04cb03b8" Value="8988083d" />
+            <Line Type="bytes" Address="0x04cb03bc" Value="8988083d" />
+            <Line Type="bytes" Address="0x04d25844" Value="8988083d" />
+            <Line Type="bytes" Address="0x04d2585c" Value="8988083d" />
+            <Line Type="bytes" Address="0x04d25864" Value="8988083d" />
+            <Line Type="bytes" Address="0x04c88688" Value="8988083d" />
+            <Line Type="bytes" Address="0x04befdcc" Value="8988083d" />
+            <Line Type="bytes" Address="0x04ccc3f4" Value="8988083d" />
+            <Line Type="bytes" Address="0x04cadc08" Value="8988083d" />
+            <Line Type="bytes" Address="0x04cadd28" Value="8988083d" />
+            <Line Type="bytes" Address="0x04d27250" Value="8988083d" />
+            <Line Type="bytes" Address="0x04d27258" Value="8988083d" />
+            <Line Type="bytes" Address="0x04d2728c" Value="8988083d" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="AI and Camera Fix (only with Deltatime)" Note="Use ONLY with '60 FPS (With Deltatime)'. NEVER with 60 FPS++, which already has this fix." Author="yogesh1239" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x05482400" Value="c4c17a59853c0200004883ec10c5fa111c24488b05dfe04b00c5fa109864020000c5e25d1d3b3f8affc5e2591dfb3e8affc5fa59c3c5fa101c244883c410e944d53bfc" />
+            <Line Type="bytes" Address="0x0183f97e" Value="e97d2ac40390909090" />
+            <Line Type="bytes" Address="0x05482450" Value="c4c172598d3c0200004883ec10c5fa111c24488b058fe04b00c5fa109864020000c5e25d1deb3e8affc5e2591dab3e8affc5f259cbc5fa101c244883c410e915d63bfc" />
+            <Line Type="bytes" Address="0x0183fa9f" Value="e9ac29c40390909090" />
+            <Line Type="bytes" Address="0x05482800" Value="488b0df1dc4b004885c97412c5fa108164020000c5fa5d05483b8affeb08c5fa10053e3b8affc5fa118548feffffe9a894dafc" />
+            <Line Type="bytes" Address="0x0222bcd1" Value="e92a6b25039090909090" />
+            <Line Type="bytes" Address="0x05482500" Value="488d6424c04889442430c5f811742400c5f8117c2410c4417a109540020000488b05d2df4b00c5fa10b064020000c5ca5d352e3e8affc5ca5935ee3d8affc5fa103dd23d8affc5c25cfec4c14259fac4c14a59f2c5ca58f6c57a1015b83d8affc4412a58d2c52a5cd7c4414a5ed2c5f810742400c5f8107c2410488b442430488d642440e98f9d3bfc" />
+            <Line Type="bytes" Address="0x0183c30f" Value="e9ec61c40390909090" />
+            <Line Type="bytes" Address="0x05482590" Value="488d6424c04889442430c5f811742400c5f8117c2410c4c17a10ad40020000488b0542df4b00c5fa10b064020000c5ca5d359e3d8affc5ca59355e3d8affc5fa103d423d8affc5c25cfec5c259fdc5ca59f5c5ca58f6c5fa102d2a3d8affc5d258edc5d25cefc5ca5eedc5f810742400c5f8107c2410488b442430488d642440e978a13bfc" />
+            <Line Type="bytes" Address="0x0183c784" Value="e9075ec40390909090" />
+            <Line Type="bytes" Address="0x05482620" Value="488d6424c04889442430c5f8116c2400c5f811742410c5f8117c2420c4c17a10ada8010000c5fa103dcb3c8affc5c25ced488b05a0de4b00c5fa10b064020000c5ca5d35fc3c8affc5ca5935bc3c8affc5fa103da03c8affc5c25cfec5c259fdc5ca59f5c5ca58f6c5fa102d883c8affc5d258edc5d25cefc5ca5eedc5fa103d743c8affc5c25cedc5fa59c5c5f8106c2400c5f810742410c5f8107c2420488b442430488d642440e92ca83bfc" />
+            <Line Type="bytes" Address="0x0183cef0" Value="e92b57c40390909090" />
+            <Line Type="bytes" Address="0x054826d0" Value="488d6424c04889442430c5f811742400c5f8117c2410c4c17a109d98010000488b0502de4b00c5fa10b064020000c5ca5d355e3c8affc5ca59351e3c8affc5fa103d023c8affc5c25cfec5c259fbc5ca59f3c5ca58f6c5fa101dea3b8affc5e258dbc5e25cdfc5ca5edbc5e0c6db00c5f810742400c5f8107c2410488b442430488d642440e946933bfc" />
+            <Line Type="bytes" Address="0x0183ba97" Value="e9346cc40390909090" />
+            <Line Type="bytes" Address="0x05482760" Value="488d6424c04889442430c5f811742400c5f8117c2410488b057bdd4b00c5fa10b064020000c5ca5d35d73b8affc5ca5935973b8affc5c8c6f600c4e279183d753b8affc5c05cfec5c059fcc5c859f4c5c858f6c4e27918255c3b8affc5d858e4c5d85ce7c5c85ee4c5f810742400c5f8107c2410488b442430488d642440c5f828058afe86ffe9f7bf3bfc" />
+            <Line Type="bytes" Address="0x0183e7da" Value="e9813fc403909090" />
+            <Line Type="bytes" Address="0x05482900" Value="488b3df1db4b00c5fa109f64020000c5e25d1d4d3a8affc5e2591d45e80800e9c64115fd" />
+            <Line Type="bytes" Address="0x025d6ae2" Value="e919beea020f1f00" />
+            <Line Type="bytes" Address="0x05482940" Value="488b05b1db4b00c5fa108064020000c5fa5d050d3a8affe9f74e1ffd" />
+            <Line Type="bytes" Address="0x0267784b" Value="e9f0b0e002909090" />
+            <Line Type="bytes" Address="0x05482970" Value="488b0581db4b00c5fa108064020000c5fa5d05dd398affe90e4f1ffd" />
+            <Line Type="bytes" Address="0x02677892" Value="e9d9b0e002909090" />
+            <Line Type="bytes" Address="0x05482b00" Value="488d6424c04889442430c5f811742400c5f8117c2410c4c17a10a530030000488b05d2d94b00c5fa10b064020000c5ca5d352e388affc5ca5935ee378affc5fa103dd2378affc5c25cfec5c259fcc5ca59f4c5ca58f6c5fa1025ba378affc5da58e4c5da5ce7c5ca5ee4c5f810742400c5f8107c2410488b442430488d642440e9f9823bfc" />
+            <Line Type="bytes" Address="0x0183ae75" Value="e9867cc40390909090" />
+            <Line Type="bytes" Address="0x05482b90" Value="488d6424c04889442430c5f8116c2400c5f811742410c5f8117c2420c5fa102db4328aff488b053dd94b00c5fa10b064020000c5ca5d3599378affc5ca593559378affc5fa103d3d378affc5c25cfec5c259fdc5ca59f5c5ca58f6c5fa102d25378affc5d258edc5d25cefc5ca5eedc5f259cdc5f8106c2400c5f810742410c5f8107c2420488b442430488d642440e970833bfc" />
+            <Line Type="bytes" Address="0x0183af8c" Value="e9ff7bc403909090" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="Laurence Cutscene Hang Fix" Note="Fixes the endless black screen at the start of the Laurence fight. Safe with every frame rate." Author="Jin-Gu" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x0146800B" Value="69000000" />
+            <Line Type="bytes" Address="0x01468040" Value="37" />
+            <Line Type="bytes" Address="0x01468075" Value="4531FF498BB6200100004C89E7E809E9FEFF4983A620010000000F1F00" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="NPC Talk Crash Fix" Note="Stops a crash when an event looks for a character that is not there." Author="Jin-Gu" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x01BBCB33" Value="EB0B4885C07406488B08EB1D90" />
+            <Line Type="bytes" Address="0x01BBCB59" Value="EBDA90" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="Wind Phase Fix (only with 60 FPS++)" Note="Stops the twitch of grass and flowers above 30 FPS." Author="port" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x01D084EF" Value="909090909090" />
+            <Line Type="bytes" Address="0x01D08512" Value="909090909090" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="Performance Patch (Perf Increase)" Note="Modifies some of the games debug parameters for better performance without affecting visuals." Author="Kyo" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x02AB6856" Value="90E9AE030000" />
+            <Line Type="bytes" Address="0x01bfa58e" Value="02" />
+            <Line Type="bytes" Address="0x0261B108" Value="C745B409000000" />
+            <Line Type="bytes" Address="0x0216fc09" Value="b9FEFFFFFF90" />
+            <Line Type="bytes" Address="0x0553B310" Value="00" />
+            <Line Type="bytes" Address="0x0553ACC8" Value="00" />
+            <Line Type="bytes" Address="0x0553ACCC" Value="00" />
+            <Line Type="bytes32" Address="0x0553ae80" Value="0x00000001" />
+            <Line Type="bytes32" Address="0x0553ae84" Value="0x00000001" />
+            <Line Type="bytes" Address="0x058B0870" Value="01" />
+            <Line Type="bytes" Address="0x05527B8E" Value="00" />
+            <Line Type="bytes" Address="0x05AA6BC0" Value="01" />
+            <Line Type="bytes" Address="0x025843E5" Value="909090909090" />
+            <Line Type="bytes" Address="0x026B90C5" Value="C745C880070000" />
+            <Line Type="bytes" Address="0x026B90CC" Value="C745CC38040000" />
+            <Line Type="bytes" Address="0x02695CB6" Value="C783A878000080070000" />
+            <Line Type="bytes" Address="0x02695CC0" Value="C783AC78000038040000" />
+            <Line Type="bytes" Address="0x0241AE52" Value="B80E0100008D48CEBAE001000090" />
+            <Line Type="bytes" Address="0x02587D91" Value="C603010F1F440000" />
+            <Line Type="bytes" Address="0x02587DC0" Value="C605F9ED51030190" />
+            <Line Type="bytes" Address="0x00fd342b" Value="4531ff" />
+            <Line Type="bytes" Address="0x00fd34bf" Value="c644085000" />
+            <Line Type="bytes" Address="0x04B35024" Value="1E000000" />
+            <Line Type="bytes" Address="0x04B35028" Value="1E000000" />
+            <Line Type="bytes" Address="0x04B3502C" Value="1E000000" />
+            <Line Type="bytes" Address="0x04B35030" Value="1E000000" />
+            <Line Type="bytes" Address="0x01D13E1D" Value="C7402C0000A041" />
+            <Line Type="bytes32" Address="0x026A9579" Value="0x3E800000" />
+            <Line Type="bytes" Address="0x05922CA0" Value="0000803E0000803E0000803E0000803E" />
+            <Line Type="bytes32" Address="0x05929EB4" Value="0x3E800000" />
+            <Line Type="bytes" Address="0x026C107A" Value="C7435C000000FF" />
+            <Line Type="bytes" Address="0x026C5369" Value="C7405C000000FF" />
+            <Line Type="bytes" Address="0x026C5146" Value="00" />
+            <Line Type="bytes" Address="0x026C4C6F" Value="00" />
+            <Line Type="bytes" Address="0x026C4FD7" Value="00" />
+            <Line Type="bytes" Address="0x026C4660" Value="00" />
+            <Line Type="bytes" Address="0x022DD2C6" Value="C7405C000000FF" />
+            <Line Type="bytes" Address="0x026C4649" Value="31C00F1F00" />
+            <Line Type="bytes" Address="0x026C3E43" Value="31C00F1F00" />
+            <Line Type="bytes" Address="0x026C43CA" Value="31C00F1F00" />
+            <Line Type="bytes" Address="0x026C4740" Value="31C00F1F00" />
+            <Line Type="bytes" Address="0x026A2829" Value="9090909090" />
+            <Line Type="bytes" Address="0x026A10C0" Value="9090909090" />
+            <Line Type="bytes" Address="0x026A283F" Value="9090909090" />
+            <Line Type="bytes" Address="0x026AB335" Value="9090909090" />
+            <Line Type="bytes" Address="0x026AB381" Value="9090909090" />
+            <Line Type="bytes" Address="0x026AB34E" Value="EB" />
+            <Line Type="bytes" Address="0x0172B2CA" Value="41B40190909090" />
+            <Line Type="bytes" Address="0x019550F1" Value="41c745580000a041" />
+            <Line Type="bytes" Address="0x019550F9" Value="41c7455c0000c841" />
+            <Line Type="bytes" Address="0x01955101" Value="41c745600000a040" />
+            <Line Type="bytes" Address="0x01955109" Value="41c745649a99993f" />
+            <Line Type="bytes" Address="0x0195516C" Value="41c785000800000000a042" />
+            <Line Type="bytes" Address="0x01955177" Value="41c785040800000000b442" />
+            <Line Type="bytes" Address="0x01955182" Value="41c785080800000000a040" />
+            <Line Type="bytes" Address="0x0195518D" Value="41c7850c0800009a99993f" />
+            <Line Type="bytes" Address="0x01264606" Value="E9D00B000090" />
+            <Line Type="bytes" Address="0x0126445C" Value="EB78" />
+            <Line Type="bytes" Address="0x024B56D2" Value="9090909090909090909090" />
+            <Line Type="bytes" Address="0x00E73A60" Value="31C0C3" />
+            <Line Type="bytes" Address="0x00E73AA0" Value="31C0C3" />
+            <Line Type="bytes" Address="0x02606B39" Value="00" />
+            <Line Type="bytes" Address="0x02606B32" Value="01" />
+            <Line Type="bytes" Address="0x00463190" Value="4883EC184889E731F6E88AB5B5024869042440420F0048034424084883C418C3" />
+            <Line Type="bytes" Address="0x00463200" Value="4883EC184889E731F6E81AB5B5024869042440420F004803442408482B05EE6638054883C418C3" />
+            <Line Type="bytes" Address="0x00463450" Value="4883EC2831F64889E7E8CAB2B5024869042440420F0048034424084889059E6438054883C428C3" />
+            <Line Type="bytes" Address="0x01643850" Value="486387580100004883F840731B488B4E084889C248C1EA06488B4CD168480FA3C10F92C00FB6C0C331C0C3" />
+            <Line Type="bytes" Address="0x0165AB30" Value="83FE40731E4863C6488B4F084889C248C1EA06488B4CD168480FA3C10F92C00FB6C0C331C0C3" />
+            <Line Type="bytes" Address="0x01643900" Value="83BF5801000040731B488B4608F64068047411488B4208C780FC0000000000004031C0C331C0C3" />
+            <Line Type="bytes" Address="0x01690F20" Value="83FE40731A4863C64889C148C1E906488B4CCF68480FA3C10F92C00FB6C0C331C0C3" />
+            <Line Type="bytes" Address="0x0165AB60" Value="488B7F08E8A77203004885C0740A488B084889C7FF5120C331C0C3" />
+            <Line Type="bytes" Address="0x0216A963" Value="EB15" />
+            <Line Type="bytes" Address="0x0216ACAC" Value="EB15" />
+            <Line Type="bytes" Address="0x02AB86A7" Value="9090" />
+            <Line Type="bytes" Address="0x02AB9207" Value="9090" />
+            <Line Type="bytes" Address="0x00400170" Value="90909090" />
+            <Line Type="bytes" Address="0x00400194" Value="90" />
+            <Line Type="bytes" Address="0x004001AD" Value="90" />
+            <Line Type="bytes" Address="0x004001B3" Value="90" />
+            <Line Type="bytes" Address="0x004001C0" Value="57E86A000000488D0553713E05488B38488B075E488B4068FFE09090909090909090909090909090" />
+            <Line Type="bytes" Address="0x004001F0" Value="4883C7E857E836000000488D051F713E05488B38488B075E488B4068FFE0909090909090909090909090909090909090" />
+            <Line Type="bytes" Address="0x00FC96ED" Value="EB13" />
+            <Line Type="bytes" Address="0x00FC96FD" Value="9090909090" />
+            <Line Type="bytes" Address="0x00FE93D1" Value="9090909090" />
+            <Line Type="bytes" Address="0x00FF35C2" Value="9090909090" />
+            <Line Type="bytes" Address="0x00FF35E9" Value="9090909090" />
+            <Line Type="bytes" Address="0x00FF37A2" Value="9090909090" />
+            <Line Type="bytes" Address="0x00FF37C9" Value="9090909090" />
+            <Line Type="bytes" Address="0x00FF2952" Value="9090909090" />
+            <Line Type="bytes" Address="0x00FF2975" Value="9090909090" />
+            <Line Type="bytes" Address="0x02594AA6" Value="418D4DFF83F97F7718C78424A000000050000000C78424A40000002D000000EB1E418B8CC480010000898C24A0000000418B8CC484010000898C24A40000004D8DB4C484010000C68424B000000057C78424A80000003C000000C68424AC00000001498B8CC48801000048898C24BC000000C68424C400000003C68424C80000000390" />
+            <Line Type="bytes" Address="0x02594EB0" Value="8B43488D48FF83F97F7712B850000000894328B92D000000894B2CEB1A488D0C40418B84CC80010000894328418B8CCC84010000894B2C" />
+            <Line Type="bytes" Address="0x0248BAC0" Value="85FF7E0A81FF401F00007F18EB1BC390" />
+            <Line Type="bytes" Address="0x0248BAE4" Value="BF401F0000E97A43B3009090" />
+            <Line Type="bytes" Address="0x0247F980" Value="85FF7E0A81FF401F00007F28EB2BC390" />
+            <Line Type="bytes" Address="0x0247F9B4" Value="BF401F0000E9AA04B4009090" />
+            <Line Type="bytes" Address="0x02C0118A" Value="EB4E" />
+            <Line Type="bytes" Address="0x02C011EB" Value="EB4A" />
+            <Line Type="bytes" Address="0x02C012CA" Value="EB56" />
+            <Line Type="bytes" Address="0x02C012CC" Value="81FF803E00007E05BF803E0000E98AEB3B00" />
+            <Line Type="bytes" Address="0x02C0137D" Value="E84AFFFFFF" />
+            <Line Type="bytes" Address="0x02434FE3" Value="EB" />
+            <Line Type="bytes" Address="0x02435043" Value="EB" />
+            <Line Type="bytes" Address="0x024350A3" Value="EB" />
+            <Line Type="bytes" Address="0x02435103" Value="EB" />
+            <Line Type="bytes" Address="0x02435163" Value="EB" />
+            <Line Type="bytes" Address="0x024351C3" Value="EB" />
+            <Line Type="bytes" Address="0x024CC437" Value="EB55" />
+            <Line Type="bytes" Address="0x024CC4CF" Value="EB55" />
+            <Line Type="bytes" Address="0x00DED443" Value="9090909090" />
+            <Line Type="bytes" Address="0x00DED470" Value="9090909090" />
+            <Line Type="bytes" Address="0x014485B1" Value="EB4B" />
+            <Line Type="bytes" Address="0x0144864F" Value="EB60" />
+            <Line Type="bytes" Address="0x01DB6000" Value="EB0D" />
+            <Line Type="bytes" Address="0x01DB60E4" Value="EB4B" />
+            <Line Type="bytes" Address="0x01DB6517" Value="EB0D" />
+            <Line Type="bytes" Address="0x01DB65E0" Value="EB4C" />
+            <Line Type="bytes" Address="0x024CCB14" Value="EB45" />
+            <Line Type="bytes" Address="0x024CCB68" Value="EB45" />
+            <Line Type="bytes" Address="0x024CFC0F" Value="EB55" />
+            <Line Type="bytes" Address="0x024CFC9A" Value="EB55" />
+            <Line Type="bytes" Address="0x024DE725" Value="EB6D" />
+            <Line Type="bytes" Address="0x024DE7D5" Value="EB6D" />
+            <Line Type="bytes" Address="0x024DEDE0" Value="EB45" />
+            <Line Type="bytes" Address="0x024DEE60" Value="EB45" />
+            <Line Type="bytes" Address="0x0138A540" Value="2C" />
+            <Line Type="bytes" Address="0x01970CA0" Value="00" />
+            <Line Type="bytes" Address="0x01970CBB" Value="00" />
+            <Line Type="bytes" Address="0x01970CD6" Value="00" />
+            <Line Type="bytes" Address="0x01970CF1" Value="00" />
+            <Line Type="bytes" Address="0x01970D0C" Value="00" />
+            <Line Type="bytes" Address="0x01970D2F" Value="00" />
+            <Line Type="bytes" Address="0x01970D4B" Value="00" />
+            <Line Type="bytes" Address="0x01970D67" Value="00" />
+            <Line Type="bytes" Address="0x01970D83" Value="00" />
+            <Line Type="bytes" Address="0x01970D9F" Value="00" />
+            <Line Type="bytes" Address="0x01970003" Value="00000000" />
+            <Line Type="bytes" Address="0x01970010" Value="0000" />
+            <Line Type="bytes" Address="0x0197001A" Value="00000000" />
+            <Line Type="bytes" Address="0x01C31160" Value="BF90D00300" />
+            <Line Type="bytes" Address="0x023CE1ED" Value="BFD0070000" />
+            <Line Type="bytes" Address="0x025B69A7" Value="BFD0070000" />
+            <Line Type="bytes" Address="0x023CE3F5" Value="BFD0070000" />
+            <Line Type="bytes" Address="0x0224A709" Value="BF4D010000" />
+            <Line Type="bytes" Address="0x024BD1C0" Value="BF64000000" />
+            <Line Type="bytes" Address="0x024BDD50" Value="BF64000000" />
+            <Line Type="bytes" Address="0x024CFB32" Value="BFC8000000" />
+            <Line Type="bytes" Address="0x024D2D90" Value="BF64000000" />
+            <Line Type="bytes" Address="0x024D4859" Value="BF64000000" />
+            <Line Type="bytes" Address="0x023868F0" Value="BFC8000000" />
+            <Line Type="bytes" Address="0x02F98D55" Value="BF007D0000" />
+            <Line Type="bytes" Address="0x02F98D87" Value="BF007D0000" />
+            <Line Type="bytes" Address="0x014588FC" Value="02000000" />
+            <Line Type="bytes" Address="0x026C1084" Value="01" />
+            <Line Type="bytes" Address="0x026C4AC6" Value="909090909090" />
+            <Line Type="bytes" Address="0x026C4984" Value="1A" />
+            <Line Type="bytes" Address="0x026C4074" Value="1A" />
+            <Line Type="bytes" Address="0x026C4B6F" Value="18" />
+            <Line Type="bytes" Address="0x026C4BF8" Value="1A" />
+            <Line Type="bytes" Address="0x026C46CD" Value="1A" />
+            <Line Type="bytes" Address="0x026C45D6" Value="56" />
+            <Line Type="bytes" Address="0x026C49BA" Value="56" />
+            <Line Type="bytes" Address="0x0125B1BF" Value="37" />
+            <Line Type="bytes" Address="0x01477470" Value="C3" />
+            <Line Type="bytes" Address="0x014774F0" Value="C3" />
+            <Line Type="bytes" Address="0x01477FE0" Value="C3" />
+            <Line Type="bytes" Address="0x01478060" Value="C3" />
+            <Line Type="bytes" Address="0x014780E0" Value="C3" />
+            <Line Type="bytes" Address="0x0148AE10" Value="C3" />
+            <Line Type="bytes" Address="0x0148AE90" Value="C3" />
+            <Line Type="bytes" Address="0x0148B6A0" Value="C3" />
+            <Line Type="bytes" Address="0x0148B720" Value="C3" />
+            <Line Type="bytes" Address="0x0148B7A0" Value="C3" />
+            <Line Type="bytes" Address="0x02595F89" Value="08000000" />
+            <Line Type="bytes" Address="0x02595F8E" Value="08000000" />
+            <Line Type="bytes" Address="0x02196C3A" Value="08000000" />
+            <Line Type="bytes" Address="0x0259B458" Value="41B80800000090" />
+            <Line Type="bytes" Address="0x02695D04" Value="01" />
+            <Line Type="bytes" Address="0x05522750" Value="01" />
+            <Line Type="bytes" Address="0x0553ACD4" Value="01" />
+            <Line Type="bytes" Address="0x0553AC90" Value="1E" />
+            <Line Type="bytes" Address="0x0553AED0" Value="09000000" />
+            <Line Type="bytes" Address="0x02695CF3" Value="10000000" />
+            <Line Type="bytes" Address="0x026B8620" Value="41B810000000" />
+            <Line Type="bytes" Address="0x026B8634" Value="41C785B878000010000000" />
+            <Line Type="bytes" Address="0x0081CC23" Value="48B80800000000008000" />
+            <Line Type="bytes" Address="0x02434ADA" Value="E99B00000090" />
+            <Line Type="bytes" Address="0x04D29394" Value="0AD7A33B" />
+            <Line Type="bytes" Address="0x04D29398" Value="0AD7A3BB" />
+            <Line Type="bytes" Address="0x02434AE0" Value="51E842A3B8005985C0751585C97411BFD007000039F90F42F950E869B3B80058C3" />
+            <Line Type="bytes" Address="0x02B15A32" Value="E8A9F091FF" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="Disable Motion Blur (Perf Increase)" Note="Disable Motion Blur constructor, which also disables the velomap render, performance increase." Author="Kyo" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x026C2549" Value="00" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="Disable Dynamic Light Shadows (Perf Increase)" Note="Moving lights cast no shadows. Large speed gain, visible change." Author="Kyo" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x026C2538" Value="00" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="lower specific renders (Perf Increase)" Note="lowers res of certain renders (Velomap, Glow, ScaledDepth). Gives a perf increase, no visual differences/conflicts unless you enable SSR patch." Author="Kyo" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x0125B1A3" Value="C7042450000000" />
+            <Line Type="bytes" Address="0x0125B1AA" Value="C74424042D00000090" />
+            <Line Type="bytes" Address="0x0125B1D6" Value="C704245000000090" />
+            <Line Type="bytes" Address="0x0125B1DE" Value="C74424042D0000009090" />
+            <Line Type="bytes" Address="0x026C3DE4" Value="B850000000" />
+            <Line Type="bytes" Address="0x026C3DF0" Value="B82D00000090" />
+            <Line Type="bytes" Address="0x026C45BA" Value="48B8500000002D0000004889842400020000909090" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="Resolution Patch (720p)" Note="" Author="Lance McDonald (manfightdragon)" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes32" Address="0x055289f8" Value="0x00000500" />
+            <Line Type="bytes32" Address="0x055289fc" Value="0x000002d0" />
+            <Line Type="bytes" Address="0x01a44c55" Value="b880070000" />
+            <Line Type="bytes" Address="0x01a44c5a" Value="90" />
+            <Line Type="bytes" Address="0x01a44c5b" Value="90" />
+            <Line Type="bytes" Address="0x01a44c5c" Value="90" />
+            <Line Type="bytes" Address="0x01a44c5d" Value="90" />
+            <Line Type="bytes" Address="0x01a44c5e" Value="c4e1fa2ac8" />
+            <Line Type="bytes" Address="0x01a44c63" Value="b838040000" />
+            <Line Type="bytes" Address="0x01a44c68" Value="90" />
+            <Line Type="bytes" Address="0x01a44c69" Value="90" />
+            <Line Type="bytes" Address="0x01a44c6a" Value="90" />
+            <Line Type="bytes" Address="0x01a44c6b" Value="90" />
+            <Line Type="bytes" Address="0x01a452c7" Value="b880070000" />
+            <Line Type="bytes" Address="0x01a452cc" Value="90" />
+            <Line Type="bytes" Address="0x01a452cd" Value="90" />
+            <Line Type="bytes" Address="0x01a452ce" Value="90" />
+            <Line Type="bytes" Address="0x01a452cf" Value="90" />
+            <Line Type="bytes" Address="0x01a452d0" Value="c4e1fa2ac8" />
+            <Line Type="bytes" Address="0x01a452d5" Value="b838040000" />
+            <Line Type="bytes" Address="0x01a452da" Value="90" />
+            <Line Type="bytes" Address="0x01a452db" Value="90" />
+            <Line Type="bytes" Address="0x01a452dc" Value="90" />
+            <Line Type="bytes" Address="0x01a452dd" Value="90" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="Skip Intro + warning message" Note="" Author="illusion, Kyo" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes32" Address="0x04d99138" Value="0x00000000" />
+            <Line Type="bytes32" Address="0x04d99154" Value="0x00000000" />
+            <Line Type="bytes32" Address="0x04d9916e" Value="0x00000000" />
+            <Line Type="bytes" Address="0x0202EE1C" Value="EB73" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="Disable Chromatic Aberration" Note="Removes the colour fringe at the screen edges." Author="illusion" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x0269faa8" Value="c783ac000000000000009090" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="Disable DoF" Note="Disables Depth of Field" Author="Kyo" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x025D7BBC" Value="E9DF00000090" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="Disable Camera Auto Rotation via Movement" Note="Disables the camera from auto rotating when you move your character around, manual camera movement and lock-on still work." Author="Imedved, Kyo" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x0183c6e8" Value="909090909090909090" />
+            <Line Type="bytes" Address="0x0183c984" Value="909090909090909090" />
+            <Line Type="bytes" Address="0x0183dde6" Value="909090909090909090" />
+            <Line Type="bytes" Address="0x0183c870" Value="909090909090909090" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="Increased camera distance" Note="Playercam further away from player." Author="Kyo" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x0183AE68" Value="E9C30D50039090909090909090" />
+            <Line Type="bytes" Address="0x04D3BC30" Value="C5FA100EC5F2590D24000000C4C17A109588010000E92BF2AFFC" />
+            <Line Type="bytes" Address="0x04D3BC60" Value="0000C03F" />
+            <Line Type="bytes" Address="0x0183A47D" Value="00004040" />
+            <Line Type="bytes" Address="0x0183A87B" Value="00004040" />
+            <Line Type="bytes" Address="0x0183A487" Value="0000C040" />
+            <Line Type="bytes" Address="0x0183A885" Value="0000C040" />
+            <Line Type="bytes" Address="0x0183A491" Value="0000C040" />
+            <Line Type="bytes" Address="0x0183A88F" Value="0000C040" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="Sensitive Analog Input (easier to run)" Note="Normally you walk and don't run until your analog stick moves 90% distance, this lowers that to around ~70% distance or something." Author="Kyo" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0X04D27714" Value="9A99993F" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="Auto-Refill From Storage on Any Area Refresh/Reload" Note="Automatically replenishes eligible consumables from your storage whenever any area is refreshed/reloaded. Lowers your storage inventory the same as the vanilla game, without requiring you to die or return to the Hunter's Dream every time. Uses Bloodborne's native auto-refill-from-storage system. NO free items--just a QoL patch." Author="johnnycoax" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x01d398b1" Value="eb26909090909090" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="Restore Change Appearance Feature" Note="Change your look at the mirror. NOT together with Timing Fix (only with Deltatime). Back up the save first." Author="MadMaxLiS, Mob" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x05480000" Value="4839d173158a01408a32408831880248ffc148ffca4839d172ebc35341544155415641574989f84181384d5342200f8558020000ba10000000418b4410048d48fe81f9fe0f00000f873f0200008d48ff498d741010488b34ce4885f6740e4839d60f86250200004889f2ebcd4889d3458b54100441ffca4183fa100f820b0200004181fa001000000f87fe0100004d8d4c101031c9bfffffffff41bbffffffff4439d17344498b04c94885c07e378d51014439d2732f498b14d14829c24881fa100100007c1f418b94000c01000081faea0b2000750489cfeb0b81fae90b200075034189cbffc1ebb783ffff0f849a0100004183fbff0f84900100004139fb0f838701000041ffc34139fb0f837b01000089fb4d8b24d98d53014439d20f83690100004d8b2cd14d29e54981fd400100000f8c550100004981fd001000000f8f480100004f8b34d94d85f60f8e3b0100004d39e60f83320100004b8d0c304b8d5420ffe898feffff4b8d0c204b8d542cff4c01c2e887feffff4b8d0c304b8d542cff4c01c2e876feffff418d43ff498b04c1498d0c004b8d1430488b4108488942088b41108942108b41148942148b4118ffc08942188b412089422089d94439d97610498b44c9f84c01e8498904c9ffc9ebeb4f8934d94d29c14983e910bb10000000418b4418048d48fe81f9fe0f00000f87950000004189c541ffcd4d8d64" />
+            <Line Type="bytes" Address="0x05480200" Value="181049c7c6121417004c39cb750a49be064a4f515e60620031f64439ee734f498b04f44885c07e428d56014439ea733a498b14d44829c27e314c01c04d89f7410fb6cf85c97423c1e1028d79044839d777128b3c084439df720a4439d77305ffc7893c0849c1ef08ebd5ffc6ebac418b4418048d48ff498d541810488b04ca4885c074084889c3e957ffffff415f415e415d415c5bc3" />
+            <Line Type="bytes" Address="0x054802a0" Value="505152565741504151415241534889e04883e4f04883ec1048890424498bbd68000000e853fdffff488b2424415b415a415941585f5e5a5958498b75684889b578ffffffe96a52e7fc" />
+            <Line Type="bytes" Address="0x022f5548" Value="e953ad1803909090909090" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="Restore Debug Camera" Note="Hold Action (X button) and press the L3 button to cycle through freecam modes." Author="Lance McDonald (manfightdragon)" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x01972998" Value="7416" />
+            <Line Type="bytes" Address="0x0197299a" Value="48394a20" />
+            <Line Type="bytes" Address="0x0197299e" Value="4889c1" />
+            <Line Type="bytes" Address="0x019729a1" Value="7f03" />
+            <Line Type="bytes" Address="0x019729a3" Value="4889d1" />
+            <Line Type="bytes" Address="0x019729a6" Value="4839c1" />
+            <Line Type="bytes" Address="0x019729a9" Value="7405" />
+            <Line Type="bytes" Address="0x019729ab" Value="e979094700" />
+            <Line Type="bytes" Address="0x019729b0" Value="90" />
+            <Line Type="bytes" Address="0x019729b1" Value="90" />
+            <Line Type="bytes" Address="0x019729b2" Value="90" />
+            <Line Type="bytes" Address="0x019729b3" Value="31f6" />
+            <Line Type="bytes" Address="0x019729b5" Value="e8f63ad9ff" />
+            <Line Type="bytes" Address="0x019729ba" Value="e972094700" />
+            <Line Type="bytes" Address="0x01de3328" Value="c3" />
+            <Line Type="bytes" Address="0x01de3329" Value="c6413001" />
+            <Line Type="bytes" Address="0x01de332d" Value="488b4128" />
+            <Line Type="bytes" Address="0x01de3331" Value="90" />
+            <Line Type="bytes" Address="0x01de3332" Value="90" />
+            <Line Type="bytes" Address="0x01de3333" Value="90" />
+            <Line Type="bytes" Address="0x01de3334" Value="90" />
+            <Line Type="bytes" Address="0x01de3335" Value="90" />
+            <Line Type="bytes" Address="0x01de3336" Value="90" />
+            <Line Type="bytes" Address="0x01de3337" Value="50" />
+            <Line Type="bytes" Address="0x01de3338" Value="be08000000" />
+            <Line Type="bytes" Address="0x01de333d" Value="4889c7" />
+            <Line Type="bytes" Address="0x01de3340" Value="e81be95aff" />
+            <Line Type="bytes" Address="0x01de3345" Value="84c0" />
+            <Line Type="bytes" Address="0x01de3347" Value="0f84ff000000" />
+            <Line Type="bytes" Address="0x01de334d" Value="4180bc24c400000001" />
+            <Line Type="bytes" Address="0x01de3356" Value="7416" />
+            <Line Type="bytes" Address="0x01de3358" Value="41c68424c400000001" />
+            <Line Type="bytes" Address="0x01de3361" Value="41c6855001000001" />
+            <Line Type="bytes" Address="0x01de3369" Value="e929000000" />
+            <Line Type="bytes" Address="0x01de336e" Value="4180bd5001000000" />
+            <Line Type="bytes" Address="0x01de3376" Value="7413" />
+            <Line Type="bytes" Address="0x01de3378" Value="41c6855001000000" />
+            <Line Type="bytes" Address="0x01de3380" Value="41c68424c800000001" />
+            <Line Type="bytes" Address="0x01de3389" Value="eb0c" />
+            <Line Type="bytes" Address="0x01de338b" Value="49c78424c400000000000000" />
+            <Line Type="bytes" Address="0x01de3397" Value="498b8c24d0000000" />
+            <Line Type="bytes" Address="0x01de339f" Value="41807c244800" />
+            <Line Type="bytes" Address="0x01de33a5" Value="0f844c000000" />
+            <Line Type="bytes" Address="0x01de33ab" Value="c4c17828442450" />
+            <Line Type="bytes" Address="0x01de33b2" Value="c5f8294110" />
+            <Line Type="bytes" Address="0x01de33b7" Value="c4c17828442460" />
+            <Line Type="bytes" Address="0x01de33be" Value="c5f8294120" />
+            <Line Type="bytes" Address="0x01de33c3" Value="c4c17828442470" />
+            <Line Type="bytes" Address="0x01de33ca" Value="c5f8294130" />
+            <Line Type="bytes" Address="0x01de33cf" Value="c4c17828842480000000" />
+            <Line Type="bytes" Address="0x01de33d9" Value="c5f8294140" />
+            <Line Type="bytes" Address="0x01de33de" Value="498b8c24d0000000" />
+            <Line Type="bytes" Address="0x01de33e6" Value="c4c17a1044244c" />
+            <Line Type="bytes" Address="0x01de33ed" Value="c5fa114150" />
+            <Line Type="bytes" Address="0x01de33f2" Value="e955000000" />
+            <Line Type="bytes" Address="0x01de33f7" Value="498b542410" />
+            <Line Type="bytes" Address="0x01de33fc" Value="c5fa104250" />
+            <Line Type="bytes" Address="0x01de3401" Value="c5fa114150" />
+            <Line Type="bytes" Address="0x01de3406" Value="c5fa104254" />
+            <Line Type="bytes" Address="0x01de340b" Value="c5fa114154" />
+            <Line Type="bytes" Address="0x01de3410" Value="c5fa104258" />
+            <Line Type="bytes" Address="0x01de3415" Value="c5fa114158" />
+            <Line Type="bytes" Address="0x01de341a" Value="c5fa10425c" />
+            <Line Type="bytes" Address="0x01de341f" Value="c5fa11415c" />
+            <Line Type="bytes" Address="0x01de3424" Value="c5f8284210" />
+            <Line Type="bytes" Address="0x01de3429" Value="c5f8284a20" />
+            <Line Type="bytes" Address="0x01de342e" Value="c5f8285230" />
+            <Line Type="bytes" Address="0x01de3433" Value="c5f8285a40" />
+            <Line Type="bytes" Address="0x01de3438" Value="c5f8294110" />
+            <Line Type="bytes" Address="0x01de343d" Value="c5f8294920" />
+            <Line Type="bytes" Address="0x01de3442" Value="c5f8295130" />
+            <Line Type="bytes" Address="0x01de3447" Value="c5f8295940" />
+            <Line Type="bytes" Address="0x01de344c" Value="4180bc24c400000001" />
+            <Line Type="bytes" Address="0x01de3455" Value="7513" />
+            <Line Type="bytes" Address="0x01de3457" Value="4180bc24c800000000" />
+            <Line Type="bytes" Address="0x01de3460" Value="7508" />
+            <Line Type="bytes" Address="0x01de3462" Value="41c6855001000001" />
+            <Line Type="bytes" Address="0x01de346a" Value="58" />
+            <Line Type="bytes" Address="0x01de346b" Value="be41000000" />
+            <Line Type="bytes" Address="0x01de3470" Value="4889c7" />
+            <Line Type="bytes" Address="0x01de3473" Value="e8e8e75aff" />
+            <Line Type="bytes" Address="0x01de3478" Value="84c0" />
+            <Line Type="bytes" Address="0x01de347a" Value="7408" />
+            <Line Type="bytes" Address="0x01de347c" Value="41c6855001000000" />
+            <Line Type="bytes" Address="0x01de3484" Value="4180bd5001000000" />
+            <Line Type="bytes" Address="0x01de348c" Value="740a" />
+            <Line Type="bytes" Address="0x01de348e" Value="41c6855101000001" />
+            <Line Type="bytes" Address="0x01de3496" Value="eb08" />
+            <Line Type="bytes" Address="0x01de3498" Value="41c6855101000000" />
+            <Line Type="bytes" Address="0x01de34a0" Value="90" />
+            <Line Type="bytes" Address="0x01de34a1" Value="90" />
+            <Line Type="bytes" Address="0x01de34a2" Value="90" />
+            <Line Type="bytes" Address="0x01de34a3" Value="90" />
+            <Line Type="bytes" Address="0x01de34a4" Value="90" />
+            <Line Type="bytes" Address="0x01de34a5" Value="90" />
+            <Line Type="bytes" Address="0x01de34a6" Value="90" />
+            <Line Type="bytes" Address="0x01de34a7" Value="90" />
+            <Line Type="bytes" Address="0x01de34a8" Value="90" />
+            <Line Type="bytes" Address="0x01de34a9" Value="90" />
+            <Line Type="bytes" Address="0x01de34aa" Value="90" />
+            <Line Type="bytes" Address="0x01de34ab" Value="90" />
+            <Line Type="bytes" Address="0x01de34ac" Value="90" />
+            <Line Type="bytes" Address="0x01de34ad" Value="90" />
+            <Line Type="bytes" Address="0x01de34ae" Value="90" />
+            <Line Type="bytes" Address="0x01de34af" Value="90" />
+            <Line Type="bytes" Address="0x01de34b0" Value="90" />
+            <Line Type="bytes" Address="0x01de34b1" Value="90" />
+            <Line Type="bytes" Address="0x01de34b2" Value="90" />
+            <Line Type="bytes" Address="0x01de34b3" Value="90" />
+            <Line Type="bytes" Address="0x01de34b4" Value="90" />
+            <Line Type="bytes" Address="0x01de34b5" Value="90" />
+            <Line Type="bytes" Address="0x01de34b6" Value="90" />
+            <Line Type="bytes" Address="0x01de34b7" Value="90" />
+            <Line Type="bytes" Address="0x01de34b8" Value="90" />
+            <Line Type="bytes" Address="0x01de34b9" Value="90" />
+            <Line Type="bytes" Address="0x01de34ba" Value="90" />
+            <Line Type="bytes" Address="0x01de34bb" Value="90" />
+            <Line Type="bytes" Address="0x01de34bc" Value="90" />
+            <Line Type="bytes" Address="0x01de34bd" Value="90" />
+            <Line Type="bytes" Address="0x01de34be" Value="90" />
+            <Line Type="bytes" Address="0x01de34bf" Value="90" />
+            <Line Type="bytes" Address="0x01de34c0" Value="90" />
+            <Line Type="bytes" Address="0x01de34c1" Value="90" />
+            <Line Type="bytes" Address="0x01de34c2" Value="90" />
+            <Line Type="bytes" Address="0x01de34c3" Value="90" />
+            <Line Type="bytes" Address="0x01de34c4" Value="90" />
+            <Line Type="bytes" Address="0x01de34c5" Value="90" />
+            <Line Type="bytes" Address="0x01de34c6" Value="90" />
+            <Line Type="bytes" Address="0x01de34c7" Value="90" />
+            <Line Type="bytes" Address="0x01de34c8" Value="90" />
+            <Line Type="bytes" Address="0x01de34c9" Value="90" />
+            <Line Type="bytes" Address="0x01de34ca" Value="90" />
+            <Line Type="bytes" Address="0x01de34cb" Value="90" />
+            <Line Type="bytes" Address="0x01de34cc" Value="90" />
+            <Line Type="bytes" Address="0x01de34cd" Value="90" />
+            <Line Type="bytes" Address="0x01de34ce" Value="90" />
+            <Line Type="bytes" Address="0x01de34cf" Value="90" />
+            <Line Type="bytes" Address="0x01de34d0" Value="90" />
+            <Line Type="bytes" Address="0x01de34d1" Value="90" />
+            <Line Type="bytes" Address="0x01de34d2" Value="90" />
+            <Line Type="bytes" Address="0x01de34d3" Value="90" />
+            <Line Type="bytes" Address="0x01de34d4" Value="90" />
+            <Line Type="bytes" Address="0x01de34d5" Value="90" />
+            <Line Type="bytes" Address="0x01de34d6" Value="90" />
+            <Line Type="bytes" Address="0x01de34d7" Value="90" />
+            <Line Type="bytes" Address="0x01de34d8" Value="90" />
+            <Line Type="bytes" Address="0x01de34d9" Value="90" />
+            <Line Type="bytes" Address="0x01de34da" Value="90" />
+            <Line Type="bytes" Address="0x01de34db" Value="90" />
+            <Line Type="bytes" Address="0x01de34dc" Value="90" />
+            <Line Type="bytes" Address="0x01de34dd" Value="90" />
+            <Line Type="bytes" Address="0x01de34de" Value="90" />
+            <Line Type="bytes" Address="0x01de34df" Value="90" />
+            <Line Type="bytes" Address="0x01de34e0" Value="90" />
+            <Line Type="bytes" Address="0x01de34e1" Value="90" />
+            <Line Type="bytes" Address="0x01de34e2" Value="90" />
+            <Line Type="bytes" Address="0x01de34e3" Value="90" />
+            <Line Type="bytes" Address="0x01de34e4" Value="90" />
+            <Line Type="bytes" Address="0x01de34e5" Value="90" />
+            <Line Type="bytes" Address="0x01de34e6" Value="90" />
+            <Line Type="bytes" Address="0x01de34e7" Value="90" />
+            <Line Type="bytes" Address="0x01de34e8" Value="90" />
+            <Line Type="bytes" Address="0x01de34e9" Value="90" />
+            <Line Type="bytes" Address="0x01de34ea" Value="90" />
+            <Line Type="bytes" Address="0x01de34eb" Value="90" />
+            <Line Type="bytes" Address="0x01de34ec" Value="90" />
+            <Line Type="bytes" Address="0x01de34ed" Value="90" />
+            <Line Type="bytes" Address="0x01de34ee" Value="90" />
+            <Line Type="bytes" Address="0x01de34ef" Value="90" />
+            <Line Type="bytes" Address="0x01de34f0" Value="90" />
+            <Line Type="bytes" Address="0x01de34f1" Value="90" />
+            <Line Type="bytes" Address="0x01de34f2" Value="90" />
+            <Line Type="bytes" Address="0x01de34f3" Value="90" />
+            <Line Type="bytes" Address="0x01de34f4" Value="90" />
+            <Line Type="bytes" Address="0x01de34f5" Value="90" />
+            <Line Type="bytes" Address="0x01de34f6" Value="90" />
+            <Line Type="bytes" Address="0x01de34f7" Value="90" />
+            <Line Type="bytes" Address="0x01de34f8" Value="90" />
+            <Line Type="bytes" Address="0x01de34f9" Value="90" />
+            <Line Type="bytes" Address="0x01de34fa" Value="90" />
+            <Line Type="bytes" Address="0x01de34fb" Value="90" />
+            <Line Type="bytes" Address="0x01de34fc" Value="90" />
+            <Line Type="bytes" Address="0x01de34fd" Value="90" />
+            <Line Type="bytes" Address="0x01de34fe" Value="90" />
+            <Line Type="bytes" Address="0x01de34ff" Value="90" />
+            <Line Type="bytes" Address="0x01de3500" Value="90" />
+            <Line Type="bytes" Address="0x01de3501" Value="90" />
+            <Line Type="bytes" Address="0x01de3502" Value="90" />
+            <Line Type="bytes" Address="0x01de3503" Value="90" />
+            <Line Type="bytes" Address="0x01de3504" Value="90" />
+            <Line Type="bytes" Address="0x01de3505" Value="90" />
+            <Line Type="bytes" Address="0x01de3506" Value="90" />
+            <Line Type="bytes" Address="0x01de3507" Value="90" />
+            <Line Type="bytes" Address="0x01de3508" Value="90" />
+            <Line Type="bytes" Address="0x01de3509" Value="90" />
+            <Line Type="bytes" Address="0x01de350a" Value="90" />
+            <Line Type="bytes" Address="0x01de350b" Value="90" />
+            <Line Type="bytes" Address="0x01de350c" Value="90" />
+            <Line Type="bytes" Address="0x01de350d" Value="90" />
+            <Line Type="bytes" Address="0x01de350e" Value="90" />
+            <Line Type="bytes" Address="0x01de350f" Value="90" />
+            <Line Type="bytes" Address="0x01de3510" Value="90" />
+            <Line Type="bytes" Address="0x01de3511" Value="90" />
+            <Line Type="bytes" Address="0x01de3512" Value="90" />
+            <Line Type="bytes" Address="0x01de3513" Value="90" />
+            <Line Type="bytes" Address="0x01de3514" Value="90" />
+            <Line Type="bytes" Address="0x01de3515" Value="90" />
+            <Line Type="bytes" Address="0x01de3516" Value="90" />
+            <Line Type="bytes" Address="0x01de3517" Value="90" />
+            <Line Type="bytes" Address="0x01de3518" Value="90" />
+            <Line Type="bytes" Address="0x01de3519" Value="90" />
+            <Line Type="bytes" Address="0x01de351a" Value="90" />
+            <Line Type="bytes" Address="0x01de351b" Value="90" />
+            <Line Type="bytes" Address="0x01de351c" Value="90" />
+            <Line Type="bytes" Address="0x01de351d" Value="90" />
+            <Line Type="bytes" Address="0x01de351e" Value="90" />
+            <Line Type="bytes" Address="0x01de351f" Value="90" />
+            <Line Type="bytes" Address="0x01de3520" Value="90" />
+            <Line Type="bytes" Address="0x01de3521" Value="90" />
+            <Line Type="bytes" Address="0x01de3522" Value="90" />
+            <Line Type="bytes" Address="0x01de3523" Value="90" />
+            <Line Type="bytes" Address="0x01de3524" Value="90" />
+            <Line Type="bytes" Address="0x01de3525" Value="90" />
+            <Line Type="bytes" Address="0x01de3526" Value="90" />
+            <Line Type="bytes" Address="0x01de3527" Value="90" />
+            <Line Type="bytes" Address="0x01de3528" Value="90" />
+            <Line Type="bytes" Address="0x01de3529" Value="90" />
+            <Line Type="bytes" Address="0x01de352a" Value="90" />
+            <Line Type="bytes" Address="0x01de352b" Value="90" />
+            <Line Type="bytes" Address="0x01de352c" Value="90" />
+            <Line Type="bytes" Address="0x01de352d" Value="90" />
+            <Line Type="bytes" Address="0x01de352e" Value="90" />
+            <Line Type="bytes" Address="0x01de352f" Value="90" />
+            <Line Type="bytes" Address="0x01de3530" Value="90" />
+            <Line Type="bytes" Address="0x01de3531" Value="90" />
+            <Line Type="bytes" Address="0x01de3532" Value="90" />
+            <Line Type="bytes" Address="0x01de3533" Value="90" />
+            <Line Type="bytes" Address="0x01de3534" Value="90" />
+            <Line Type="bytes" Address="0x01de3535" Value="90" />
+            <Line Type="bytes" Address="0x01de3536" Value="90" />
+            <Line Type="bytes" Address="0x01de3537" Value="90" />
+            <Line Type="bytes" Address="0x01de3538" Value="90" />
+            <Line Type="bytes" Address="0x01de3539" Value="90" />
+            <Line Type="bytes" Address="0x01de353a" Value="90" />
+            <Line Type="bytes" Address="0x01de353b" Value="90" />
+            <Line Type="bytes" Address="0x01de353c" Value="90" />
+            <Line Type="bytes" Address="0x01de353d" Value="90" />
+            <Line Type="bytes" Address="0x01de353e" Value="90" />
+            <Line Type="bytes" Address="0x01de353f" Value="90" />
+            <Line Type="bytes" Address="0x01de3540" Value="90" />
+            <Line Type="bytes" Address="0x01de3541" Value="90" />
+            <Line Type="bytes" Address="0x01de3542" Value="90" />
+            <Line Type="bytes" Address="0x01de3543" Value="90" />
+            <Line Type="bytes" Address="0x01de3544" Value="90" />
+            <Line Type="bytes" Address="0x01de3545" Value="90" />
+            <Line Type="bytes" Address="0x01de3546" Value="90" />
+            <Line Type="bytes" Address="0x01de3547" Value="90" />
+            <Line Type="bytes" Address="0x01de3548" Value="90" />
+            <Line Type="bytes" Address="0x01de3549" Value="90" />
+            <Line Type="bytes" Address="0x01de354a" Value="90" />
+            <Line Type="bytes" Address="0x01de354b" Value="90" />
+            <Line Type="bytes" Address="0x01de354c" Value="90" />
+            <Line Type="bytes" Address="0x01de354d" Value="90" />
+            <Line Type="bytes" Address="0x01de354e" Value="90" />
+            <Line Type="bytes" Address="0x01de354f" Value="90" />
+            <Line Type="bytes" Address="0x01de3550" Value="90" />
+            <Line Type="bytes" Address="0x01de3551" Value="90" />
+            <Line Type="bytes" Address="0x01de3552" Value="90" />
+            <Line Type="bytes" Address="0x01de3553" Value="90" />
+            <Line Type="bytes" Address="0x01de3554" Value="90" />
+            <Line Type="bytes" Address="0x01de3555" Value="90" />
+            <Line Type="bytes" Address="0x01de3556" Value="90" />
+            <Line Type="bytes" Address="0x01de3557" Value="90" />
+            <Line Type="bytes" Address="0x01de3558" Value="90" />
+            <Line Type="bytes" Address="0x01de3559" Value="90" />
+            <Line Type="bytes" Address="0x01de355a" Value="90" />
+            <Line Type="bytes" Address="0x01de355b" Value="90" />
+            <Line Type="bytes" Address="0x01de355c" Value="90" />
+            <Line Type="bytes" Address="0x01de355d" Value="90" />
+            <Line Type="bytes" Address="0x01de355e" Value="90" />
+            <Line Type="bytes" Address="0x01de355f" Value="90" />
+            <Line Type="bytes" Address="0x01de3560" Value="90" />
+            <Line Type="bytes" Address="0x01de3561" Value="90" />
+            <Line Type="bytes" Address="0x01de3562" Value="90" />
+            <Line Type="bytes" Address="0x01de3563" Value="90" />
+            <Line Type="bytes" Address="0x01de3564" Value="90" />
+            <Line Type="bytes" Address="0x01de3565" Value="90" />
+            <Line Type="bytes" Address="0x01de3566" Value="90" />
+            <Line Type="bytes" Address="0x01de3567" Value="90" />
+            <Line Type="bytes" Address="0x01de3568" Value="90" />
+            <Line Type="bytes" Address="0x01de3569" Value="90" />
+            <Line Type="bytes" Address="0x01de356a" Value="90" />
+            <Line Type="bytes" Address="0x01de356b" Value="90" />
+            <Line Type="bytes" Address="0x01de356c" Value="90" />
+            <Line Type="bytes" Address="0x01de356d" Value="90" />
+            <Line Type="bytes" Address="0x01de356e" Value="90" />
+            <Line Type="bytes" Address="0x01de356f" Value="90" />
+            <Line Type="bytes" Address="0x01de3570" Value="90" />
+            <Line Type="bytes" Address="0x01de3571" Value="90" />
+            <Line Type="bytes" Address="0x01de3572" Value="90" />
+            <Line Type="bytes" Address="0x01de3573" Value="90" />
+            <Line Type="bytes" Address="0x01de3574" Value="90" />
+            <Line Type="bytes" Address="0x01de3575" Value="90" />
+            <Line Type="bytes" Address="0x01de3576" Value="90" />
+            <Line Type="bytes" Address="0x01de3577" Value="90" />
+            <Line Type="bytes" Address="0x01de3578" Value="90" />
+            <Line Type="bytes" Address="0x01de3579" Value="90" />
+            <Line Type="bytes" Address="0x01de357a" Value="90" />
+            <Line Type="bytes" Address="0x01de357b" Value="90" />
+            <Line Type="bytes" Address="0x01de357c" Value="90" />
+            <Line Type="bytes" Address="0x01de357d" Value="90" />
+            <Line Type="bytes" Address="0x01de357e" Value="90" />
+            <Line Type="bytes" Address="0x01de357f" Value="90" />
+            <Line Type="bytes" Address="0x01de3580" Value="90" />
+            <Line Type="bytes" Address="0x01de3581" Value="90" />
+            <Line Type="bytes" Address="0x01de3582" Value="90" />
+            <Line Type="bytes" Address="0x01de3583" Value="90" />
+            <Line Type="bytes" Address="0x01de3584" Value="90" />
+            <Line Type="bytes" Address="0x01de3585" Value="90" />
+            <Line Type="bytes" Address="0x01de3586" Value="90" />
+            <Line Type="bytes" Address="0x01de3587" Value="90" />
+            <Line Type="bytes" Address="0x01de3588" Value="90" />
+            <Line Type="bytes" Address="0x01de3589" Value="90" />
+            <Line Type="bytes" Address="0x01de358a" Value="90" />
+            <Line Type="bytes" Address="0x01de358b" Value="90" />
+            <Line Type="bytes" Address="0x01de358c" Value="90" />
+            <Line Type="bytes" Address="0x01de358d" Value="90" />
+            <Line Type="bytes" Address="0x01de358e" Value="90" />
+            <Line Type="bytes" Address="0x01de358f" Value="90" />
+            <Line Type="bytes" Address="0x01de3590" Value="90" />
+            <Line Type="bytes" Address="0x01de3591" Value="90" />
+            <Line Type="bytes" Address="0x01de3592" Value="90" />
+            <Line Type="bytes" Address="0x01de3593" Value="90" />
+            <Line Type="bytes" Address="0x01de3594" Value="90" />
+            <Line Type="bytes" Address="0x01de3595" Value="90" />
+            <Line Type="bytes" Address="0x01de3596" Value="90" />
+            <Line Type="bytes" Address="0x01de3597" Value="90" />
+            <Line Type="bytes" Address="0x01de3598" Value="90" />
+            <Line Type="bytes" Address="0x01de3599" Value="90" />
+            <Line Type="bytes" Address="0x01de359a" Value="90" />
+            <Line Type="bytes" Address="0x01de359b" Value="90" />
+            <Line Type="bytes" Address="0x01de359c" Value="90" />
+            <Line Type="bytes" Address="0x01de359d" Value="90" />
+            <Line Type="bytes" Address="0x01de359e" Value="90" />
+            <Line Type="bytes" Address="0x01de359f" Value="90" />
+            <Line Type="bytes" Address="0x01de35a0" Value="90" />
+            <Line Type="bytes" Address="0x01de35a1" Value="90" />
+            <Line Type="bytes" Address="0x01de35a2" Value="90" />
+            <Line Type="bytes" Address="0x01de35a3" Value="90" />
+            <Line Type="bytes" Address="0x01de35a4" Value="90" />
+            <Line Type="bytes" Address="0x01de35a5" Value="90" />
+            <Line Type="bytes" Address="0x01de35a6" Value="90" />
+            <Line Type="bytes" Address="0x01de35a7" Value="90" />
+            <Line Type="bytes" Address="0x01de35a8" Value="90" />
+            <Line Type="bytes" Address="0x01de35a9" Value="90" />
+            <Line Type="bytes" Address="0x01de35aa" Value="90" />
+            <Line Type="bytes" Address="0x01de35ab" Value="90" />
+            <Line Type="bytes" Address="0x01de35ac" Value="90" />
+            <Line Type="bytes" Address="0x01de35ad" Value="90" />
+            <Line Type="bytes" Address="0x01de35ae" Value="90" />
+            <Line Type="bytes" Address="0x01de35af" Value="90" />
+            <Line Type="bytes" Address="0x01de35b0" Value="90" />
+            <Line Type="bytes" Address="0x01de35b1" Value="90" />
+            <Line Type="bytes" Address="0x01de35b2" Value="90" />
+            <Line Type="bytes" Address="0x01de35b3" Value="90" />
+            <Line Type="bytes" Address="0x01de35b4" Value="90" />
+            <Line Type="bytes" Address="0x01de35b5" Value="90" />
+            <Line Type="bytes" Address="0x01de35b6" Value="90" />
+            <Line Type="bytes" Address="0x01de35b7" Value="90" />
+            <Line Type="bytes" Address="0x01de35b8" Value="90" />
+            <Line Type="bytes" Address="0x01de35b9" Value="90" />
+            <Line Type="bytes" Address="0x01de35ba" Value="90" />
+            <Line Type="bytes" Address="0x01de35bb" Value="90" />
+            <Line Type="bytes" Address="0x01de35bc" Value="90" />
+            <Line Type="bytes" Address="0x01de35bd" Value="90" />
+            <Line Type="bytes" Address="0x01de35be" Value="90" />
+            <Line Type="bytes" Address="0x01de35bf" Value="90" />
+            <Line Type="bytes" Address="0x01de35c0" Value="90" />
+            <Line Type="bytes" Address="0x01de35c1" Value="90" />
+            <Line Type="bytes" Address="0x01de35c2" Value="90" />
+            <Line Type="bytes" Address="0x01de35c3" Value="90" />
+            <Line Type="bytes" Address="0x01de35c4" Value="90" />
+            <Line Type="bytes" Address="0x01de35c5" Value="90" />
+            <Line Type="bytes" Address="0x01de35c6" Value="90" />
+            <Line Type="bytes" Address="0x01de35c7" Value="90" />
+            <Line Type="bytes" Address="0x01de35c8" Value="90" />
+            <Line Type="bytes" Address="0x01de35c9" Value="90" />
+            <Line Type="bytes" Address="0x01de35ca" Value="90" />
+            <Line Type="bytes" Address="0x01de35cb" Value="90" />
+            <Line Type="bytes" Address="0x01de35cc" Value="90" />
+            <Line Type="bytes" Address="0x01de35cd" Value="90" />
+            <Line Type="bytes" Address="0x01de35ce" Value="90" />
+            <Line Type="bytes" Address="0x01de35cf" Value="90" />
+            <Line Type="bytes" Address="0x01de35d0" Value="90" />
+            <Line Type="bytes" Address="0x01de35d1" Value="90" />
+            <Line Type="bytes" Address="0x01de35d2" Value="90" />
+            <Line Type="bytes" Address="0x01de35d3" Value="90" />
+            <Line Type="bytes" Address="0x01de35d4" Value="90" />
+            <Line Type="bytes" Address="0x01de35d5" Value="90" />
+            <Line Type="bytes" Address="0x01de35d6" Value="90" />
+            <Line Type="bytes" Address="0x01de35d7" Value="90" />
+            <Line Type="bytes" Address="0x01de35d8" Value="90" />
+            <Line Type="bytes" Address="0x01de35d9" Value="90" />
+            <Line Type="bytes" Address="0x01de35da" Value="90" />
+            <Line Type="bytes" Address="0x01de35db" Value="90" />
+            <Line Type="bytes" Address="0x01de35dc" Value="90" />
+            <Line Type="bytes" Address="0x01de35dd" Value="90" />
+            <Line Type="bytes" Address="0x01de35de" Value="90" />
+            <Line Type="bytes" Address="0x01de35df" Value="90" />
+            <Line Type="bytes" Address="0x01de35e0" Value="90" />
+            <Line Type="bytes" Address="0x01de35e1" Value="90" />
+            <Line Type="bytes" Address="0x01de35e2" Value="90" />
+            <Line Type="bytes" Address="0x01de35e3" Value="90" />
+            <Line Type="bytes" Address="0x01de35e4" Value="90" />
+            <Line Type="bytes" Address="0x01de35e5" Value="90" />
+            <Line Type="bytes" Address="0x01de35e6" Value="90" />
+            <Line Type="bytes" Address="0x01de35e7" Value="90" />
+            <Line Type="bytes" Address="0x01de35e8" Value="90" />
+            <Line Type="bytes" Address="0x01de35e9" Value="90" />
+            <Line Type="bytes" Address="0x01de35ea" Value="90" />
+            <Line Type="bytes" Address="0x01de35eb" Value="90" />
+            <Line Type="bytes" Address="0x01de35ec" Value="90" />
+            <Line Type="bytes" Address="0x01de35ed" Value="90" />
+            <Line Type="bytes" Address="0x01de35ee" Value="90" />
+            <Line Type="bytes" Address="0x01de35ef" Value="90" />
+            <Line Type="bytes" Address="0x01de35f0" Value="90" />
+            <Line Type="bytes" Address="0x01de35f1" Value="90" />
+            <Line Type="bytes" Address="0x01de35f2" Value="90" />
+            <Line Type="bytes" Address="0x01de35f3" Value="90" />
+            <Line Type="bytes" Address="0x01de35f4" Value="90" />
+            <Line Type="bytes" Address="0x01de35f5" Value="90" />
+            <Line Type="bytes" Address="0x01de35f6" Value="90" />
+            <Line Type="bytes" Address="0x01de35f7" Value="90" />
+            <Line Type="bytes" Address="0x01de35f8" Value="90" />
+            <Line Type="bytes" Address="0x01de35f9" Value="90" />
+            <Line Type="bytes" Address="0x01de35fa" Value="90" />
+            <Line Type="bytes" Address="0x01de35fb" Value="90" />
+            <Line Type="bytes" Address="0x01de35fc" Value="90" />
+            <Line Type="bytes" Address="0x01de35fd" Value="90" />
+            <Line Type="bytes" Address="0x01de35fe" Value="90" />
+            <Line Type="bytes" Address="0x01de35ff" Value="90" />
+            <Line Type="bytes" Address="0x01de3600" Value="90" />
+            <Line Type="bytes" Address="0x01de3601" Value="90" />
+            <Line Type="bytes" Address="0x01de3602" Value="90" />
+            <Line Type="bytes" Address="0x01de3603" Value="90" />
+            <Line Type="bytes" Address="0x01de3604" Value="90" />
+            <Line Type="bytes" Address="0x01de3605" Value="90" />
+            <Line Type="bytes" Address="0x01de3606" Value="90" />
+            <Line Type="bytes" Address="0x01de3607" Value="90" />
+            <Line Type="bytes" Address="0x01de3608" Value="90" />
+            <Line Type="bytes" Address="0x01de3609" Value="90" />
+            <Line Type="bytes" Address="0x01de360a" Value="90" />
+            <Line Type="bytes" Address="0x01de360b" Value="90" />
+            <Line Type="bytes" Address="0x01de360c" Value="90" />
+            <Line Type="bytes" Address="0x01de360d" Value="90" />
+            <Line Type="bytes" Address="0x01de360e" Value="90" />
+            <Line Type="bytes" Address="0x01de360f" Value="90" />
+            <Line Type="bytes" Address="0x01de3610" Value="90" />
+            <Line Type="bytes" Address="0x01de3611" Value="90" />
+            <Line Type="bytes" Address="0x01de3612" Value="90" />
+            <Line Type="bytes" Address="0x01de3613" Value="90" />
+            <Line Type="bytes" Address="0x01de3614" Value="90" />
+            <Line Type="bytes" Address="0x01de3615" Value="90" />
+            <Line Type="bytes" Address="0x01de3616" Value="90" />
+            <Line Type="bytes" Address="0x01de3617" Value="90" />
+            <Line Type="bytes" Address="0x01de3618" Value="90" />
+            <Line Type="bytes" Address="0x01de3619" Value="90" />
+            <Line Type="bytes" Address="0x01de361a" Value="90" />
+            <Line Type="bytes" Address="0x01de361b" Value="90" />
+            <Line Type="bytes" Address="0x01de361c" Value="90" />
+            <Line Type="bytes" Address="0x01de361d" Value="90" />
+            <Line Type="bytes" Address="0x01de361e" Value="90" />
+            <Line Type="bytes" Address="0x01de361f" Value="90" />
+            <Line Type="bytes" Address="0x01de3620" Value="90" />
+            <Line Type="bytes" Address="0x01de3621" Value="90" />
+            <Line Type="bytes" Address="0x01de3622" Value="90" />
+            <Line Type="bytes" Address="0x01de3623" Value="90" />
+            <Line Type="bytes" Address="0x01de3624" Value="90" />
+            <Line Type="bytes" Address="0x01de3625" Value="90" />
+            <Line Type="bytes" Address="0x01de3626" Value="90" />
+            <Line Type="bytes" Address="0x01de3627" Value="90" />
+            <Line Type="bytes" Address="0x01de3628" Value="90" />
+            <Line Type="bytes" Address="0x01de3629" Value="90" />
+            <Line Type="bytes" Address="0x01de362a" Value="90" />
+            <Line Type="bytes" Address="0x01de362b" Value="90" />
+            <Line Type="bytes" Address="0x01de362c" Value="90" />
+            <Line Type="bytes" Address="0x01de362d" Value="90" />
+            <Line Type="bytes" Address="0x01de362e" Value="90" />
+            <Line Type="bytes" Address="0x01de362f" Value="90" />
+            <Line Type="bytes" Address="0x01de3630" Value="90" />
+            <Line Type="bytes" Address="0x01de3631" Value="90" />
+            <Line Type="bytes" Address="0x01de3632" Value="90" />
+            <Line Type="bytes" Address="0x01de3633" Value="90" />
+            <Line Type="bytes" Address="0x01de3634" Value="90" />
+            <Line Type="bytes" Address="0x01de3635" Value="90" />
+            <Line Type="bytes" Address="0x01de3636" Value="90" />
+            <Line Type="bytes" Address="0x01de3637" Value="90" />
+            <Line Type="bytes" Address="0x01de3638" Value="90" />
+            <Line Type="bytes" Address="0x01de3639" Value="90" />
+            <Line Type="bytes" Address="0x01de363a" Value="90" />
+            <Line Type="bytes" Address="0x01de363b" Value="90" />
+            <Line Type="bytes" Address="0x01de363c" Value="90" />
+            <Line Type="bytes" Address="0x01de363d" Value="90" />
+            <Line Type="bytes" Address="0x01de363e" Value="90" />
+            <Line Type="bytes" Address="0x01de363f" Value="90" />
+            <Line Type="bytes" Address="0x01de3640" Value="90" />
+            <Line Type="bytes" Address="0x01de3641" Value="90" />
+            <Line Type="bytes" Address="0x01de3642" Value="90" />
+            <Line Type="bytes" Address="0x01de3643" Value="90" />
+            <Line Type="bytes" Address="0x01de3644" Value="90" />
+            <Line Type="bytes" Address="0x01de3645" Value="90" />
+            <Line Type="bytes" Address="0x01de3646" Value="90" />
+            <Line Type="bytes" Address="0x01de3647" Value="90" />
+            <Line Type="bytes" Address="0x01de3648" Value="90" />
+            <Line Type="bytes" Address="0x01de3649" Value="90" />
+            <Line Type="bytes" Address="0x01de364a" Value="90" />
+            <Line Type="bytes" Address="0x01de364b" Value="90" />
+            <Line Type="bytes" Address="0x01de364c" Value="90" />
+            <Line Type="bytes" Address="0x01de364d" Value="90" />
+            <Line Type="bytes" Address="0x01de364e" Value="90" />
+            <Line Type="bytes" Address="0x01de364f" Value="90" />
+            <Line Type="bytes" Address="0x01de3650" Value="90" />
+            <Line Type="bytes" Address="0x01de3651" Value="90" />
+            <Line Type="bytes" Address="0x01de3652" Value="90" />
+            <Line Type="bytes" Address="0x01de3653" Value="90" />
+            <Line Type="bytes" Address="0x01de3654" Value="90" />
+            <Line Type="bytes" Address="0x01de3655" Value="90" />
+            <Line Type="bytes" Address="0x01de3656" Value="90" />
+            <Line Type="bytes" Address="0x01de3657" Value="90" />
+            <Line Type="bytes" Address="0x01de3658" Value="90" />
+            <Line Type="bytes" Address="0x01de3659" Value="90" />
+            <Line Type="bytes" Address="0x01de365a" Value="90" />
+            <Line Type="bytes" Address="0x01de365b" Value="90" />
+            <Line Type="bytes" Address="0x01de365c" Value="90" />
+            <Line Type="bytes" Address="0x01de365d" Value="90" />
+            <Line Type="bytes" Address="0x01de365e" Value="90" />
+            <Line Type="bytes" Address="0x01de365f" Value="90" />
+            <Line Type="bytes" Address="0x01de3660" Value="90" />
+            <Line Type="bytes" Address="0x01de3661" Value="90" />
+            <Line Type="bytes" Address="0x01de3662" Value="90" />
+            <Line Type="bytes" Address="0x01de3663" Value="90" />
+            <Line Type="bytes" Address="0x01de3664" Value="90" />
+            <Line Type="bytes" Address="0x01de3665" Value="90" />
+            <Line Type="bytes" Address="0x01de3666" Value="90" />
+            <Line Type="bytes" Address="0x01de3667" Value="90" />
+            <Line Type="bytes" Address="0x01de3668" Value="90" />
+            <Line Type="bytes" Address="0x01de3669" Value="90" />
+            <Line Type="bytes" Address="0x01de366a" Value="90" />
+            <Line Type="bytes" Address="0x01de366b" Value="90" />
+            <Line Type="bytes" Address="0x01de366c" Value="90" />
+            <Line Type="bytes" Address="0x01de366d" Value="90" />
+            <Line Type="bytes" Address="0x01de366e" Value="90" />
+            <Line Type="bytes" Address="0x01de366f" Value="90" />
+            <Line Type="bytes" Address="0x01de3670" Value="90" />
+            <Line Type="bytes" Address="0x01de3671" Value="90" />
+            <Line Type="bytes" Address="0x01de3672" Value="90" />
+            <Line Type="bytes" Address="0x01de3673" Value="90" />
+            <Line Type="bytes" Address="0x01de3674" Value="90" />
+            <Line Type="bytes" Address="0x01de3675" Value="90" />
+            <Line Type="bytes" Address="0x01de3676" Value="90" />
+            <Line Type="bytes" Address="0x01de3677" Value="90" />
+            <Line Type="bytes" Address="0x01de3678" Value="90" />
+            <Line Type="bytes" Address="0x01de3679" Value="90" />
+            <Line Type="bytes" Address="0x01de367a" Value="90" />
+            <Line Type="bytes" Address="0x01de367b" Value="90" />
+            <Line Type="bytes" Address="0x01de367c" Value="90" />
+            <Line Type="bytes" Address="0x01de367d" Value="4183bc24c400000001" />
+            <Line Type="bytes" Address="0x01de3686" Value="e934f3b8ff" />
+            <Line Type="bytes" Address="0x01de368b" Value="c3" />
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Bloodborne" Name="Larger Frame Heaps + More Render Commands (RISKY)" Note="TEST LAST. Needs 2 MiB more graphics memory. On a real console the game may fail to start." Author="bbport, Jin-Gu" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes32" Address="0x02595c0a" Value="0x00100000" />
+            <Line Type="bytes32" Address="0x02595c47" Value="0x00100000" />
+            <Line Type="bytes32" Address="0x04b36dc8" Value="0x11600000" />
+            <Line Type="bytes32" Address="0x02196b26" Value="0x00000360" />
+        </PatchList>
+    </Metadata>
+  <Metadata Title="Bloodborne" Name="1440p (PS4 Pro mode)" NeoRequires="pro" Note="2560x1440 output and render in PS4 Pro mode. Based on Kyo's resolution patch. Enable only one resolution entry. Requires NEO Enabler. Two absolute addresses made relative for firmware 14.00." Author="Kyo (resolution), gasb07" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="mask" Address="8b 95 7c fe ff ff 44 8b 85 78 fe ff ff 45 89 f9 e8 6e ff 9a fe b9 05 00 00 00 85 c0 0f 84 97 03 00 00 44 88 a5" Offset="16" Value="e8eead4e00" />
+      <Line Type="bytes" Address="0x2fc0e10" Value="4883c408e877514cfe85c074374889c248c1ea203d000087007707b800008700eb0c3d000040027305b80000400281fa000001007305ba0000010089c048c1e2204809d0e9c951b1ff" />
+      <Line Type="mask" Address="24 54 48 c1 e1 20 48 09 c1 48 8b 45 28 48 89 08 41 80 4f 03 20 41 80 67 28 fe 8b 00 89 44 24 40 48 c7 84 24 58" Offset="16" Value="41804f0300" />
+      <Line Type="mask" Address="ff 25 42 51 82 02 68 12 02 00 00 e9 c0 de ff ff ff 25 3a 51 82 02 68 13 02 00 00 e9 b0 de ff ff ff 25 32 51 82 02 68 14 02 00 00 e9 a0 de ff ff ff 25 2a 51 82 02" Offset="16" Value="e9ecd6d701906813020000e9b0deffffe9d3d6d70190" />
+      <Line Type="mask" Address="00 09 c8 41 89 46 20 b8 ff df f7 ff 41 23 46 10 0d 00 20 00 00 41 89 46 10 8b 5c 24 18 48 83 7d 28 00 0f 84 f9" Offset="16" Value="0d00000000" />
+      <Line Type="bytes" Address="0x4d3dcd0" Value="ff355a7aaa0090eb11ff35497aaa0090f605f5010000047501c3505351525657415041514152415341544155415641579c4189fc4989f54989d6833dcf010000017560488b442478488905c9010000448925be01000031db4439e3732783fb107322498b44dd00488d0db2010000488904d9418b049e488d0d23020000890499ffc3ebd4c7058201000002000000f390833d790100000274f5c7056d010000000000004181fc000400000f873e01000031db4439e30f83330100004d8b44dd00458b0c9e41c1e9024d85c00f841601000031c94439c90f830b010000418b048889c2c1ea1e83fa027504ffc1ebe583fa030f85f00000004189c241c1ea104181e2ff3f00004183c202428d14114439ca0f87d10000004189c341c1eb084181e3ff0000004183fb690f85b1000000418b7c880481e7ffff0000448d5902448d79024139d30f839500000083ff107513f605b600000001747d43812498ffffffdfeb7381ffaf0200007510f6059b00000010746243830c9801eb5b89f82d1803000083f878734f83f80f720583e80febf683f8047513f6057000000002743743812498ffdfffffeb2d83f8057528f6055800000008741f4539fb741a438b049883e01f83f80a740583f80c750943814c98fc00000080ffc741ffc3e962ffffff4401d1e9ecfeffffffc3e9c4feffff0faef89d415f415e415d415c415b415a415941585f5e5a595b58c30f1f000c00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000" />
+      <Line Type="mask" Address="00 00 00 00 b8 ff df ff ff 23 47 10 40 0f b6 ce c1 e1 0d 09 c1 89 4f 10 c3 66 66 2e 0f 1f 84 00 00 00 00" Offset="16" Value="83e100" />
+      <Line Type="bytes" Address="0xe73a60" Value="31c0c3" />
+      <Line Type="bytes" Address="0xe73aa0" Value="31c0c3" />
+      <Line Type="bytes" Address="0xfc96ed" Value="eb13" />
+      <Line Type="bytes" Address="0xfc96fd" Value="9090909090" />
+      <Line Type="bytes" Address="0xfe93d1" Value="9090909090" />
+      <Line Type="bytes" Address="0xff2952" Value="9090909090" />
+      <Line Type="bytes" Address="0xff2975" Value="9090909090" />
+      <Line Type="bytes" Address="0xff35c2" Value="9090909090" />
+      <Line Type="bytes" Address="0xff35e9" Value="9090909090" />
+      <Line Type="bytes" Address="0xff37a2" Value="9090909090" />
+      <Line Type="bytes" Address="0xff37c9" Value="9090909090" />
+      <Line Type="bytes" Address="0x19e83af" Value="b8800700" />
+      <Line Type="bytes" Address="0x19e83b3" Value="000f1f40" />
+      <Line Type="bytes" Address="0x1a44357" Value="b8800700" />
+      <Line Type="bytes" Address="0x1a4435b" Value="000f1f40" />
+      <Line Type="bytes" Address="0x1a44365" Value="b8380400" />
+      <Line Type="bytes" Address="0x1a44369" Value="000f1f40" />
+      <Line Type="bytes" Address="0x1a44c55" Value="b8800700" />
+      <Line Type="bytes" Address="0x1a44c59" Value="000f1f40" />
+      <Line Type="bytes" Address="0x1a44c63" Value="b8380400" />
+      <Line Type="bytes" Address="0x1a44c67" Value="000f1f40" />
+      <Line Type="bytes" Address="0x1a452c7" Value="b8800700" />
+      <Line Type="bytes" Address="0x1a452cb" Value="000f1f40" />
+      <Line Type="bytes" Address="0x1a452d5" Value="b8380400" />
+      <Line Type="bytes" Address="0x1a452d9" Value="000f1f40" />
+      <Line Type="bytes" Address="0x1ffd491" Value="b8800700" />
+      <Line Type="bytes" Address="0x1ffd495" Value="000f1f40" />
+      <Line Type="bytes" Address="0x1ffd4d1" Value="b8380400" />
+      <Line Type="bytes" Address="0x1ffd4d5" Value="000f1f40" />
+      <Line Type="bytes" Address="0x212c674" Value="be800700" />
+      <Line Type="bytes" Address="0x212c678" Value="000f1f40" />
+      <Line Type="bytes" Address="0x212c67c" Value="00" />
+      <Line Type="bytes" Address="0x212c6a4" Value="be380400" />
+      <Line Type="bytes" Address="0x212c6a8" Value="000f1f40" />
+      <Line Type="bytes" Address="0x212c6ac" Value="00" />
+      <Line Type="bytes" Address="0x2196a6b" Value="b8000a00" />
+      <Line Type="bytes" Address="0x2196a6f" Value="000f1f40" />
+      <Line Type="bytes" Address="0x2196a7a" Value="b8a00500" />
+      <Line Type="bytes" Address="0x2196a7e" Value="000f1f40" />
+      <Line Type="bytes" Address="0x2358554" Value="b8000a00" />
+      <Line Type="bytes" Address="0x2358558" Value="000f1f40" />
+      <Line Type="bytes" Address="0x235855d" Value="b9a00500" />
+      <Line Type="bytes" Address="0x2358561" Value="000f1f40" />
+      <Line Type="bytes" Address="0x2358565" Value="00" />
+      <Line Type="bytes" Address="0x241848f" Value="b8800700" />
+      <Line Type="bytes" Address="0x2418493" Value="000f1f40" />
+      <Line Type="bytes" Address="0x2418498" Value="b9380400" />
+      <Line Type="bytes" Address="0x241849c" Value="000f1f40" />
+      <Line Type="bytes" Address="0x24184a0" Value="00" />
+      <Line Type="bytes" Address="0x2438bb9" Value="b8800700" />
+      <Line Type="bytes" Address="0x2438bbd" Value="000f1f40" />
+      <Line Type="bytes" Address="0x2438bc7" Value="b8380400" />
+      <Line Type="bytes" Address="0x2438bcb" Value="000f1f40" />
+      <Line Type="bytes" Address="0x2438f59" Value="b8800700" />
+      <Line Type="bytes" Address="0x2438f5d" Value="000f1f40" />
+      <Line Type="bytes" Address="0x2438f67" Value="b8380400" />
+      <Line Type="bytes" Address="0x2438f6b" Value="000f1f40" />
+      <Line Type="bytes" Address="0x24b56d2" Value="9090909090909090909090" />
+      <Line Type="bytes" Address="0x2594aa6" Value="418d4dff83f97f7718c78424a0000000000a0000c78424a4000000a0050000eb1e418b8cc480010000898c24a0000000418b8cc484010000898c24a40000004d8db4c484010000c68424b000000057c78424a80000003c000000c68424ac00000001498b8cc48801000048898c24bc000000c68424c400000003c68424c80000000390" />
+      <Line Type="bytes" Address="0x26c3de4" Value="b8a0000000" />
+      <Line Type="bytes" Address="0x26c3df0" Value="b85a00000090" />
+      <Line Type="bytes" Address="0x26c45ba" Value="48b8a00000005a0000004889842400020000909090" />
+      <Line Type="bytes" Address="0x4b36dd8" Value="0000f0ae00000000" />
+      <Line Type="bytes" Address="0x55289f8" Value="000a0000" />
+      <Line Type="bytes" Address="0x55289fc" Value="a0050000" />
+    </PatchList>
+  </Metadata>
+    <Metadata NeoRequires="120hz" Title="Bloodborne" Name="90 FPS++ (120 Hz + VRR)" Note="Needs a screen with 120 Hz and VRR, and NeoEnabler for 14.00 (120 Hz build). Turn off every other frame-rate patch." Author="Kyo" PatchVer="1.0" AppVer="01.09" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x00A3FC3F" Value="8988883C"/>
+            <Line Type="bytes" Address="0x00F383CA" Value="610B363C"/>
+            <Line Type="bytes" Address="0x012B5458" Value="8988883C"/>
+            <Line Type="bytes" Address="0x012B55B6" Value="8988883C"/>
+            <Line Type="bytes" Address="0x013734F3" Value="8988883C"/>
+            <Line Type="bytes" Address="0x013EF51C" Value="00007042"/>
+            <Line Type="bytes" Address="0x013EF6EC" Value="00007042"/>
+            <Line Type="bytes" Address="0x016EFE5C" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01972A80" Value="610B363C"/>
+            <Line Type="bytes" Address="0x01AB67EF" Value="00007042"/>
+            <Line Type="bytes" Address="0x01C0CA9A" Value="610B363C"/>
+            <Line Type="bytes" Address="0x01DAA65E" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EA4003" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EA40A0" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EA4146" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EA49CE" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EA4BDA" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EA5248" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EA5476" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EA552D" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EA57C0" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EA5AC5" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EA6015" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EA6045" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EA6275" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EA62A5" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EA632F" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EB540B" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EB54DC" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EB90AA" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EB9117" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EBB111" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EBF0D3" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EC3F69" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EC3F9A" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EC3FD8" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EC4009" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EC404E" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EC40A4" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EC40E0" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EC4136" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EC4167" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EC41A5" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01EC41DC" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01F032F2" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01F03762" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01F6AA32" Value="8988883C"/>
+            <Line Type="bytes" Address="0x01F96D9A" Value="8988883C"/>
+            <Line Type="bytes" Address="0x0200D8E2" Value="8988883C"/>
+            <Line Type="bytes" Address="0x0200E142" Value="8988883C"/>
+            <Line Type="bytes" Address="0x0200E2D4" Value="8988883C"/>
+            <Line Type="bytes" Address="0x0200FA52" Value="8988883C"/>
+            <Line Type="bytes" Address="0x020119D2" Value="8988883C"/>
+            <Line Type="bytes" Address="0x02012652" Value="8988883C"/>
+            <Line Type="bytes" Address="0x020127CC" Value="8988883C"/>
+            <Line Type="bytes" Address="0x02012932" Value="8988883C"/>
+            <Line Type="bytes" Address="0x02012AC4" Value="8988883C"/>
+            <Line Type="bytes" Address="0x02012C32" Value="8988883C"/>
+            <Line Type="bytes" Address="0x0203ACB7" Value="00007042"/>
+            <Line Type="bytes" Address="0x023DD026" Value="00007042"/>
+            <Line Type="bytes" Address="0x023DEDE6" Value="00007042"/>
+            <Line Type="bytes" Address="0x02418E39" Value="8988883C"/>
+            <Line Type="bytes" Address="0x02418F38" Value="8988883C"/>
+            <Line Type="bytes" Address="0x0243460C" Value="8988883C"/>
+            <Line Type="bytes" Address="0x025DF519" Value="610BB63B"/>
+            <Line Type="bytes" Address="0x04BEFDCC" Value="8988883C"/>
+            <Line Type="bytes" Address="0x04C9F358" Value="00007042"/>
+            <Line Type="bytes" Address="0x04CAD65C" Value="8988883C"/>
+            <Line Type="bytes" Address="0x04CAD660" Value="8988883C"/>
+            <Line Type="bytes" Address="0x04CAD664" Value="8988883C"/>
+            <Line Type="bytes" Address="0x04CCC3F4" Value="8988883C"/>
+            <Line Type="bytes" Address="0x04CF6420" Value="8988083D"/>
+            <Line Type="bytes" Address="0x04CF6424" Value="8988083D"/>
+            <Line Type="bytes" Address="0x04CF6428" Value="8988083D"/>
+            <Line Type="bytes" Address="0x04CF642C" Value="8988083D"/>
+            <Line Type="bytes" Address="0x04D2577C" Value="8988883C"/>
+            <Line Type="bytes" Address="0x04D265FC" Value="8988883C"/>
+            <Line Type="bytes" Address="0x04D26618" Value="8988883C"/>
+            <Line Type="bytes" Address="0x04D27554" Value="8988883C"/>
+            <Line Type="bytes" Address="0x04D275F4" Value="8988883C"/>
+            <Line Type="bytes" Address="0x04D27C4C" Value="8988883C"/>
+            <Line Type="bytes" Address="0x04D28E98" Value="8988883C"/>
+            <Line Type="bytes" Address="0x04D29170" Value="8988883C"/>
+            <Line Type="bytes" Address="0x04D29B80" Value="8988883C"/>
+            <Line Type="bytes" Address="0x04D29E74" Value="8988883C"/>
+            <Line Type="bytes" Address="0x0192C405" Value="1E000000"/>
+            <Line Type="bytes" Address="0x01929676" Value="0F000000"/>
+            <Line Type="bytes" Address="0x025629F1" Value="F82A0000"/>
+            <Line Type="bytes" Address="0x04B33C51" Value="3131313131"/>
+            <Line Type="bytes" Address="0x00B6E67A" Value="BB01000000909090909090"/>
+            <Line Type="bytes" Address="0x00B6FBD4" Value="047DF603"/>
+            <Line Type="bytes" Address="0x00EB9F11" Value="F3098A04"/>
+            <Line Type="bytes" Address="0x00FBC40F" Value="EB"/>
+            <Line Type="bytes" Address="0x01444947" Value="BD5F3104"/>
+            <Line Type="bytes" Address="0x01BF9D2A" Value="DA0BB6"/>
+            <Line Type="bytes" Address="0x01C0F64B" Value="B9B2B4"/>
+            <Line Type="bytes" Address="0x01CBC4FB" Value="09E4A9"/>
+            <Line Type="bytes" Address="0x01CBC511" Value="F3E3A9"/>
+            <Line Type="bytes" Address="0x021BC184" Value="70437803488B3FC5FA59876402000090909090909090909090E96E0100"/>
+            <Line Type="bytes" Address="0x021BC308" Value="E974FEFFFF909090"/>
+            <Line Type="bytes" Address="0x02418E3D" Value="F30F108364020000F30F5F4318F30F5D0512D59002F30F1145C8F30F1105A91A3403488D05AA7652039090909090"/>
+            <Line Type="bytes" Address="0x0267784F" Value="B5300E03"/>
+            <Line Type="bytes" Address="0x02677896" Value="6E300E03"/>
+            <Line Type="bytes" Address="0x02713DB1" Value="536B0403"/>
+            <Line Type="bytes" Address="0x02713DBB" Value="496B0403"/>
+            <Line Type="bytes" Address="0x02715D75" Value="8F4B0403"/>
+            <Line Type="bytes" Address="0x03ABC208" Value="01"/>
+            <Line Type="bytes" Address="0x03ABC42D" Value="EB"/>
+            <Line Type="bytes" Address="0x03ABC459" Value="14"/>
+            <Line Type="bytes" Address="0x03ABC67E" Value="EB"/>
+            <Line Type="bytes" Address="0x03ABC6AA" Value="C8"/>
+            <Line Type="bytes" Address="0x03ABC8CF" Value="EB"/>
+            <Line Type="bytes" Address="0x03ABC8FB" Value="C8"/>
+            <Line Type="bytes" Address="0x03ABCB20" Value="EB"/>
+            <Line Type="bytes" Address="0x047DF586" Value="803E"/>
+            <Line Type="bytes" Address="0x0575A908" Value="610B363C"/>
+            <Line Type="bytes" Address="0x016A4416" Value="C5FA5805EA640B04"/>
+            <Line Type="bytes" Address="0x01915FAB" Value="C5FA10055549E403"/>
+            <Line Type="bytes" Address="0x01916030" Value="C5FA1005D048E403"/>
+            <Line Type="bytes" Address="0x01915F65" Value="488B7B20C5FA2AC9C5F2590DEF034103C5FA10058B49E40331C9F680E1010000040F94C14C89F64C89FA5890"/>
+            <Line Type="bytes" Address="0x0222BCBF" Value="488D0D7A404C0348898D40FEFFFF8B0D35EC5203898D48FEFFFF6690"/>
+            <Line Type="bytes" Address="0x01BF9B69" Value="8B05990DB6038945B8660F1F440000"/>
+            <Line Type="bytes" Address="0x027149EA" Value="C57A10357E546102"/>
+            <Line Type="bytes" Address="0x02714B26" Value="448B8548FEFFFFC4412857D2803DC0C22203007508C5796F9590FEFFFF"/>
+            <Line Type="bytes" Address="0x02434806" Value="48635108"/>
+            <Line Type="bytes" Address="0x024347F3" Value="8B11"/>
+            <Line Type="bytes" Address="0x024348A2" Value="EB3D"/>
+            <Line Type="bytes" Address="0x024348F0" Value="EB08"/>
+            <Line Type="bytes" Address="0x02434907" Value="EB08"/>
+            <Line Type="bytes" Address="0x0243491A" Value="EB21"/>
+            <Line Type="bytes" Address="0x0243494E" Value="EB0C"/>
+            <Line Type="bytes" Address="0x02434D98" Value="9090"/>
+            <Line Type="bytes" Address="0x0243480F" Value="41C744241001000000"/>
+            <Line Type="bytes" Address="0x02434820" Value="41C744241001000000"/>
+            <Line Type="bytes" Address="0x02434831" Value="41C744241001000000"/>
+            <Line Type="bytes" Address="0x0243484B" Value="41C744241001000000"/>
+            <Line Type="bytes" Address="0x0243486F" Value="41C744241001000000"/>
+            <Line Type="bytes" Address="0x024348A4" Value="41C744241001000000"/>
+            <Line Type="bytes" Address="0x02434818" Value="41C644241401"/>
+            <Line Type="bytes" Address="0x02434829" Value="41C644241401"/>
+            <Line Type="bytes" Address="0x0243483A" Value="41C644241401"/>
+            <Line Type="bytes" Address="0x02434854" Value="41C644241401"/>
+            <Line Type="bytes" Address="0x02434878" Value="41C644241401"/>
+            <Line Type="bytes" Address="0x024348AD" Value="41C644241401"/>
+            <Line Type="bytes" Address="0x02434840" Value="41C7442418610B363C"/>
+            <Line Type="bytes" Address="0x0243485A" Value="41C7442418610B363C"/>
+            <Line Type="bytes" Address="0x0243487E" Value="41C7442418610B363C"/>
+            <Line Type="bytes" Address="0x024348B3" Value="41C7442418610B363C"/>
+            <Line Type="bytes" Address="0x024349D5" Value="448B3B"/>
+            <Line Type="bytes" Address="0x02434863" Value="48B90000000000000000"/>
+            <Line Type="bytes" Address="0x02434887" Value="48B90000000000000000"/>
+            <Line Type="bytes" Address="0x0243565E" Value="41C7460C02000000"/>
+            <Line Type="bytes" Address="0x0575A920" Value="A2EC9B0500000000"/>
+            <Line Type="bytes" Address="0x0575A930" Value="72EC9B0500000000"/>
+            <Line Type="bytes" Address="0x02483EC1" Value="C390909090"/>
+            <Line Type="bytes" Address="0x02C0118A" Value="EB4E"/>
+            <Line Type="bytes" Address="0x02C011EB" Value="EB4A"/>
+            <Line Type="bytes" Address="0x02C012CA" Value="EB56"/>
+            <Line Type="bytes" Address="0x02434FA8" Value="89F8FFFF"/>
+            <Line Type="bytes" Address="0x02434FAC" Value="89F8FFFF"/>
+            <Line Type="bytes" Address="0x02434FB0" Value="89F8FFFF"/>
+            <Line Type="bytes" Address="0x02434FB4" Value="89F8FFFF"/>
+            <Line Type="bytes" Address="0x02434FB8" Value="89F8FFFF"/>
+            <Line Type="bytes" Address="0x05491000" Value="0000803F0000803F0000803F0000803FFFFF7F00FFFF7F00FFFF7F00FFFF7F000000803F0000803F0000803F0000803F7F0000007F0000007F0000007F000000F304B53FF304B53FF304B53FF304B53F0000003F0000003F0000003F0000003F398EE33D398EE33D398EE33D398EE33D2549123E2549123E2549123E2549123ECDCC4C3ECDCC4C3ECDCC4C3ECDCC4C3EABAAAA3EABAAAA3EABAAAA3EABAAAA3E3BAA38403BAA38403BAA38403BAA38400000F0410000F0410000F0410000F0410000FCC20000FCC20000FCC20000FCC21872313F1872313F1872313F1872313F010D5039010D5039010D5039010D5039610BB63A610BB63A610BB63A610BB63A8988083C8988083C8988083C8988083CABAA2A3DABAA2A3DABAA2A3DABAA2A3DABAA2A3EABAA2A3EABAA2A3EABAA2A3E0000003F0000003F0000003F0000003F8988883C8988883C8988883C8988883C0000704200007042000070420000704200007A4400007A4400007A4400007A44000070420000704200007042000070428988883C8988883C8988883C8988883C00000040000000400000004000000040BD378635BD378635BD378635BD378635"/>
+            <Line Type="bytes" Address="0x05491200" Value="488D6424C0C5F8110C24C5F811542410C5F8115C2420C5F811642430C5F172D017C5F1FA0D07FEFFFFC5F9DB15DFFDFFFFC5E9EB15E7FDFFFFC5E8C21DFEFDFFFF0EC5E8592506FEFFFFC4E3694AD430C5F1FACBC5F85BC9C5E85C1DA0FDFFFFC5E8582598FDFFFFC5E05EDCC5E059E3C5D85915E8FDFFFFC5E85815F0FDFFFFC5E859D4C5E85815F4FDFFFFC5E859D4C5E85815F8FDFFFFC5E859D4C5E858155CFDFFFFC5E859D3C5E85915F0FDFFFFC5F058CAC4E27918154B962C00C5E85915EBFDFFFFC5F059CAC5F05F0DEFFDFFFFC4E37908D100C5F05CCAC5F0590DEDFDFFFFC5F0591DF5FDFFFFC5E0581DFDFDFFFFC5E059D9C5E0581D01FEFFFFC5E059D9C5E0581D05FEFFFFC5E059D9C5E0581D09FEFFFFC5E059D9C5E0581D2DFDFFFFC5E059D9C5E0581DD1FCFFFFC5E059D9C5F95BD2C5E9FE15F1FCFFFFC5E972F217C5E059DAC5E85C15B0FCFFFFC5E058C2C5F8100C24C5F810542410C5F8105C2420C5F810642430488D642440C3488D6424C0C5F8110C24C5F811542410C5F8115C2420C5F811642430C5F172D017C5F1FA0D96FCFFFFC5F9DB156EFCFFFFC5E9EB1576FCFFFFC5E8C21D8DFCFFFF0EC5E8592595FCFFFFC4E3694AD430C5F1FACBC5F85BC9C5E85C1D2FFCFFFFC5E8582527FCFFFFC5E05EDCC5E059E3C5D8591577FCFFFFC5E858157FFCFFFFC5E859D4C5E8581583FCFFFFC5E859D4C5E8581587FCFFFFC5E859D4C5E85815EBFBFFFFC5E859D3C5E859157FFCFFFFC5F058CAC4E2791815DA942C00C5E859157AFCFFFFC5F059CAC5F05F0D7EFCFFFFC4E37908D100C5F05CCAC5F0590D7CFCFFFFC5F0591D84FCFFFFC5E0581D8CFCFFFFC5E059D9C5E0581D90FCFFFFC5E059D9C5E0581D94FCFFFFC5E059D9C5E0581D98FCFFFFC5E059D9C5E0581DBCFBFFFFC5E059D9C5E0581D60FBFFFFC5E059D9C5F95BD2C5E9FE1580FBFFFFC5E972F217C5E0581D43FBFFFFC5E059C2C5F8100C24C5F810542410C5F8105C2420C5F810642430488D642440C3488D6424D0C5F8110C24C5F811542410C5F8115C2420C5F828C8C5E857D2C5E8C2D101C5F0C21DF6FAFFFF01C5E854D3C5F81005EAFAFFFFC5F85CC1E8E1FCFFFFC5E057DBC5E05CC0C4E3714AC020C5F8105C2420C5F810542410C5F8100C24488D642430C3488D6424D0C5F8110C24C5F811542410C5F8115C2420C5F828C8C5E857D2C5E8C2D101C5F0C21D90FAFFFF01C5E854D3E8F8FDFFFFC4E3714AC020C5F8105C2420C5F810542410C5F8100C24488D642430C3488D6424E0C5F8110C24C5F828C8C4C27918853C020000E82CFFFFFFC5F259C0C5F8100C24488D642420E9C2E33AFC488D6424E0C5F8110424C4C27918853C020000E801FFFFFFC5F259C8C5F8100424488D642420E9B8E43AFC488D6424E0C5F8110424C4C279188540020000E8D6FEFFFFC4412857D2C52A10D0C5F8100424488D642420E9F8AC3AFC488D6424E0C5F8110424C4C279188540020000E8A6FEFFFFC5D057EDC5D210E8C5F8100424488D642420E93EB13AFC488D6424E0C5F8110C24C5F828C8C4C2791885A8010000E8D9FEFFFFC5F259C0C5F8100C24488D642420E97BB83AFC488D6424E0C5F8110424C4C279188598010000E848FEFFFFC5F828D8C5F8100424488D642420E9F7A33AFCE830FEFFFFC5F828A5B0FDFFFFE944D13AFC488D6424E0C5F8110424C4C279188530030000E80BFEFFFFC5D857E4C5DA10E0C5F8100424488D642420E994973AFC488D6424E0C5F8110424C4E27918056B4789FFE8DCFDFFFFC5F259C8C5F8100424488D642420E97F983AFCC5F8C6C000E8BFFDFFFFC5D85C95A0FDFFFFE977A53AFC488D6424E0C5F8110C24C5F828C8C4C2791885C4010000E896FDFFFFC5F259C0C5F8100C24488D642420E912D23AFC488D6424E0C5F8110424C4E2791805264789FFE86BFDFFFFC5E857D2C5EA10D0C5F8100424488D642420E930CB3AFCC5FA100576912C00C5FA580572912C00C5FA590DCEF9FFFFC5F2580DF6F9FFFFC4E3710AC909C5F25D0DD8F9FFFFC5F2590DC0F9FFFFC5FA5CC1C5FA110540912C00C5FA110D30912C00C5F857C0C5F82EC87409C5F828C1E96B65EEFCE96865EEFCC5FA102514912C00C5DA592534F9FFFFE9784528FDC5F2590557F9FFFFC5FA5805EF902C00C4E1FA2CC8488D6424F0C5F8111424C4E1EA2AD1C5FA5CC2C5FA1105CF902C00C5F8101424488D642410E9A3018BFCC5FA101DC0902C00C5E2591DE0F8FFFFE9955214FD488D6424F0C5F8110C24C5FA100DA1902C00C5F25D0DD1F8FFFFC5F2590DD9F8FFFFC5F259C9C5FA59C1C5F8100C24488D642410C5F82945A0E960F568FB488D6424F0C5F8110C24C5FA100D63902C00C5F25D0D93F8FFFFC5F2590D9BF8FFFFC5F259C9C5FA59C1C5F8100C24488D642410C5F82945A0E9329A69FB488D6424F0C5F8110C24C5FA100D25902C00C5F25D0D55F8FFFFC5F2590D5DF8FFFFC5F259C9C5FA59C1C5F8100C24488D642410C5F82945A0E9D4F169FB488D6424F0C5F8110C24C5FA100DE78F2C00C5F25D0D17F8FFFFC5F2590D1FF8FFFFC5F259C9C5FA59C1C5F8100C24488D642410C5F82945B0E9C96D6AFB488D6424F0C5F8110C24C5FA100DA98F2C00C5F25D0DD9F7FFFFC5F2590DE1F7FFFFC5F259C9C5FA59C1C5F8100C24488D642410C5F8294580E9C8056BFB488D6424F0C5F8110C24C5FA100D6B8F2C00C5F25D0D9BF7FFFFC5F2590DA3F7FFFFC5F259C9C5FA59C1C5F8100C24488D642410C5F82945A0E92A076BFB"/>
+            <Line Type="bytes" Address="0x0183F97E" Value="E9131CC50390909090"/>
+            <Line Type="bytes" Address="0x0183FA9F" Value="E9211BC50390909090"/>
+            <Line Type="bytes" Address="0x0183C30F" Value="E9DC52C50390909090"/>
+            <Line Type="bytes" Address="0x0183C784" Value="E9974EC50390909090"/>
+            <Line Type="bytes" Address="0x0183CEF0" Value="E95A47C50390909090"/>
+            <Line Type="bytes" Address="0x0183BA97" Value="E9E25BC50390909090"/>
+            <Line Type="bytes" Address="0x0183E7F7" Value="E9AD2EC503909090"/>
+            <Line Type="bytes" Address="0x0183AE75" Value="E94168C50390909090"/>
+            <Line Type="bytes" Address="0x0183AF8C" Value="E95967C503909090"/>
+            <Line Type="bytes" Address="0x0183BC9B" Value="E9755AC503909090"/>
+            <Line Type="bytes" Address="0x0183E964" Value="E9C32DC50390909090"/>
+            <Line Type="bytes" Address="0x0183E2B2" Value="E9A434C503909090"/>
+            <Line Type="bytes" Address="0x02377D4A" Value="E93B9A1103909090"/>
+            <Line Type="bytes" Address="0x02713D8D" Value="E95ADAD702909090"/>
+            <Line Type="bytes" Address="0x01D419D6" Value="E926FE74039090909090909090"/>
+            <Line Type="bytes" Address="0x025D6AE2" Value="E959ADEB02909090"/>
+            <Line Type="bytes" Address="0x00B20DEE" Value="E9620A9704"/>
+            <Line Type="bytes" Address="0x00B2B2FE" Value="E990659604"/>
+            <Line Type="bytes" Address="0x00B30ADE" Value="E9EE0D9604"/>
+            <Line Type="bytes" Address="0x00B38711" Value="E9F9919504"/>
+            <Line Type="bytes" Address="0x00B41F4E" Value="E9FAF99404"/>
+            <Line Type="bytes" Address="0x00B420EE" Value="E998F89404"/>
+            <Line Type="bytes" Address="0x05493000" Value="3CA66D3F0000000000000000000000003205883F000000000000000000000000D8C15D3F000000000000000000000000ABAAAA3E000000000000000000000000610B36BC0000000000000000000000008988883C000000000000000000000000898888BC0000000000000000000000000000B4420000B4420000B4420000B4420000B4420000B4420000B4420000B4420000B4420000000000000000000000000000B4420000000000000000000000000000B4420000000000000000000000000000B442000000000000000000000000610B363C000000000000000000000000610B363C000000000000000000000000898808BD0000000000000000000000008988083D000000000000000000000000"/>
+            <Line Type="bytes" Address="0x01914C51" Value="ABE3B703"/>
+            <Line Type="bytes" Address="0x01914C7B" Value="91E3B703"/>
+            <Line Type="bytes" Address="0x01E46BDA" Value="42C46403"/>
+            <Line Type="bytes" Address="0x01E46C56" Value="D6C36403"/>
+            <Line Type="bytes" Address="0x016DC84C" Value="F067DB03"/>
+            <Line Type="bytes" Address="0x01D32522" Value="2A0B7603"/>
+            <Line Type="bytes" Address="0x01D3259F" Value="BD0A7603"/>
+            <Line Type="bytes" Address="0x01C60CC7" Value="A5238303"/>
+            <Line Type="bytes" Address="0x01C61285" Value="F71D8303"/>
+            <Line Type="bytes" Address="0x016AB627" Value="657ADE03"/>
+            <Line Type="bytes" Address="0x016AB6D3" Value="B979DE03"/>
+            <Line Type="bytes" Address="0x01923A16" Value="86F6B603"/>
+            <Line Type="bytes" Address="0x01925986" Value="26D7B603"/>
+            <Line Type="bytes" Address="0x01C0F162" Value="5A3F8803"/>
+            <Line Type="bytes" Address="0x019DC1FB" Value="D16EAB03"/>
+            <Line Type="bytes" Address="0x01B34572" Value="6AEB9503"/>
+            <Line Type="bytes" Address="0x01D084F9" Value="F3AB7803"/>
+            <Line Type="bytes" Address="0x01D08526" Value="C6AB7803"/>
+            <Line Type="bytes" Address="0x01D0851C" Value="E0AB7803"/>
+            <Line Type="bytes" Address="0x01D08550" Value="ACAB7803"/>
+            <Line Type="bytes" Address="0x01914C24" Value="C5FA5E458C0F1F00"/>
+            <Line Type="bytes" Address="0x05490650" Value="C5FA109578F6FFFFC5EA5D1544000000C5EA591540000000C5EA591D3C000000C5FA102D38000000C5D25CDBC5E259DAC5FA102D2C000000C5E25CDDC5E259DAC5E258D5C5E8C6D200C5F859C2E930A59BFC6690CDCCCC3D5EF7C43FABAA2A3E0000003F0000803F"/>
+            <Line Type="bytes" Address="0x01E4ABCA" Value="E9815A64030F1F00"/>
+            <Line Type="bytes" Address="0x023143AB" Value="E950BD1803909090"/>
+            <Line Type="bytes" Address="0x054A0100" Value="813EC3432C00750E837E04017508C5FA5F050E000000C5FA11474C894F50E99042E7FC009A99193F"/>
+        </PatchList>
+    </Metadata>
+</Patch>

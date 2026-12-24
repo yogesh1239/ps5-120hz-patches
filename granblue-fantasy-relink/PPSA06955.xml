@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <TitleID>
+    <ID>PPSA06955</ID>
+  </TitleID>
+  <Metadata Title="Granblue Fantasy: Relink"
+            Name="PSSR mode: draw at 1920 x 1080"
+            Note="Experimental. Changes only the PSSR mode. Enable one size only, then restart the game."
+            Author="PS5-Workspace"
+            PatchVer="0.1"
+            AppVer="02.000.006"
+            AppElf="eboot.bin"
+            isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="c5 fc 11 4c 24 20 c5 fc 11 04 24 40 80 ff 02 77 2f 40 0f b6 ff 48 8d 0d" Offset="0xe" Value="01772f400fb6ff488d0d8a89aa05488d359b89aa054c8d05a089aa058b14b9488d0d7e89aa058b34be8b0cb9418b3cb8eb14b970080000ba80070000be000f0000bf38040000"/>
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Granblue Fantasy: Relink"
+            Name="PSSR mode: draw at 1600 x 900"
+            Note="Experimental. Changes only the PSSR mode. Enable one size only, then restart the game."
+            Author="PS5-Workspace"
+            PatchVer="0.1"
+            AppVer="02.000.006"
+            AppElf="eboot.bin"
+            isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="c5 fc 11 4c 24 20 c5 fc 11 04 24 40 80 ff 02 77 2f 40 0f b6 ff 48 8d 0d" Offset="0xe" Value="01772f400fb6ff488d0d8a89aa05488d359b89aa054c8d05a089aa058b14b9488d0d7e89aa058b34be8b0cb9418b3cb8eb14b970080000ba40060000be000f0000bf84030000"/>
+    </PatchList>
+  </Metadata>
+</Patch>

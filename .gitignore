@@ -11,3 +11,4 @@ param.json
 out/
 staging/
 __pycache__/
+dlc_emu.ini

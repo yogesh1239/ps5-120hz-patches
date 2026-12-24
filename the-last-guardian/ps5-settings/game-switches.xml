@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<Settings>
+  <Patch hash="9e18cc9b" enabled="false" />
+  <Patch hash="a32d9d0f" enabled="true" />
+  <Patch hash="57d33bc3" enabled="false" />
+  <Patch hash="30607a28" enabled="true" />
+  <Patch hash="adb5b589" enabled="true" />
+  <Patch hash="39781949" enabled="true" />
+  <Patch hash="e103bfdf" enabled="true" />
+  <Patch hash="480b2d80" enabled="false" />
+  <Patch hash="dc106263" enabled="true" />
+  <Patch hash="1ad42145" enabled="true" />
+  <Patch hash="6ecb8c78" enabled="true" />
+  <Patch hash="d70caf12" enabled="false" />
+  <Patch hash="2cb06050" enabled="true" />
+  <Patch hash="a199213c" enabled="true" />
+</Settings>
