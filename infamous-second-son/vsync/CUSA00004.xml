@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <TitleID>
+    <ID>CUSA00004</ID>
+  </TitleID>
+  <Metadata Title="inFAMOUS™ Second Son" Name="Extra 3 GB memory (PS4 Pro mode only)" NeoRequires="8gib" Note="Gives this game 3 GB more memory. Changes nothing else. Turn it off if the game freezes at the start." Author="PS5-Workspace" PatchVer="1.0" AppVer="01.07" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x00400000" Value="2f6c6962"/>
+    </PatchList>
+  </Metadata>
+  <Metadata Title="inFAMOUS™ Second Son" Name="4K checkerboard (PS4 Pro mode)" NeoRequires="pro" Note="3840x2160 checkerboard render in PS4 Pro mode (the game renders 3200x1800 by default). Enable only one resolution entry." Author="gasb07" PatchVer="1.0" AppVer="01.07" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x5f012d" Value="c7430c000f0000" />
+      <Line Type="bytes" Address="0x5f0134" Value="c7431070080000" />
+      <Line Type="bytes" Address="0x5f0177" Value="c7831c0fdf00000f0000" />
+      <Line Type="bytes" Address="0x5f0181" Value="c783200fdf0070080000" />
+      <Line Type="bytes" Address="0x5f014d" Value="48bf8007000070080000" />
+      <Line Type="bytes" Address="0x5f0157" Value="48bec003000038040000" />
+      <Line Type="bytes" Address="0x5f01b9" Value="c7832c0fdf00c0030000" />
+      <Line Type="bytes" Address="0x5f019d" Value="ba1c020000" />
+      <Line Type="bytes" Address="0x5f01ac" Value="ba38040000" />
+      <Line Type="bytes" Address="0x5f0d42" Value="b8000f0000" />
+      <Line Type="bytes" Address="0x5f0d51" Value="ba70080000" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="inFAMOUS™ Second Son" Name="120 Hz output (experimental)" Note="Use Unlimited in game. Display mode only. Actual FPS depends on game timing and load." Author="PS5-Workspace" PatchVer="1.0" AppVer="01.07" AppElf="eboot.bin" NeoRequires="120hz">
+    <PatchList>
+      <Line Type="bytes" Address="0x5efdf1" Value="0f1f440000" />
+      <Line Type="bytes" Address="0x5f1017" Value="0f1f440000" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="inFAMOUS™ Second Son" Name="Disable motion blur" Note="EU 1.07. Optional. Also bypasses a second post-processing pass." Author="junminlee2004" PatchVer="1.0" AppVer="01.07" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x593843" Value="e98b04000090" />
+      <Line Type="bytes" Address="0x594c44" Value="e9fd02000090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="inFAMOUS™ Second Son" Name="Disable depth of field" Note="EU 1.07. Optional. " Author="junminlee2004" PatchVer="1.0" AppVer="01.07" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x8551b2" Value="e90206000090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="inFAMOUS™ Second Son" Name="Disable depth blur" Note="EU 1.07. Optional. " Author="junminlee2004" PatchVer="1.0" AppVer="01.07" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x59333b" Value="e92803000090" />
+    </PatchList>
+  </Metadata>
+</Patch>

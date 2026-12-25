@@ -1,9 +1,10 @@
 # PS5 120 Hz patches
 
-Small patches that let games on a jailbroken PS5 run at 120 Hz. Reaching 120 fps depends on the game and the scene. Each patch is a script that changes **your own** dump of a game. No game files are included.
+These patches target higher frame rates and 120 Hz output on a jailbroken PS5. Actual FPS depends on the game and scene. Where available, try Illusion XML on the installed game first. Runtime switches take effect on relaunch without rebuilding the package. Some games also have scripts for editing your own dump.
 
 | Game | Version | What it does | Status |
 |-|-|-|-|
+| [Elden Ring](elden-ring/) (PPSA04609) | 01.018.001 | Dynamic 1260p–1620p or fixed 1440p, optional 120 FPS target and 120 Hz request | Experimental. Dynamic mode tested locally only. |
 | [Silent Hill f](silent-hill-f/) (PPSA21159) | 01.003.000 | 120 Hz output, frame rate unlocked up to 120 fps | Tested on PS5 Pro, firmware 14.00 |
 | [Lost Soul Aside](lost-soul-aside/) (PPSA26358) | 01.102.000 | 120 Hz output, frame rate unlocked up to 120 fps | Tested on PS5 Pro, firmware 14.00 |
 | [Scarlet Nexus](scarlet-nexus/) (PPSA02174) | 01.008.000 | Requests 120 Hz output and adjusts frame timing for up to 120 fps | Tested on PS5 as a package |
@@ -14,8 +15,9 @@ PS4 games on a PS5 Pro, as memory patches for Illusion Patch Manager:
 
 | Game | Version | What it does | Status |
 |-|-|-|-|
-| [Bloodborne](bloodborne/) (CUSA03173) | 01.09 | 1440p, 90 fps limit, 120 Hz with VRR | Tested on PS5 Pro, firmware 14.00 |
+| [Bloodborne](bloodborne/) (CUSA03173) | 01.09 | 1440p or 4K, 90 fps limit, 120 Hz with VRR | 1440p tested on PS5 Pro, firmware 14.00. 4K not tested yet. |
 | [The Last Guardian](the-last-guardian/) (CUSA03745) | 01.03 | 1440p or 4K, unlocked frame rate, 120 Hz with VRR | First part of the game tested on PS5 Pro, firmware 14.00 |
+| [Gravity Rush Remastered](gravity-rush-remastered/) (CUSA01130) | 01.00 | 1440p or 4K, up to 120 fps, 120 Hz with VRR | First part of the game tested on PS5 Pro, firmware 14.00 |
 
 ## Disclaimer
 
@@ -25,4 +27,4 @@ Unofficial, and not connected to Sony or any game publisher. For games you own. 
 
 [MIT](LICENSE), by [yogesh1239](https://github.com/yogesh1239), for the scripts and texts.
 
-The two XML files for the PS4 games also hold patches by other authors. They are named in each entry and in the README of the game. Their own licenses apply, for example GPL-3.0 for NeoEnabler.
+The three XML files for the PS4 games also hold patches by other authors. They are named in each entry and in the README of the game. Their own licenses apply, for example GPL-3.0 for NeoEnabler.

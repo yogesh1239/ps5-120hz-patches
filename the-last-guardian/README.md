@@ -8,11 +8,13 @@ Disc version CUSA03745 with update 1.03. Tested on 2026-12-24 with 119.88 Hz out
 | 4K, boost to 2200 MHz | a little over 60 FPS in the same scene |
 | 1440p, boost to 2200 MHz | works, about 13 minutes played; frame rate not written down |
 
+Since 2026-12-25 installed from the two packages in `PS5 Backups/The Last Guardian` with `tools/install_pkgs.py` (no disc). First live check with `Smooth clock and physics (test)`: 119.8 FPS, game and physics time equal, 99.9 % of real time (quiet scene or menu, 12 seconds).
+
 Only the first part of the game was played. Later scenes are not tested.
 
 ## After every PS5 restart
 
-In `PS5-Linux`, run `./boot-ps5.sh`, `./send-patch-manager.sh` and `./send-neoenabler.sh`, in this order. Then start the game with the disc in. It must show "5 Patches Applied".
+Open the autoloader app on the PS5 home screen and wait for the NeoEnabler message (`PS5-Linux/README.md`). Backup way from the PC: in `PS5-Linux`, run `./boot-ps5.sh`, `./send-patch-manager.sh` and `./send-neoenabler.sh`, in this order. Then start the game with the disc in. It must show "5 Patches Applied".
 
 Without NeoEnabler there is no 120 Hz and no boost.
 
@@ -60,6 +62,17 @@ The third line replaces the switches of all PS4 games. The file holds the switch
 - `0x01aec3e8`: render size, output size (width and height, 16 bits each), then checkerboard on/off. Original: 1680x1890, 3360x1890, on.
 - `test_patch.py <unlocked eboot.bin>` checks the 120 Hz entry against the game program.
 - The `PS5-Linux` scripts and the 14.00 build of NeoEnabler are not in this repository.
+
+## Game clock and physics above 30 (review of 2026-12-25, PC tests only)
+
+- Clock `0xd16480` (program offset): smooths the picture time, rounds it down to 1/360 s, and pays the error back later (`+0x1a4`). Average speed is right up to 115 FPS. Above that it is 0.1 to 3.5 % slow, and a drop from 118 to 90 runs at 121 % for 2 seconds. Single pictures are uneven between 30, 60, 90 and 120.
+- Physics `0xf84b70`: N = time x 360, split in two steps with N/2 solver passes each. It follows real time.
+- `Clock fix above 115 (one byte)`: rounds to the nearest step. Fixes only the speed above 115.
+- `Smooth clock and physics (test)`: no rounding, at least 4 solver passes (Gemini's version). Passes last 2.09 to 2.89 ms. Keeps slow motion moving; the original clock stands still there at high FPS. At speed 0.15 the scene is shorter than on the PS4, which really ran at 0.083.
+- `Fix:` entries: one per known problem, see `research/known-problems-above-30.md`. `Fix: bats, flying helmet, particles` needs the smooth clock. `Fix: button hold time` makes a game object 0x180 bytes larger: test loading and checkpoints.
+- `Slow down at the last pillar and with L1 + L3 (test)`: 30 FPS for that scene, replaces the QA menu. Its name must not hold "FPS", else NeoEnabler treats it as a frame rate entry.
+- Build and test: `research/mk4.py`, `fix4.py` (bytes), `run4.c`, `safe.c`, `slow.c` (run the game's code). They need `text.bin` and the files of the scratch folder.
+- Open: tower roof fans (30 FPS + checkpoint reload helps on PC), cause at the last pillar, feathers, camera, scripts. Nothing of this was tested on the PS5.
 
 ## Sources
 

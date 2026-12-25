@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <TitleID>
+    <ID>PPSA04609</ID>
+  </TitleID>
+  <Metadata Title="ELDEN RING" Name="Fixed 1440p render target" Note="Experimental. Two-thirds scale on a 3840 x 2160 canvas. Use frame rate mode with RT off." Author="PS5-Workspace" PatchVer="0.1" AppVer="01.018.001" AppElf="eboot.bin" isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="45 d0 8b 48 30 89 4d d8 8b 4d d0 89 48 30 80 38 00 0f 84 b7 00 00 00 44" Offset="0x8" Value="b9abaa2a3f894830e9b90000006690" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="ELDEN RING" Name="Raise 60 FPS target to 120" Note="Experimental. Uses the native 120 FPS timer for the two 60 FPS presets. Leaves VSync unchanged." Author="PS5-Workspace" PatchVer="0.1" AppVer="01.018.001" AppElf="eboot.bin" isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="01 c8 ff e0 c5 fa 10 05 7f ea b3 02 41 c7 45 18 01 00 00 00 e9 b2 fe ff" Offset="0x8" Value="dfdbb302" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="ELDEN RING" Name="Request 120 Hz output" Note="Optional. Try if the display reports 60 Hz with 120 Hz enabled in param.json. Restart the game." Author="PS5-Workspace" PatchVer="0.1" AppVer="01.018.001" AppElf="eboot.bin" isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="44 c2 45 84 ff 48 89 0b 0f 44 c2 89 43 08 c7 43 0c e8 03 00 00 44 89 73" Offset="0x8" Value="0f1f00" />
+      <Line Type="mask" Address="58 48 8b 44 24 18 31 d2 44 8b 70 08 44 89 f0 41 f7 f4 83 f8 3c 74 4e 83" Offset="0x8" Value="456bf478" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="ELDEN RING" Name="Dynamic 1260p to 1620p" Note="Disable fixed 1440p. Leave the FPS override off for stock timing. Assumes a 4K canvas." Author="PS5-Workspace" PatchVer="0.1" AppVer="01.018.001" AppElf="eboot.bin" isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="45 d0 8b 48 30 89 4d d8 8b 4d d0 89 48 30 80 38 00 0f 84 b7 00 00 00 44 8a 50 01 45 84 d2 74 2a 48 8d 15 f8 52 b0 02" Offset="0x8" Value="48ba5555153f0000403f4889501c8b4dd08948304531d2eb29660f1f440000" />
+    </PatchList>
+  </Metadata>
+</Patch>

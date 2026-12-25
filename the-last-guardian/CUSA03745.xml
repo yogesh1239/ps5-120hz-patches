@@ -6,6 +6,11 @@
         <ID>CUSA04936</ID>
         <ID>CUSA05152</ID>
     </TitleID>
+  <Metadata Title="The Last Guardian" Name="Extra 3 GB memory (PS4 Pro mode only)" NeoRequires="8gib" Note="Gives this game 3 GB more memory. Changes nothing else. Turn it off if the game freezes at the start." Author="PS5-Workspace" PatchVer="1.0" AppVer="01.03" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x00400000" Value="2f6c6962"/>
+    </PatchList>
+  </Metadata>
     <Metadata Title="The Last Guardian"
               Name="60 FPS Unlock"
               Note="CPU Limited, for use with PS5."
@@ -303,6 +308,209 @@
             <Line Type="bytes" Address="0x01907930" Value="00000000cdcccc3dcdcccc3dcdcccc3d"/>
             <Line Type="bytes" Address="0x018efa90" Value="0000000000000000"/>
             <Line Type="bytes" Address="0x018efa9c" Value="00000000000000000000000000000000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="The Last Guardian"
+              Name="Clock fix above 115 (one byte)"
+              Note="Small fallback. Do not use together with Smooth clock and physics."
+              Author="PS5-Workspace"
+              PatchVer="1.0"
+              AppVer="01.03"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x01116656" Value="8e"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="The Last Guardian"
+              Name="Smooth clock and physics (test)"
+              Note="Base of the other test fixes. Game and physics follow the exact picture time, also in slow motion. Turn Clock fix above 115 off. Copy the save first."
+              Author="PS5-Workspace"
+              PatchVer="1.0"
+              AppVer="01.03"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x0111664a" Value="eb1c"/>
+            <Line Type="bytes" Address="0x01384c4f" Value="c5fa590dd5d25600c5f2580da5cb5600c57a2cf9bb040000004139df440f4cfbc4c1722acfc5fa5ed9418d5f01d1eb9090909090"/>
+            <Line Type="bytes" Address="0x01384ca0" Value="c5fa59cb90909090"/>
+            <Line Type="bytes" Address="0x01384cbb" Value="9d"/>
+            <Line Type="bytes" Address="0x01384d7b" Value="9dca"/>
+            <Line Type="bytes" Address="0x01384d83" Value="78"/>
+            <Line Type="bytes" Address="0x01384da5" Value="c5fa598d68ffffff"/>
+            <Line Type="bytes" Address="0x01384e7e" Value="9ac9"/>
+            <Line Type="bytes" Address="0x01384e86" Value="78"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="The Last Guardian"
+              Name="Fix: low gaps, height of the boy (test)"
+              Note="The upward pull of the boy and Trico follows time instead of pictures, so he can crouch through low gaps."
+              Author="PS5-Workspace"
+              PatchVer="1.0"
+              AppVer="01.03"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x00b81f82" Value="e85a6a730090909090"/>
+            <Line Type="bytes" Address="0x012b89e1" Value="c5fa109424d8000000c5e057dbeb01"/>
+            <Line Type="bytes" Address="0x012b89f1" Value="c5f82ed3771aeb08"/>
+            <Line Type="bytes" Address="0x012b8a01" Value="c5f057c9e997000000"/>
+            <Line Type="bytes" Address="0x012b8a11" Value="c5ea59152f4a6300eb06"/>
+            <Line Type="bytes" Address="0x012b8a21" Value="c5fa101d07636300c5f82ed3eb02"/>
+            <Line Type="bytes" Address="0x012b8a31" Value="736ec5f82ecb7218eb06"/>
+            <Line Type="bytes" Address="0x012b8a41" Value="c5f259caeb5a"/>
+            <Line Type="bytes" Address="0x012b8a51" Value="4883ec28c5f829442410eb04"/>
+            <Line Type="bytes" Address="0x012b8a61" Value="c5f8292424c5e25cc1c5f828caeb01"/>
+            <Line Type="bytes" Address="0x012b8a71" Value="e8e26a6000c5fa101db2626300eb01"/>
+            <Line Type="bytes" Address="0x012b8a81" Value="c5e25cc8c5f8282424eb05"/>
+            <Line Type="bytes" Address="0x012b8a91" Value="c5f8284424104883c428eb04"/>
+            <Line Type="bytes" Address="0x012b8aa1" Value="c5fa109424b8000000c3"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="The Last Guardian"
+              Name="Fix: tower dome heals at normal speed (test)"
+              Note="The dome in the tower heals per second instead of per picture."
+              Author="PS5-Workspace"
+              PatchVer="1.0"
+              AppVer="01.03"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x00ccebd7" Value="e8e59e5e00909090"/>
+            <Line Type="bytes" Address="0x012b8ac1" Value="c5fa1095ecfaffffeb06"/>
+            <Line Type="bytes" Address="0x012b8ad1" Value="c5ea59156f496300c5f96ec9eb02"/>
+            <Line Type="bytes" Address="0x012b8ae1" Value="c5f259cac5f97ec9c5f96ec8eb02"/>
+            <Line Type="bytes" Address="0x012b8af1" Value="c5f259cac5f97ec8eb06"/>
+            <Line Type="bytes" Address="0x012b8b01" Value="c5fa1095ccfaffffc3"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="The Last Guardian"
+              Name="Fix: button hold time (test)"
+              Note="Held buttons and sticks are recognised after the same time as at 30 FPS."
+              Author="PS5-Workspace"
+              PatchVer="1.0"
+              AppVer="01.03"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x00b36f49" Value="8056"/>
+            <Line Type="bytes" Address="0x00b6d5a9" Value="8056"/>
+            <Line Type="bytes" Address="0x00b37069" Value="e8b31a7800"/>
+            <Line Type="bytes" Address="0x00b2d1a0" Value="e8acb97800909090"/>
+            <Line Type="bytes" Address="0x00b2edb0" Value="e8bc9d7800"/>
+            <Line Type="bytes" Address="0x012b8b21" Value="574881c70055000031c0eb04"/>
+            <Line Type="bytes" Address="0x012b8b31" Value="b930000000f348ab5feb05"/>
+            <Line Type="bytes" Address="0x012b8b41" Value="e95ae587ff"/>
+            <Line Type="bytes" Address="0x012b8b51" Value="c4c17a118570560000eb05"/>
+            <Line Type="bytes" Address="0x012b8b61" Value="c5f97f8520feffffc3"/>
+            <Line Type="bytes" Address="0x012b8b71" Value="50e83169600058eb07"/>
+            <Line Type="bytes" Address="0x012b8b81" Value="c4c16a5a9570560000eb05"/>
+            <Line Type="bytes" Address="0x012b8b91" Value="c5e25a1daf486300c5eb59d3eb02"/>
+            <Line Type="bytes" Address="0x012b8ba1" Value="c5e25a1d87616300eb06"/>
+            <Line Type="bytes" Address="0x012b8bb1" Value="c5da5a25cf606300eb06"/>
+            <Line Type="bytes" Address="0x012b8bc1" Value="498db500550000b911000000eb02"/>
+            <Line Type="bytes" Address="0x012b8bd1" Value="498dbdc8380000eb07"/>
+            <Line Type="bytes" Address="0x012b8be1" Value="e86b00000083bf2801000000eb02"/>
+            <Line Type="bytes" Address="0x012b8bf1" Value="740e898728010000eb06"/>
+            <Line Type="bytes" Address="0x012b8c01" Value="4883c704ffc975d8eb06"/>
+            <Line Type="bytes" Address="0x012b8c11" Value="498dbdc02d0000b906000000eb02"/>
+            <Line Type="bytes" Address="0x012b8c21" Value="e82b0000004881c7f0010000eb02"/>
+            <Line Type="bytes" Address="0x012b8c31" Value="ffc975ecc3"/>
+            <Line Type="bytes" Address="0x012b8c51" Value="8b078b168906c5f957c0eb04"/>
+            <Line Type="bytes" Address="0x012b8c61" Value="85c0743cc5f828c385d2eb04"/>
+            <Line Type="bytes" Address="0x012b8c71" Value="742e39d0722ac5fb104608eb03"/>
+            <Line Type="bytes" Address="0x012b8c81" Value="741ec5fb58c2eb08"/>
+            <Line Type="bytes" Address="0x012b8c91" Value="eb0e"/>
+            <Line Type="bytes" Address="0x012b8ca1" Value="c5fb114608c5fb58c4eb05"/>
+            <Line Type="bytes" Address="0x012b8cb1" Value="c5fb2cc089074883c610c3"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="The Last Guardian"
+              Name="Fix: soldiers fly too far (test)"
+              Note="A soldier hit by Trico gets the same push per second as at 30 FPS."
+              Author="PS5-Workspace"
+              PatchVer="1.0"
+              AppVer="01.03"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x008ea059" Value="b0"/>
+            <Line Type="bytes" Address="0x009120a5" Value="b0"/>
+            <Line Type="bytes" Address="0x008ea1a5" Value="e827eb9c00"/>
+            <Line Type="bytes" Address="0x00bc6d16" Value="e8d61f6f009090"/>
+            <Line Type="bytes" Address="0x00bc6ed2" Value="e8da1e6f009090"/>
+            <Line Type="bytes" Address="0x012b8cc1" Value="488b8d20feffffc3"/>
+            <Line Type="bytes" Address="0x012b8cd1" Value="31c0488987a0000000eb05"/>
+            <Line Type="bytes" Address="0x012b8ce1" Value="e9fa1463ff"/>
+            <Line Type="bytes" Address="0x012b8cf1" Value="488b8568fdffff4885c074c4eb02"/>
+            <Line Type="bytes" Address="0x012b8d01" Value="ba0100000083787c007515eb03"/>
+            <Line Type="bytes" Address="0x012b8d11" Value="c5fa5a056f5f6300eb66"/>
+            <Line Type="bytes" Address="0x012b8d21" Value="488b0d188eae04eb07"/>
+            <Line Type="bytes" Address="0x012b8d31" Value="c5fa5a819c010000eb06"/>
+            <Line Type="bytes" Address="0x012b8d41" Value="c5f25a0dff466300c5fb59c1eb02"/>
+            <Line Type="bytes" Address="0x012b8d51" Value="c5fb5880a0000000eb06"/>
+            <Line Type="bytes" Address="0x012b8d61" Value="c4e3790bc809c5e957d2eb04"/>
+            <Line Type="bytes" Address="0x012b8d71" Value="c5fb5cc1c5f92eca0f97c2eb03"/>
+            <Line Type="bytes" Address="0x012b8d81" Value="c5fb1180a0000000eb06"/>
+            <Line Type="bytes" Address="0x012b8d91" Value="8990a8000000eb08"/>
+            <Line Type="bytes" Address="0x012b8da1" Value="488b8d20feffffc3"/>
+            <Line Type="bytes" Address="0x012b8db1" Value="488b8568fdffff4885c07414eb02"/>
+            <Line Type="bytes" Address="0x012b8dc1" Value="8b90a8000000eb08"/>
+            <Line Type="bytes" Address="0x012b8dd1" Value="c3"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="The Last Guardian"
+              Name="Fix: bats, flying helmet, particles (test)"
+              Note="Needs Smooth clock and physics."
+              Author="PS5-Workspace"
+              PatchVer="1.0"
+              AppVer="01.03"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x00940050" Value="c5fa2ad8c5fa119f60030000c5da5edbc5e259c0c5f259cbc5ea59d3c5f814c1c5f816c2c4c37922c403c5f81187500300008b8fd8020000ffc1898fd802000090"/>
+            <Line Type="bytes" Address="0x0094009a" Value="c5fa10851cf6ffffc5fa590536d7fa00c5fa108f60030000c5fa5dc1c5f25cc8c5fa118f60030000c5f8c6c000c5f8598750030000c5f8588720030000c5f8138720030000c4e37917872803000002488d9d10feffff4989ff488db550feffff4c8d85b0fdffff31d2b2024531c94889d9c5f810055d03fd00"/>
+            <Line Type="bytes" Address="0x009410c2" Value="c5fa10056ac7fa00c5fa108d1cf6ffffc5f2590d06c7fa00e879e4f7004889df4c8b35aff51b01c5f8108f20030000c4e37140e171c5fa52d4c5ea59eac5ea591545c6fa00c5d259ecc5d2582d35c6fa00c5ea59d4c5d259eac5e857d2c5dac2e200c5d855e5c5f82ee27642c5fa103526c6fa00c5da59e8c5ca5ee4c5d8c6e400c5d0c6ed00c5d859c9c5f059cdc5f8138f20030000c4e379178f28030000029090909090909090909090909090"/>
+            <Line Type="bytes" Address="0x0111664c" Value="c5fa1095f4feffffc5ea5915ec6d7d00c5ea5adac3"/>
+            <Line Type="bytes" Address="0x008f4fd1" Value="c5fa10254784ff00e9a33f0100"/>
+            <Line Type="bytes" Address="0x008f67c1" Value="c5fa10258f6cff00e9b3270100"/>
+            <Line Type="bytes" Address="0x008ffc31" Value="c5fa1025f7d7fe00e943930000"/>
+            <Line Type="bytes" Address="0x00901c71" Value="c5fa1025cbb7fe00e903730000"/>
+            <Line Type="bytes" Address="0x00908f81" Value="e8c6d68000c5da59e2c5fa58c4c3"/>
+            <Line Type="bytes" Address="0x0090c9c1" Value="c4c16a5a442458c5fb58c3c3"/>
+            <Line Type="bytes" Address="0x00900f13" Value="e8b940ffff909090"/>
+            <Line Type="bytes" Address="0x00900fa7" Value="e81558ffff909090"/>
+            <Line Type="bytes" Address="0x00900ffc" Value="e8d03fffff909090"/>
+            <Line Type="bytes" Address="0x00901442" Value="e82a080000909090"/>
+            <Line Type="bytes" Address="0x0090149b" Value="e82153ffff909090"/>
+            <Line Type="bytes" Address="0x009013dd" Value="c4c17a10442434e848e8ffff909090"/>
+            <Line Type="bytes" Address="0x0090132b" Value="e81c538100c5e3591d10750301e884b60000c5fb5ac090"/>
+            <Line Type="bytes" Address="0x00e0eb62" Value="c5f2598fc4000000c5f2598e24030000c5f25d8fc8000000c5fa59c1"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="The Last Guardian"
+              Name="Slow down at the last pillar and with L1 + L3 (test)"
+              Note="Needs Lua Main Code. Replaces the QA menu on L1 + L3 by a 30 FPS switch. Runs at 30 FPS by itself while Trico turns on the last pillar."
+              Author="PS5-Workspace"
+              PatchVer="1.0"
+              AppVer="01.03"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x011d45e5" Value="e8f7470e00"/>
+            <Line Type="bytes" Address="0x012b8de1" Value="50e881616000488b0d7a979704eb01"/>
+            <Line Type="bytes" Address="0x012b8df1" Value="4885c9746beb09"/>
+            <Line Type="bytes" Address="0x012b8e01" Value="81b9800100008988083d7554eb02"/>
+            <Line Type="bytes" Address="0x012b8e11" Value="4889c1492b8ee0170000eb04"/>
+            <Line Type="bytes" Address="0x012b8e21" Value="c4e1fa2ac1eb09"/>
+            <Line Type="bytes" Address="0x012b8e31" Value="c4c17a5986f0170000eb05"/>
+            <Line Type="bytes" Address="0x012b8e41" Value="c5f82e05b38963007316eb04"/>
+            <Line Type="bytes" Address="0x012b8e51" Value="bfc8000000e8ad4a600058eb83"/>
+            <Line Type="bytes" Address="0x012b8e61" Value="59c3"/>
+            <Line Type="bytes" Address="0x00837deb" Value="909090909090"/>
+            <Line Type="bytes" Address="0x00837fb3" Value="4c6f6164282267616d652f736372697074732f7374617465732f6d61696e22290a6c6f63616c206d2c683d66616c73652c300a52656769737465725469636b28"/>
+            <Line Type="bytes" Address="0x00837ff3" Value="66756e6374696f6e28290a6966204d532e506164476574486f6c6428506164427574746f6e2e4c312920616e64204d532e506164476574446f776e2850616442"/>
+            <Line Type="bytes" Address="0x00838033" Value="7574746f6e2e4c3329207468656e206d3d6e6f74206d20656e640a6c6f63616c20633d41693220616e64204169322e436f6e646f720a6c6f63616c20743d6320"/>
+            <Line Type="bytes" Address="0x00838073" Value="616e6420632e53746167655363726970747320616e6420632e5374616765536372697074732e436f6e646f72436c6173680a6966207420616e6420742e457865"/>
+            <Line Type="bytes" Address="0x008380b3" Value="6320616e64206e6f7420742e663330207468656e0a6c6f63616c20663d742e457865630a742e6633303d747275650a742e457865633d66756e6374696f6e2861"/>
+            <Line Type="bytes" Address="0x008380f3" Value="2c702c2e2e2e290a6c6f63616c20693d7020616e6420702e63757272656e74496e666f0a6c6f63616c20733d6920616e6420692e73656c656374537041637469"/>
+            <Line Type="bytes" Address="0x00838133" Value="6f6e0a696620747970652873293d3d227461626c652220616e6420732e6e616d653d3d224a756d705f636f6c756d6e5f746f5f7374616e642220616e6420702e"/>
+            <Line Type="bytes" Address="0x00838173" Value="6973436f6c756d6e4d6f76656d656e744d6f646520616e6420692e6973506c6179696e67536c696465416e696d207468656e20683d363120656e640a72657475"/>
+            <Line Type="bytes" Address="0x008381b3" Value="726e206628612c702c2e2e2e2920656e6420656e640a696620683e30207468656e20683d682d3120656e640a5365744d617846707328286d206f7220683e3029"/>
+            <Line Type="bytes" Address="0x008381f3" Value="20616e64203330206f722030290a656e642920202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020"/>
+            <Line Type="bytes" Address="0x00838233" Value="202020202020202020202020202020202020202020"/>
         </PatchList>
     </Metadata>
 </Patch>

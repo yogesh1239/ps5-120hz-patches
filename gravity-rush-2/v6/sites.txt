@@ -1,0 +1,123 @@
+# camera_reach
+155f037 8 1a5c742
+# mob_float
+109cd07 8 1a5c78b
+109d18d 8 1a5c7ac
+c02769 6 1a5c7cf
+be3989 8 1a5c7ee
+109cc68 8 1a5c8ad
+109cf4b 8 1a5c8e9
+be38f7 8 1a5c925
+be35ca 6 1a5c961
+be35e0 8 1a5c99b
+be3719 8 1a5c9d7
+c02567 8 1a5ca13
+c025e9 5 1a5ca4f
+c025fc 8 1a5ca88
+c0275c 8 1a5cac4
+# gravity_kick
+899dbb 8 1a5cb1c
+# gravity_slide
+8b6075 8 1a5cb35
+8c2f63 9 1a5cbcc
+8b12de 6 1a5ce21
+8b11b3 a 1a5ce39
+8b85bd b 1a5cc0e
+8b870f 8 1a5cc28
+8b8719 8 1a5cc66
+8b87e1 9 1a5cca4
+8b9145 6 1a5cca9
+8b855a 9 1a5cd56
+8b873b 6 1a5cd78
+bc5f97 5 1a5cd9c
+8b51dd 8 1a5cde8
+8b5ff6 9 1a5ce02
+8b96f3 6 1a5ce0f
+# float_spin
+8e731d 8 1a5ce6f
+# crow_circle
+d259b4 9 1a5ce94
+1128968 6 1a5ceb8
+112c81b 8 1a5ced3
+# slide_camera
+156b3b7 5 1a5cef8
+156b3f7 9 1a5cf4d
+156b715 6 1a5cfaa
+156c063 5 1a5d004
+156c465 5 1a5d05c
+8b6593 8 1a5d0b1
+8c3308 5 1a5d0c6
+8c34fb 8 1a5d0d8
+# camera_follow
+914936 8 1a5d0e5
+1565342 8 1a5d128
+156a03b 8 1a5d135
+156f51e 8 1a5d142
+1565748 8 1a5d153
+156f923 8 1a5d1ae
+156a54c 7 1a5d209
+156592e 6 1a5d26c
+156a66e 6 1a5d2c2
+156fb0f 6 1a5d318
+# speed_streaks
+904500 8 1a5d36e
+# kat_steps
+906cd8 5 1a5d388
+906d00 5 1a5d3c7
+8b66e2 9 1a5d3ff
+8b6752 b 1a5d43b
+88d1bd 9 1a5d479
+8917dd 9 1a5d4b5
+8734f6 9 1a5d510
+8734ff 9 1a5d54c
+8b0625 6 1a5d58a
+8e8db5 5 1a5d5e8
+88cd26 6 1a5d626
+906e65 5 1a5d67e
+15c9ad3 8 1a5d6b6
+15c9aed 8 1a5d6f1
+873431 9 1a5d706
+8ad730 9 1a5d75c
+15aca52 8 1a5d782
+8e9e2b 8 1a5d7c2
+15ac9f4 8 1a5d81a
+1585e5a 8 1a5d85a
+901844 8 1a5d8a1
+15a2e08 a 1a5d900
+15c0e76 8 1a5d917
+15cb608 9 1a5d92c
+15a2dde 8 1a5d942
+15c0e5c 8 1a5d95f
+15cac9e 8 1a5d97c
+8abbe2 9 1a5d99d
+# kick_landing
+884aac 5 1a5d9d4
+880f73 5 1a5d9de
+# frame_windows
+fde981 6 1a5da01
+111e65b 7 1a5da1d
+15b0cce 5 1a5da32
+15b1b25 5 1a5da47
+861023 5 1a5da60
+1062839 9 1a5da8d
+# layout_clock
+13e5700 8 1a5daa3
+1773471 8 1a5dacf
+17734b6 8 1a5dadc
+# path_steps
+d06d99 8 1a5dae9
+# cord_bend
+14f7713 8 1a5dafe
+# turn_blends
+8fe722 8 1a5db13
+8fe823 8 1a5db9f
+8fe85a 8 1a5dc03
+904977 8 1a5dc6c
+904a74 8 1a5dcfa
+904a9a 8 1a5dd5b
+905110 8 1a5ddc1
+90520d 8 1a5de4f
+905233 8 1a5deb0
+156f1ec 8 1a5df16
+156f2f6 8 1a5dfaa
+156f31c 8 1a5e00e
