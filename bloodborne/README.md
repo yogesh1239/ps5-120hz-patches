@@ -20,9 +20,11 @@ PS5 screen settings: VRR Automatic with "Apply to Unsupported Games" on, 120 Hz 
 
 For 60 FPS: turn `90 FPS++` off and `60 FPS++ with speed fixes` on.
 
-## Native 4K (added 2026-12-25, not tested on 14.00)
+## Native 4K (added 2026-12-25, runs on 14.00)
 
 `Native 4K (PS4 Pro mode, requires 8 GiB enabled)` comes from NeoEnabler 0.8.0 (Kyo, gasb07). It had the same two fixed addresses as the 1440p entry; both are corrected here in the same way. The patch passes `test_patches.py`.
+
+Tested once on a PS5 Pro, 14.00: the game started and ran for a little under 2 minutes, with the 3 GB extra memory, 120 Hz output and the 2200 MHz graphics boost. The frame rate and longer play are not tested.
 
 1. Close the game.
 2. Turn `1440p (PS4 Pro mode)` off and Native 4K on. Never use both.

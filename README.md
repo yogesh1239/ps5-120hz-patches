@@ -15,7 +15,7 @@ PS4 games on a PS5 Pro, as memory patches for Illusion Patch Manager:
 
 | Game | Version | What it does | Status |
 |-|-|-|-|
-| [Bloodborne](bloodborne/) (CUSA03173) | 01.09 | 1440p or 4K, 90 fps limit, 120 Hz with VRR | 1440p tested on PS5 Pro, firmware 14.00. 4K not tested yet. |
+| [Bloodborne](bloodborne/) (CUSA03173) | 01.09 | 1440p or 4K, 90 fps limit, 120 Hz with VRR | Tested on PS5 Pro, firmware 14.00. 4K only in one short run. |
 | [The Last Guardian](the-last-guardian/) (CUSA03745) | 01.03 | 1440p or 4K, unlocked frame rate, 120 Hz with VRR | First part of the game tested on PS5 Pro, firmware 14.00 |
 | [Gravity Rush Remastered](gravity-rush-remastered/) (CUSA01130) | 01.00 | 1440p or 4K, up to 120 fps, 120 Hz with VRR | First part of the game tested on PS5 Pro, firmware 14.00 |
 
