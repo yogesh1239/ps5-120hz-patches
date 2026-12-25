@@ -4,7 +4,7 @@ Disc version CUSA03173 with update 1.09. Tested on 2026-12-24: 1440p, 90 FPS lim
 
 ## After every PS5 restart
 
-In `PS5-Linux`, run `./boot-ps5.sh`, `./send-patch-manager.sh` and `./send-neoenabler.sh`, in this order. Then start the game with the disc in.
+Open the autoloader app on the PS5 home screen and wait for the NeoEnabler message (`PS5-Linux/README.md`). Backup way from the PC: in `PS5-Linux`, run `./boot-ps5.sh`, `./send-patch-manager.sh` and `./send-neoenabler.sh`, in this order. Then start the game with the disc in.
 
 **Without NeoEnabler, turn 1440p and 90 FPS off first.**
 
@@ -20,6 +20,17 @@ PS5 screen settings: VRR Automatic with "Apply to Unsupported Games" on, 120 Hz 
 
 For 60 FPS: turn `90 FPS++` off and `60 FPS++ with speed fixes` on.
 
+## Native 4K (added 2026-12-25, not tested on 14.00)
+
+`Native 4K (PS4 Pro mode, requires 8 GiB enabled)` comes from NeoEnabler 0.8.0 (Kyo, gasb07). It had the same two fixed addresses as the 1440p entry; both are corrected here in the same way. The patch passes `test_patches.py`.
+
+1. Close the game.
+2. Turn `1440p (PS4 Pro mode)` off and Native 4K on. Never use both.
+3. Start with `60 FPS++ with speed fixes`. 4K has 2.25 times the pixels of 1440p, so expect a lower frame rate.
+4. NeoEnabler must run with the 3 GB extra memory (normal build, not `--no-8gb`). The entry asks for the memory itself.
+
+If the game freezes or crashes at the start, go back to 1440p.
+
 ## Put the setup back on the PS5
 
 Close the game. Run this in this folder:
@@ -34,7 +45,7 @@ The last line replaces the switches of all PS4 games.
 ## Rules
 
 - Turn on only one frame-rate patch (30, 60 or 90).
-- 1440p cannot be on with 720p, `Performance Patch` or `lower specific renders`.
+- 1440p and Native 4K cannot be on together. Neither can be on with 720p, `Performance Patch` or `lower specific renders`.
 - 60 FPS++ and 90 FPS++ already hold the sprint, enemy AI, grass and camera fixes. The three separate speed fixes are only for `60 FPS (With Deltatime)`.
 - `Restore Change Appearance Feature` and `Timing Fix` cannot be on together.
 - `Wind Phase Fix` was made for 60 FPS++. It is not tested at 90.
@@ -43,7 +54,7 @@ The last line replaces the switches of all PS4 games.
 
 ## Files
 
-- `CUSA03173.xml`: the 26 patches, identical to the file on the PS5.
+- `CUSA03173.xml`: the 28 patches, identical to the file on the PS5 on 2026-12-25. `Extra 3 GB memory` only asks NeoEnabler for the memory and changes no game bytes.
 - `ps5-settings/`: the switches of the working setup.
 - `test_patches.py <eboot.bin>`: checks the patch file against the game program.
 - NeoEnabler source and notes: `tools/neoenabler-14.00`.
@@ -65,7 +76,7 @@ The last line replaces the switches of all PS4 games.
 | Mrsuss60/bloodborne_pc_windows_port | 2026-11-01 | Wind Phase Fix |
 | Illusion patch file (illusion, Lance McDonald) | not dated | 60 FPS (With Deltatime), 30 FPS, 720p, debug camera |
 | yogesh1239/BB-Sprint-Fix-Patch | - | three separate speed fixes |
-| gasb07/NeoEnabler | 0.8.0 | 1440p, corrected here for 14.00 |
+| gasb07/NeoEnabler | 0.8.0 | 1440p and Native 4K, corrected here for 14.00 |
 
 The authors are named in each entry.
 

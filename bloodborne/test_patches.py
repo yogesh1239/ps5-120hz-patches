@@ -9,7 +9,9 @@ SPEED = {n + " (only with Deltatime)" for n in ("Sprint Fix", "Timing Fix", "AI 
 KNOWN = {frozenset(p) for p in itertools.combinations(FPS, 2)}
 KNOWN |= {frozenset(("60 FPS++ with speed fixes", s)) for s in SPEED if "Sprint" not in s}  # the sprint bytes are identical
 KNOWN |= {frozenset(("90 FPS++ (120 Hz + VRR)", s)) for s in SPEED}
-KNOWN |= {frozenset(("1440p (PS4 Pro mode)", s)) for s in ("Resolution Patch (720p)", "Performance Patch (Perf Increase)", "lower specific renders (Perf Increase)")}
+RES = ("1440p (PS4 Pro mode)", "Native 4K (PS4 Pro mode, requires 8 GiB enabled)")
+KNOWN |= {frozenset(RES)}
+KNOWN |= {frozenset((r, s)) for r in RES for s in ("Resolution Patch (720p)", "Performance Patch (Perf Increase)", "lower specific renders (Perf Increase)")}
 KNOWN |= {frozenset(("Timing Fix (only with Deltatime)", "Restore Change Appearance Feature"))}
 
 data = open(EBOOT, "rb").read()
