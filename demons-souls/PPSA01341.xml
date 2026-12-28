@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <TitleID>
+    <ID>PPSA01341</ID>
+  </TitleID>
+  <Metadata Title="Demon's Souls" Name="Unlocked frame rate (120 Hz output)" NeoRequires="120hz" Note="Firmware 14.00 only. Experimental. Needs a 120 Hz screen, best with VRR. Performance mode is unlocked up to 120, cinematic mode up to 60. Restart the game after switching." Author="PS5-Workspace" PatchVer="0.1" AppVer="01.007.000" AppElf="eboot.bin" isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="48 8d 35 8c 49 8a 01 45 31 ff 31 ff 31 c0 e8 94 bb c6 ff 48 8d 35 fb db 8c 01 31 ff 31 c0 e8 84 bb c6 ff 48 8d 35 72 46 7f 01 48 8d 15 bc 3e 8f 01 48 8d 0d 37 c5 82 01 31 ff 31 c0 e8 66 bb c6 ff 48 8d 35 dc 6f 80 01 31 ff 31 c0 e8 56 bb c6 ff c5 fa 10 83 7c 0a 00 00 c5 fa 59 0d 8e 16 7a 01 c5 fa 10 15 fe 1e 7a 01 c5 fa 10 1d 6e 21 7a 01 31 c0 4c 8d ad 20 ff ff ff 4c 89 ef c5 f8 2e d1 0f 96 c0 ff c0 c5 f8 2e d9 c5 f0 57 c9 41" Offset="0x0" Value="53e81193290189c385c07838488b05ac6baf0189c181e1ff3f000081f9c006000075214805e05c0000e81a000000ffc87512488b05866baf01480580140000e80400000089d85bc389df6a0f5e31d231c94531c0ffe0b86f12833bc5f96ec0c5e25fd8c5fa115b20c5fa115b24c5e25dc1c5fa11056eea3902488b0577f93a024885c07405c5fa11402ce933b8f4ff" />
+      <Line Type="mask" Address="bf ff 00 00 00 c7 43 04 39 8e e3 3f 31 f6 31 d2 31 c9 e8 3f ae 56 01 41 89 c7" Offset="0x12" Value="e8281b2d00" />
+      <Line Type="mask" Address="c5 fa 11 05 80 33 45 02 48 85 ff 74 05 e8 66 5c 0b 00" Offset="0xd" Value="0f1f440000" />
+      <Line Type="mask" Address="48 8b 80 50 2d 00 00 80 38 01 0f 85 7d 00 00 00 c5 e2 5c c1 c5 fa 58 43 28 c5 f8 28 d9 c5 fa 11" Offset="0xa" Value="90e97d000000" />
+      <Line Type="mask" Address="c5 fa c2 e4 01 c4 e3 79 4a c1 40 c5 f8 2e c3 76 09 c5 f8 28 d8 c5 fa 11 43 20" Offset="0xf" Value="eb09" />
+      <Line Type="mask" Address="c5 fa 10 00 c5 f8 2e d8 76 09 c5 f8 28 d8 c5 fa 11 43 20 c5 fa 11 5b 24 c5 f2 5a c1 c5 fb 58 05" Offset="0x13" Value="e994470b00" />
+      <Line Type="mask" Address="4c 8b bb e0 01 00 00 44 8b 6e 18 49 89 f4 48 8b 00 c5 fa 5e 40 28 48 8b 83 f8 00 00 00 44 8b b0" Offset="0xe" Value="c5fa1005a7c21002" />
+      <Line Type="mask" Address="8b 83 88 00 00 00 85 c0 0f 88 f2 00 00 00 80 7b 24 01" Offset="0x8" Value="90e9f2000000" />
+    </PatchList>
+  </Metadata>
+</Patch>

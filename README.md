@@ -11,6 +11,7 @@ These patches target higher frame rates and 120 Hz output on a jailbroken PS5. A
 | [Granblue Fantasy: Relink](granblue-fantasy-relink/) (PPSA06955) | 02.000.006 | 120 Hz output, frame rate limit raised to 120 fps | Tested on PS5 Pro, firmware 14.00, about 90 fps |
 | [Yakuza Kiwami 3 & Dark Ties](yakuza-kiwami-3/) (PPSA30223) | 01.015.000 | 120 Hz output, frame rate unlocked up to 120 fps, optional render resolutions and no colour filter | Experimental. 120 Hz output and no colour filter confirmed on PS5 Pro, firmware 14.00 only |
 | [Assassin's Creed Black Flag Resynced](ac-black-flag-resynced/) (PPSA28183) | 01.006.038 | 120 Hz output in Performance mode, limit raised from 60 to 120 fps, optional lower automatic resolution | Works on PS5 Pro, firmware 14.00. Frame rate not measured. PS5 Pro only. |
+| [Demon's Souls](demons-souls/) (PPSA01341) | 01.007.000 | 120 Hz output, frame rate unlocked, game speed, physics and movies follow the real time | Experimental. Works on PS5 Pro, firmware 14.00 only, 102.7 fps measured in one place. Movies and long play not checked. |
 | [Oblivion Remastered](oblivion-remastered/) (PPSA21203) | 01.512.105 | Stutter fixes, optional 120 Hz | Unfinished, only partly tested |
 
 PS4 games on a PS5 Pro, as memory patches for Illusion Patch Manager:
