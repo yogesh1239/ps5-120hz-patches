@@ -9,6 +9,7 @@ These patches target higher frame rates and 120 Hz output on a jailbroken PS5. A
 | [Lost Soul Aside](lost-soul-aside/) (PPSA26358) | 01.102.000 | 120 Hz output, frame rate unlocked up to 120 fps | Tested on PS5 Pro, firmware 14.00 |
 | [Scarlet Nexus](scarlet-nexus/) (PPSA02174) | 01.008.000 | Requests 120 Hz output and adjusts frame timing for up to 120 fps | Tested on PS5 as a package |
 | [Granblue Fantasy: Relink](granblue-fantasy-relink/) (PPSA06955) | 02.000.006 | 120 Hz output, frame rate limit raised to 120 fps | Tested on PS5 Pro, firmware 14.00, about 90 fps |
+| [Assassin's Creed Black Flag Resynced](ac-black-flag-resynced/) (PPSA28183) | 01.006.038 | 120 Hz output in Performance mode, limit raised from 60 to 120 fps, optional lower automatic resolution | Untested: not yet started on a PS5. PS5 Pro only. |
 | [Oblivion Remastered](oblivion-remastered/) (PPSA21203) | 01.512.105 | Stutter fixes, optional 120 Hz | Unfinished, only partly tested |
 
 PS4 games on a PS5 Pro, as memory patches for Illusion Patch Manager:
