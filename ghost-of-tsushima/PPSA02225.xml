@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <TitleID>
+    <ID>PPSA02225</ID>
+  </TitleID>
+  <Metadata Title="Ghost of Tsushima Director's Cut" Name="Unlocked frame rate (120 Hz output)" Note="Experimental. Needs a 120 Hz display. Restart the game after switching." Author="PS5-Workspace" PatchVer="0.1" AppVer="02.024.000" AppElf="eboot.bin" isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="00 e8 b1 1d 9f 00 41 c7 45 20 02 00 00 00 be 01 00 00 00 31 d2 31 c9 45 31 c0 41 8b 7d 14 e8 a4" Offset="0xf" Value="0f" />
+    </PatchList>
+  </Metadata>
+</Patch>

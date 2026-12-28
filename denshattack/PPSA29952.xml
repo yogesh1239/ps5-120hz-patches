@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <TitleID>
+    <ID>PPSA29952</ID>
+  </TitleID>
+  <Metadata Title="Denshattack!" Name="Unlocked frame rate (120 Hz output)" Note="Experimental. Needs a 120 Hz display. Restart the game after switching." Author="PS5-Workspace" PatchVer="0.1" AppVer="01.001.000" AppElf="eboot.bin" isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="84 c0 0f 84 37 ff ff ff 41 8b 7f 6c be 0f 00 00 00 31 d2 31 c9 45 31 c0 e8 bf 50 e2 02 83 f8 01 0f 85 19 ff ff ff" Offset="0x2" Value="660f1f440000" />
+      <Line Type="mask" Address="89 c1 b8 3c 00 00 00 84 c9 74 06 8b 05 81 d5 75 08 48 83 c4 08 5b 5d c3 b8 3c" Offset="0x9" Value="9090" />
+      <Line Type="mask" Address="c5 f0 57 c9 c5 f8 2e c1 c5 fa 10 45 f4 76 b7 48 8b 1d 60 2b 1c 05" Offset="0xd" Value="ebb7" />
+    </PatchList>
+  </Metadata>
+</Patch>
