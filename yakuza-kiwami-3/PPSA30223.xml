@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <TitleID>
+    <ID>PPSA30223</ID>
+  </TitleID>
+  <Metadata Title="Yakuza Kiwami 3 &amp; Dark Ties" Name="Unlocked frame rate (120 Hz output)" Note="Firmware 14.00 only. Experimental. Needs a 120 Hz display. Restart the game after switching." Author="PS5-Workspace" PatchVer="0.1" AppVer="01.015.000" AppElf="eboot.bin" isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="41 8b bc 24 e8 84 12 00 e8 fd 45 4e 00 41 c7 84 24 e8 84 12 00 00 00 00 00 41 8b bc 24 ec 84 12 00 e8 e4 45 4e 00 41 c7 84 24 ec 84 12 00 00 00 00 00 41 8b bc 24 f0 84 12 00 e8 cb 45 4e 00 41 c7 84 24 f0 84 12 00 00 00 00 00 41 83 bc 24 e0 84 12 00 00 0f 85 e3 0c 00 00 41 8b 16 41 8b 4d 00 48 8d 35 8e dd 80 00 48 8d 7d 90 31 c0 e8 27 3d cc fe c5 fa 6f 65 90 c4 e2 79 58 05 fd 32 7c 00 41 8b 36 41 8b 55 00 c4 e3 79 63 c4 14 0f 85 ae 0b 00 00 c4 e3 79 62 c4 44 c5 f9 db e4 c5 d1 73 dc 0e e9 a9 0b 00 00" Offset="0x0" Value="85f60f8552154f005341544155e848154f0089c34c8d2daf094d0241c745003c00000049834d04ff85c078484c8b255ff0a6004489e025ff3f00003dc00600007532498d8424e05c0000e82d00000041894504ffc8751d498d842480140000e8180000004189450885c0750841c745007800000089d8415d415c5bc389df6a0f5e31d231c94531c0ffe0" />
+      <Line Type="mask" Address="41 8b 75 14 bf ff 00 00 00 31 d2 31 c9 e8 bc 17 07 00 41 89 47 60 48 8d 7b 10 41 89 c4 49 8b b7" Offset="0xd" Value="e86202b8ff" />
+      <Line Type="mask" Address="31 ff 84 d2 74 0b b8 3c 00 00 00 31 d2 f7 f6 89 c7 e8 37 eb 3a 00" Offset="0x6" Value="8b0511363f0299f7f689c7" />
+      <Line Type="mask" Address="bb 2a 50 fe 00 83 f8 04 77 0c 89 c0 48 8d 0d 24 95 7c 00 8b 1c 81" Offset="0x0" Value="488d0d30957c0083f80175073b590c7605b0038b1c81" />
+      <Line Type="mask" Address="48 8d 15 e5 00 dc 00 48 8b 01 c7 02 03 00 00 00 48 85 c0 74 26 c5 fb 10" Offset="0xa" Value="c70201000000" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Yakuza Kiwami 3 &amp; Dark Ties" Name="Render at 864p (PSSR to 4K)" Note="PS5 Pro. Experimental. Turn on only one resolution entry. Restart the game after switching." Author="PS5-Workspace" PatchVer="0.1" AppVer="01.015.000" AppElf="eboot.bin" isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="75 20 48 8d 05 c9 81 df 00 be 06 00 00 00 48 8b 00 0f b6 b8 e9 00 00 00 29 fe 83 c7 05 e8 18 f5 32 00" Offset="0x9" Value="be08000000" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Yakuza Kiwami 3 &amp; Dark Ties" Name="Render at 1080p (PSSR to 4K)" Note="PS5 Pro. Experimental. Turn on only one resolution entry. Restart the game after switching." Author="PS5-Workspace" PatchVer="0.1" AppVer="01.015.000" AppElf="eboot.bin" isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="75 20 48 8d 05 c9 81 df 00 be 06 00 00 00 48 8b 00 0f b6 b8 e9 00 00 00 29 fe 83 c7 05 e8 18 f5 32 00" Offset="0x9" Value="be07000000" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Yakuza Kiwami 3 &amp; Dark Ties" Name="Render at 1440p (PSSR to 4K)" Note="PS5 Pro. Experimental. Turn on only one resolution entry. Restart the game after switching." Author="PS5-Workspace" PatchVer="0.1" AppVer="01.015.000" AppElf="eboot.bin" isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="75 20 48 8d 05 c9 81 df 00 be 06 00 00 00 48 8b 00 0f b6 b8 e9 00 00 00 29 fe 83 c7 05 e8 18 f5 32 00" Offset="0x9" Value="be05000000" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Yakuza Kiwami 3 &amp; Dark Ties" Name="No colour filter" Note="Based on the PC mod FilterLESS. Turn on only one filter entry. Restart the game after switching." Author="PS5-Workspace" PatchVer="0.1" AppVer="01.015.000" AppElf="eboot.bin" isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="48 8d 05 f8 09 71 01 48 8d 8d 40 fe ff ff c5 f9 ef c0 48 89 85 10 fe ff ff 48 89 8d 18 fe ff ff c5 fa 7f 85 20 fe ff ff c7 85 20 fe ff ff 0c 00 00 00 41 80 7e 08 01 49 8b 3e 75 11 48 8d b5 10 fe ff ff e8 01 8c 00 00 e9 ff 01 00 00 48 8d 8d 10 ff ff ff 48 89 8d 00 ff ff ff 48 c7 85 08 ff ff ff 18 00 00 00 48 8b 17 48 85 d2 0f 84 da 01 00 00 48 be ff ff ff ff ff ff 00 00 48 8d 3d b1 07 70 01 45 31 c0 0f 1f 00 48 0f bf 4a 0e 49 89 fa 48 8b 4c 11 10 48 85 c9 74 1e 4c 8b 49 10 48 83 c1 10 49 c1 e1 14 4d 89 ca 49 c1 fa 10 49 83 ca 04 4d 85 c9 4c 0f 44 d1 4c 8d 4a 08 49 89 c3 66 0f 1f 84 00 00 00 00 00 c4 c1 7a 6f 02 c4 c1 7a 6f 0b 49 83 c3 10 49 83 c2 10 c4 e3 79 63 c1 18 77 e6 73 5d c4 e3 79 63 c1 18 49 89 d4 45 89 c0 49 21 f4 48 63 c9 45 0f b6 54 0a f0 45 3a 54" Offset="0x0" Value="41807e08020f8562ffffffc5f9efc0b80000803fc5f96ec8c5f970c900b80000803fc5f96ed0c5f970d200c5fa7f03c5fa7f4310c5fa7f4320c5fa7f4b30c5fa7f4b40c5fa7f4b50c5fa7f4360c5f97e4370c5fa7f5374c5fa7f9384000000c5f9d69394000000c5fa7f839c000000c5fa7f83a8000000c783b800000064190000c5f97e93bc000000c5fa7f83c0000000c5fa7f93cc000000c5f97e93dc000000e9cd0a0000" />
+      <Line Type="mask" Address="48 81 ec c8 01 00 00 4c 8b 2d 0d f6 98 01 41 89 d7 49 89 f6 48 89 fb 49 8b 45 00 48 89 45 d0 85 d2 0f 84 93 00 00 00 48 8d 05 e8 17 6f 01 c5 f8" Offset="0x21" Value="90e993000000" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Yakuza Kiwami 3 &amp; Dark Ties" Name="No colour filter, 9% stronger colours" Note="Based on the PC mod FilterLESS. Turn on only one filter entry. Restart the game after switching." Author="PS5-Workspace" PatchVer="0.1" AppVer="01.015.000" AppElf="eboot.bin" isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="48 8d 05 f8 09 71 01 48 8d 8d 40 fe ff ff c5 f9 ef c0 48 89 85 10 fe ff ff 48 89 8d 18 fe ff ff c5 fa 7f 85 20 fe ff ff c7 85 20 fe ff ff 0c 00 00 00 41 80 7e 08 01 49 8b 3e 75 11 48 8d b5 10 fe ff ff e8 01 8c 00 00 e9 ff 01 00 00 48 8d 8d 10 ff ff ff 48 89 8d 00 ff ff ff 48 c7 85 08 ff ff ff 18 00 00 00 48 8b 17 48 85 d2 0f 84 da 01 00 00 48 be ff ff ff ff ff ff 00 00 48 8d 3d b1 07 70 01 45 31 c0 0f 1f 00 48 0f bf 4a 0e 49 89 fa 48 8b 4c 11 10 48 85 c9 74 1e 4c 8b 49 10 48 83 c1 10 49 c1 e1 14 4d 89 ca 49 c1 fa 10 49 83 ca 04 4d 85 c9 4c 0f 44 d1 4c 8d 4a 08 49 89 c3 66 0f 1f 84 00 00 00 00 00 c4 c1 7a 6f 02 c4 c1 7a 6f 0b 49 83 c3 10 49 83 c2 10 c4 e3 79 63 c1 18 77 e6 73 5d c4 e3 79 63 c1 18 49 89 d4 45 89 c0 49 21 f4 48 63 c9 45 0f b6 54 0a f0 45 3a 54" Offset="0x0" Value="41807e08020f8562ffffffc5f9efc0b81f858b3fc5f96ec8c5f970c900b80000803fc5f96ed0c5f970d200c5fa7f03c5fa7f4310c5fa7f4320c5fa7f4b30c5fa7f4b40c5fa7f4b50c5fa7f4360c5f97e4370c5fa7f5374c5fa7f9384000000c5f9d69394000000c5fa7f839c000000c5fa7f83a8000000c783b800000064190000c5f97e93bc000000c5fa7f83c0000000c5fa7f93cc000000c5f97e93dc000000e9cd0a0000" />
+      <Line Type="mask" Address="48 81 ec c8 01 00 00 4c 8b 2d 0d f6 98 01 41 89 d7 49 89 f6 48 89 fb 49 8b 45 00 48 89 45 d0 85 d2 0f 84 93 00 00 00 48 8d 05 e8 17 6f 01 c5 f8" Offset="0x21" Value="90e993000000" />
+    </PatchList>
+  </Metadata>
+</Patch>
