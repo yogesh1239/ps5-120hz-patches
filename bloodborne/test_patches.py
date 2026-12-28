@@ -4,14 +4,16 @@ import itertools, os, struct, sys, xml.etree.ElementTree as ET
 XML = sys.argv[2] if len(sys.argv) > 2 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "CUSA03173.xml")
 EBOOT = sys.argv[1]  # your own unlocked eboot.bin, version 1.09
 BASE, CAVE = 0x400000, 0x5480000
-FPS = {"60 FPS++ with speed fixes", "90 FPS++ (120 Hz + VRR)", "60 FPS (With Deltatime)", "30 FPS Fix (Proper Frame Pacing)"}
+ANY = "Any Frame Rate up to 120 (120 Hz + VRR)"
+FPS = {ANY, "60 FPS++ with speed fixes", "90 FPS++ (120 Hz + VRR)", "60 FPS (With Deltatime)", "30 FPS Fix (Proper Frame Pacing)"}
 SPEED = {n + " (only with Deltatime)" for n in ("Sprint Fix", "Timing Fix", "AI and Camera Fix")}
 KNOWN = {frozenset(p) for p in itertools.combinations(FPS, 2)}
 KNOWN |= {frozenset(("60 FPS++ with speed fixes", s)) for s in SPEED if "Sprint" not in s}  # the sprint bytes are identical
-KNOWN |= {frozenset(("90 FPS++ (120 Hz + VRR)", s)) for s in SPEED}
+KNOWN |= {frozenset((n, s)) for n in ("90 FPS++ (120 Hz + VRR)", ANY) for s in SPEED}
 RES = ("1440p (PS4 Pro mode)", "Native 4K (PS4 Pro mode, requires 8 GiB enabled)")
 KNOWN |= {frozenset(RES)}
 KNOWN |= {frozenset((r, s)) for r in RES for s in ("Resolution Patch (720p)", "Performance Patch (Perf Increase)", "lower specific renders (Perf Increase)")}
+KNOWN |= {frozenset(p) for p in itertools.combinations(("Performance Patch (Perf Increase)", "1440p Light Grid (Perf Increase)", "4K Light Grid (Perf Increase)"), 2)}
 KNOWN |= {frozenset(("Timing Fix (only with Deltatime)", "Restore Change Appearance Feature"))}
 
 data = open(EBOOT, "rb").read()

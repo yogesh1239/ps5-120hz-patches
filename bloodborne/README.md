@@ -20,6 +20,21 @@ PS5 screen settings: VRR Automatic with "Apply to Unsupported Games" on, 120 Hz 
 
 For 60 FPS: turn `90 FPS++` off and `60 FPS++ with speed fixes` on.
 
+## Any frame rate (added 2026-12-25, tried on a PS5 Pro)
+
+`Any Frame Rate up to 120 (120 Hz + VRR)` keeps the game speed right at every rate from 30 to 120 FPS. Use it instead of `90 FPS++`. It is Kyo's 120 FPS++ with these changes:
+
+- 20 instructions read values that 60/90/120 FPS++ fix for one frame rate (timers, fades, damping, speeds). They now read values that added code calculates from the time of each frame.
+- The physics controller that pulls body parts to the animation gets the real frame time. It had a fixed one, set when a character was created.
+- Turning the character model in menus was tied to frames (3 times too fast at 90 FPS). The place comes from deadinside28's port.
+- The debug camera gets the real frame time.
+
+Uncap FPS++ was not used: many of its values are fixed for 60 or 120 FPS, and its camera is wrong below 60.
+
+Still fixed: `ChrSync` counters (character syncing), one physics value set when the world is created, model zoom in menus. Below 60 FPS cloth is a little softer. Below 30 FPS the game slows down, as the original does.
+
+Check: `python3 any-frame-rate/test.py <eboot.bin>` runs parts of the patched code on the PC at 12 frame rates and compares them with the original 30 FPS behaviour.
+
 ## Native 4K (added 2026-12-25, runs on 14.00)
 
 `Native 4K (PS4 Pro mode, requires 8 GiB enabled)` comes from NeoEnabler 0.8.0 (Kyo, gasb07). It had the same two fixed addresses as the 1440p entry; both are corrected here in the same way. The patch passes `test_patches.py`.
@@ -46,9 +61,11 @@ The last line replaces the switches of all PS4 games.
 
 ## Rules
 
-- Turn on only one frame-rate patch (30, 60 or 90).
+- Turn on only one frame-rate patch (30, 60, 90 or Any Frame Rate).
 - 1440p and Native 4K cannot be on together. Neither can be on with 720p, `Performance Patch` or `lower specific renders`.
-- 60 FPS++ and 90 FPS++ already hold the sprint, enemy AI, grass and camera fixes. The three separate speed fixes are only for `60 FPS (With Deltatime)`.
+- With 1440p or 4K use `Performance Patch for 1440p and 4K` and the light grid of that resolution. The normal `Performance Patch` sets 720p in one place that the resolution entries also change, and holds the 1080p light grid.
+- The light grid entries only save draw calls. The game divides the picture into light tiles, 128 x 128 by default (read from the game code); the patch makes one tile as large as the picture. A 1080p grid at a higher resolution loses some speed, not lights. Tried on a PS5 Pro.
+- 60 FPS++, 90 FPS++ and Any Frame Rate already hold the sprint, enemy AI, grass and camera fixes. The three separate speed fixes are only for `60 FPS (With Deltatime)`.
 - `Restore Change Appearance Feature` and `Timing Fix` cannot be on together.
 - `Wind Phase Fix` was made for 60 FPS++. It is not tested at 90.
 - `Larger Frame Heaps + More Render Commands` needs 2 MiB more graphics memory. The game may not start with it.
@@ -56,7 +73,7 @@ The last line replaces the switches of all PS4 games.
 
 ## Files
 
-- `CUSA03173.xml`: the 28 patches, identical to the file on the PS5 on 2026-12-25. `Extra 3 GB memory` only asks NeoEnabler for the memory and changes no game bytes.
+- `CUSA03173.xml`: the 33 patches. `Disable Motion Gestures` was added on 2026-12-26 and tried on a PS5 Pro. `Extra 3 GB memory` only asks NeoEnabler for the memory and changes no game bytes.
 - `ps5-settings/`: the switches of the working setup.
 - `test_patches.py <eboot.bin>`: checks the patch file against the game program.
 - NeoEnabler source and notes: `tools/neoenabler-14.00`.
@@ -82,4 +99,6 @@ The last line replaces the switches of all PS4 games.
 
 The authors are named in each entry.
 
-90 FPS++ is also by Kyo (shadps4-emu/ps4_cheats), with the bytes unchanged.
+90 FPS++ is also by Kyo (shadps4-emu/ps4_cheats), with the bytes unchanged. Any Frame Rate is built on Kyo's 120 FPS++.
+
+deadinside28/bloodborne_pc, Supermedo/bloodborne_pc and vladtepes22/NightwatchCoop were used to cross-check which places depend on the frame rate.
