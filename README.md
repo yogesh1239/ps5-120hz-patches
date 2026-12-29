@@ -14,6 +14,9 @@ These patches target higher frame rates and 120 Hz output on a jailbroken PS5. A
 | [Demon's Souls](demons-souls/) (PPSA01341) | 01.007.000 | 120 Hz output, frame rate unlocked, game speed, physics and movies follow the real time | Experimental. Works on PS5 Pro, firmware 14.00 only, 102.7 fps measured in one place. Movies and long play not checked. |
 | [Denshattack!](denshattack/) (PPSA29952) | 01.001.000 | 120 Hz output, frame rate limit removed | Works on PS5 Pro, firmware 14.00. Frame rate not measured. |
 | [Ghost of Tsushima Director's Cut](ghost-of-tsushima/) (PPSA02225) | 02.024.000 | 120 Hz output, which also lifts the 60 fps limit | Experimental. Ran on PS5 Pro, firmware 14.00, 90+ fps seen, not measured. Clouds may move too fast. |
+| [Saros](saros/) (PPSA07631) | 01.005.002 | 120 Hz output, frame rate unlocked, automatic resolution aims at 90 instead of 60 fps | Experimental. Works on PS5 Pro, firmware 14.00, 92.5 fps measured in one place. Long play not checked. |
+| [Ghost of Yotei](ghost-of-yotei/) (PPSA26344) | 02.002.000 | Makes the greyed-out VRR section and Uncapped selectable | Works on PS5 Pro, firmware 14.00, 87 fps measured in one place. Also needs a Patch Manager that keeps the game's own VRR type. |
+| [DRAGON BALL: Sparking! ZERO](dragon-ball-sparking-zero/) (PPSA15210) | 03.000.005 | 120 Hz output, frame rate unlocked, optional lower automatic resolution. Offline only | Experimental. An older version ran on PS5 Pro, firmware 14.00, at 80 to 85 fps. The current version is not checked on the PS5. |
 | [Oblivion Remastered](oblivion-remastered/) (PPSA21203) | 01.512.105 | Stutter fixes, optional 120 Hz | Unfinished, only partly tested |
 
 PS4 games on a PS5 Pro, as memory patches for Illusion Patch Manager:

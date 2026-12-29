@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <TitleID>
+    <ID>PPSA26344</ID>
+  </TitleID>
+  <Metadata Title="Ghost of Yotei" Name="VRR and Uncapped options selectable" Note="Puts back four display calls that are missing in this copy of the game. Needs a 120 Hz VRR screen. Restart the game after switching." Author="PS5-Workspace" PatchVer="0.1" AppVer="02.002.000" AppElf="eboot.bin" isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="09 01 48 89 fb 48 8b 00 48 89 45 d0 90 90 90 90 90 e8 91 83 31 ff 48 8d 3d 0a 84 00 00" Offset="0xc" Value="e85683a000" />
+      <Line Type="mask" Address="c5 fc 11 8b d0 ed 32 00 48 89 4b 24 90 90 90 90 90 83 bd 24 fc ff ff 02 0f 94 83 e8 ea" Offset="0xc" Value="e8f082a000" />
+      <Line Type="mask" Address="45 d0 c6 87 c9 00 00 00 01 8b 7f 30 90 90 90 90 90 83 bd 04 ff ff ff 02 0f 94 83 e8 ea" Offset="0xc" Value="e8f26fa000" />
+      <Line Type="mask" Address="32 00 8b 7b 30 48 8d b5 50 ff ff ff 90 90 90 90 90 f6 85 60 ff ff ff 10 75 0c c7 83 2c" Offset="0xc" Value="e81863a000" />
+    </PatchList>
+  </Metadata>
+</Patch>

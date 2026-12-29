@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <TitleID>
+    <ID>PPSA15210</ID>
+  </TitleID>
+  <Metadata Title="DRAGON BALL: Sparking! ZERO" Name="Unlocked frame rate (120 Hz output)" NeoRequires="120hz" Note="Experimental. Offline only. Needs a 120 Hz screen, best with VRR. Restart the game after switching." Author="PS5-Workspace" PatchVer="0.2" AppVer="03.000.005" AppElf="eboot.bin" isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="54 e8 02 50 02 00 84 c0 74 4b 4c 8d b5 e0 fd ff ff c5 f8 57 c0 c5 fc 11 85 00 fe ff ff c5 fc 11" Offset="0x8" Value="9090" />
+      <Line Type="mask" Address="0c 0b 06 48 85 ff 74 17 48 8b 07 ff 90 90 00 00 00 41 89 c7 44 38 7b 68 75 12 e9 90 00 00 00 45" Offset="0x8" Value="833dba63f80578410f94c790" />
+      <Line Type="mask" Address="c1 b8 3c 00 00 00 84 c9 74 06 8b 05 69 15 f6 05 48 83 c4 08 5b 5d c3 b8 3c 00 00 00 48 83 c4 08" Offset="0x8" Value="9090" />
+      <Line Type="mask" Address="31 c0 83 39 78 0f 9d c0 23 05 df 48 a2 05 89 05 d9 48 a2 05 3b 05 cf 48 a2 05 74 1f 55 48 89 e5" Offset="0x8" Value="909090909090" />
+      <Line Type="mask" Address="74 20 f6 81 c4 09 00 00 40 b0 01 74 13 c5 fa 10 05 c6 ce 99 04 c5 f8 2e 81 c8 09 00 00 0f 95 c0" Offset="0x8" Value="00" />
+      <Line Type="mask" Address="74 26 f6 81 c4 09 00 00 40 74 1d c5 fa 10 05 bf f4 4e 04 c5 f8 2e 81 c8 09 00 00 0f 96 c1 45 85" Offset="0x8" Value="00" />
+      <Line Type="mask" Address="eb 0b f6 80 c4 09 00 00 40 41 0f 94 c7 c5 fa 10 80 38 0b 00 00 c5 fa 5d 0d a0 5b 35 02 c5 fa 10" Offset="0x8" Value="00" />
+      <Line Type="mask" Address="17 41 f6 85 c4 09 00 00 40 75 17 48 8d 05 5d 7b 83 03 c5 fb 10 00 eb 23 c5 fb 10 05 57 b8 b6 03" Offset="0x8" Value="00" />
+      <Line Type="mask" Address="00 41 f6 85 c4 09 00 00 40 74 09 c4 c1 7a 10 85 c8 09 00 00 c5 f0 57 c9 c5 f8 2e c1 76 19 c5 fa" Offset="0x8" Value="00" />
+      <Line Type="mask" Address="00 41 f6 85 c4 09 00 00 40 4c 8d 3d e4 de 98 03 c5 d9 57 e4 75 1c c5 fb 10 5d 80 c5 ea 5a c2 41" Offset="0x8" Value="00" />
+      <Line Type="mask" Address="c2 41 f6 85 c4 09 00 00 40 c5 db 5c c0 74 51 e9 53 02 00 00 c4 c1 7a 10 85 c8 09 00 00 c5 fa 10" Offset="0x8" Value="00" />
+      <Line Type="mask" Address="c2 41 f6 85 c4 09 00 00 40 c5 db 5c c0 0f 85 07 02 00 00 c4 c1 7b 10 0f c5 f3 5c 0d 79 b5 b6 03" Offset="0x8" Value="00" />
+      <Line Type="mask" Address="01 41 f6 85 c4 09 00 00 40 c5 f9 5c 05 78 4d d9 01 c5 f9 c6 c8 01 c5 f3 58 c0 c5 fb 59 03 c5 fb" Offset="0x8" Value="00" />
+      <Line Type="mask" Address="c2 41 f6 85 c4 09 00 00 40 c5 db 5c c0 0f 84 f9 fd ff ff c4 c1 7a 10 8d c8 09 00 00 c5 fb 10 15" Offset="0x8" Value="00" />
+      <Line Type="mask" Address="c0 74 51 e9 53 02 00 00 c4 c1 7a 10 85 c8 09 00 00 c5 fa 10 4d 90 c5 fb 10 5d 80 c5 f8 2e c8 75 1d c5 fb 10 0d 39 21 da 01 c5 fa 5a c0 c5 f3 5e c0 c5 fb 58 05 a1 b5 b6 03 c4 c1 7b 11 07 c5 ea 5a c2 41 f6 85" Offset="0x8" Value="488d0dc3788303c5fb5a01c5fa5d05cb7dd901c5fa1105cbb5b603e9be030000c5fa1015beb5b603c5ea5915e262d901e9490d2afd" />
+      <Line Type="mask" Address="48 89 51 08 c6 41 10 01 48 8d 0d ec 74 83 03 48 8d 05 fd da 98 03 c5 fb 10 01 c5 fb 58 00 c5 fb" Offset="0x8" Value="e924fcffff9090" />
+      <Line Type="mask" Address="07 c5 fa 10 45 e4 eb 08 c5 fa 10 05 59 fb ce 04 c5 fa 58 83 08 05 00 00 c5 fa 11 83 08 05 00 00" Offset="0x8" Value="c5fa10058daeab06" />
+      <Line Type="mask" Address="4b 48 02 00 84 c0 74 10 c5 fa 10 05 77 63 bc 04 c5 fa 11 85 28 ff ff ff 4c 8b b3 70 03 00 00 4d" Offset="0x8" Value="c5fa1005ab169906" />
+      <Line Type="mask" Address="0a 05 c5 f8 2e c8 76 14 c5 fa 58 05 54 e3 0a 05 31 c0 c5 fa 11 43 2c 5b 41 5e 5d c3 4c 89 f7 e8" Offset="0x8" Value="c5fa58058896e706" />
+      <Line Type="mask" Address="25 00 00 45 84 ed 74 1e c5 fa 58 0d 0a 93 ed 04 c5 fa 10 83 64 25 00 00 c5 f2 5d c8 c5 fa 11 8b" Offset="0x8" Value="c5fa580d3e46ca06" />
+      <Line Type="mask" Address="11 8b 60 25 00 00 eb 20 c5 fa 58 05 84 9d ed 04 c5 f0 57 c9 c5 fa 5f c9 c5 fa 11 8b 60 25 00 00" Offset="0x8" Value="c5fa5c052046ca06" />
+      <Line Type="mask" Address="03 00 00 45 84 ff 74 41 c5 fa 58 15 f0 f4 af 04 c4 c1 7a 10 9e 04 04 00 00 c5 f8 2e ca 77 11 c5" Offset="0x8" Value="c5fa581524a88c06" />
+      <Line Type="mask" Address="00 00 c5 f8 2e ca 77 11 c5 e2 58 1d d9 f4 af 04 c4 c1 7a 11 9e 04 04 00 00 c5 f8 2e 1d bc f8 af" Offset="0x8" Value="c5e2581d0da88c06" />
+      <Line Type="mask" Address="33 33 33 3f b1 01 eb 15 c5 fa 58 15 47 ff af 04 41 c7 86 04 04 00 00 00 00 00 00 31 c9 c5 ea 5d" Offset="0x8" Value="c5fa5c15e3a78c06" />
+      <Line Type="mask" Address="00 04 00 00 84 c0 74 37 c5 fa 10 15 dc f7 af 04 c4 c1 6a 58 9e 04 04 00 00 c5 fa 10 83 f8 03 00" Offset="0x8" Value="e9a5f2d502909090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="DRAGON BALL: Sparking! ZERO" Name="Lower automatic resolution (aims at 120 instead of 60)" NeoRequires="120hz" Note="Use it together with the unlocked frame rate. The picture gets softer in heavy scenes. Restart the game after switching." Author="PS5-Workspace" PatchVer="0.2" AppVer="03.000.005" AppElf="eboot.bin" isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="0a e8 1f 2f f7 fd 34 01 0f b6 c0 c4 c1 7a 10 04 86 c5 fa 5e 05 f4 b8 3d 02 4c 8b 35 b5 5f 17 04" Offset="0x8" Value="c743080000003f9090" />
+      <Line Type="mask" Address="02 4c 8b 35 b5 5f 17 04 c5 fa 11 43 08 e8 ab 61 f7 fd 84 c0 74 04 31 c0 eb 0a e8 ee 2e f7 fd 34" Offset="0x8" Value="0f1f440000" />
+      <Line Type="mask" Address="0a e8 98 2e f7 fd 34 01 0f b6 c0 c4 c1 7a 10 04 86 4c 8b 35 de 5f 17 04 c5 fa 11 43 10 e8 2c 61" Offset="0x8" Value="c7431066660e419090" />
+      <Line Type="mask" Address="90 4c 8b 35 de 5f 17 04 c5 fa 11 43 10 e8 2c 61 f7 fd 84 c0 74 04 31 c0 eb 0a e8 6f 2e f7 fd 34" Offset="0x8" Value="0f1f440000" />
+    </PatchList>
+  </Metadata>
+</Patch>
