@@ -5,7 +5,8 @@ These patches target higher frame rates and 120 Hz output on a jailbroken PS5. A
 | Game | Version | What it does | Status |
 |-|-|-|-|
 | [Elden Ring](elden-ring/) (PPSA04609) | 01.018.001 | Dynamic 1260p–1620p or fixed 1440p, optional 120 FPS target and 120 Hz request | Experimental. Dynamic mode tested locally only. |
-| [Silent Hill f](silent-hill-f/) (PPSA21159) | 01.003.000 | 120 Hz output, frame rate unlocked up to 120 fps | Tested on PS5 Pro, firmware 14.00 |
+| [Silent Hill f](silent-hill-f/) (PPSA21159) | 01.003.000 | 120 Hz output, frame rate unlocked up to 120 fps, optional lower automatic resolution | Tested on PS5 Pro, firmware 14.00. The resolution patch only in a short run. |
+| [Silent Hill: Townfall](silent-hill-townfall/) (PPSA33286) | 02.003.000 | 120 Hz output, frame rate limit raised to 120 fps in Performance mode, optional lower automatic resolution | Experimental. One short run on PS5 Pro, firmware 14.00. Frame rate not measured. |
 | [Lost Soul Aside](lost-soul-aside/) (PPSA26358) | 01.102.000 | 120 Hz output, frame rate unlocked up to 120 fps | Tested on PS5 Pro, firmware 14.00 |
 | [Scarlet Nexus](scarlet-nexus/) (PPSA02174) | 01.008.000 | Requests 120 Hz output and adjusts frame timing for up to 120 fps | Tested on PS5 as a package |
 | [Granblue Fantasy: Relink](granblue-fantasy-relink/) (PPSA06955) | 02.000.006 | 120 Hz output, frame rate limit raised to 120 fps | Tested on PS5 Pro, firmware 14.00, about 90 fps |

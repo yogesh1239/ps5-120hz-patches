@@ -37,6 +37,21 @@ No extra 120 Hz payload is needed: the game asks for 120 Hz itself.
 
 To go back, install the game without the patch.
 
+## Lower automatic resolution (optional, no repackaging)
+
+`PPSA21159.xml`, version 0.1. Started on the PS5 Pro (14.00) with the switch on, 2026-12-29: about 50 seconds, no crash, looked fine. Frame rate with this file not measured, long play not checked. Also tested on the PC with the game's own function (`build_xml.py`). For the installed 120 fps version.
+
+The game draws at 40 to 100 % of 2560x1440 and aims at 16.7 ms per picture with a 10 % margin, about 67 fps. With this entry it aims at 11.1 ms, about 100 fps. The picture gets softer in heavy scenes.
+
+1. Put `PPSA21159.xml` in `/data/user/patches/xml_prospero/` on the PS5.
+2. Switch on **Lower automatic resolution** in Patch Manager and restart the game.
+
+Measured on 2026-12-29 (PS5 Pro, 14.00, 30 s each) by changing the setting in the running game: 72.5 fps before, 100.6 fps after. The scenes may differ.
+
+- The game writes `r.DynamicRes.FrameTimeBudget` itself: 16.7 in normal play, 41.7 in some scenes (probably cutscenes). So a change of the setting is lost; the patch changes the value where it is used (`0x28ddd90`, 74 bytes): below 20 ms it becomes 2/3, else it stays.
+- `r.DynamicRes.OverBudgetGPUHeadRoomPercentage` (0 in this game) no longer has an effect.
+- Build and test: `python3 -I build_xml.py mem.bin`, with `mem.bin`, the main program read from the running game's memory (the tool is not in this repository).
+
 ## What to expect
 
 - **The patch leaves resolution settings alone.** The game's own dynamic resolution still decides the picture, and heavy scenes can run well below 120 fps. VRR helps if your screen has it.

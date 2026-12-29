@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <TitleID>
+    <ID>PPSA33286</ID>
+  </TitleID>
+  <Metadata Title="SILENT HILL: Townfall" Name="Unlocked frame rate (120 Hz output)" Note="Experimental. For Performance mode. Quality mode loses its 30 fps limit too. Needs a 120 Hz screen, best with VRR. Restart the game after switching." Author="PS5-Workspace" PatchVer="0.1" AppVer="02.003.000" AppElf="eboot.bin" isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="07 ff 90 c0 00 00 00 89 c1 b8 3c 00 00 00 84 c9 74 06 8b 05 e1 cf 2c 09 48 83 c4 08 5b 5d c3 b8" Offset="0x10" Value="9090" />
+      <Line Type="mask" Address="ec 02 48 8d 7d c8 ba 0b 00 00 00 e8 f9 43 95 fb bf 3c 00 00 00 e9 e7 00 00 00 48 8d 3d 08 ee f1" Offset="0x10" Value="bf78000000" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="SILENT HILL: Townfall" Name="Lower automatic resolution (aims at about 94 instead of 62)" Note="Use it together with the unlocked frame rate. The picture gets softer in heavy scenes. Restart the game after switching." Author="PS5-Workspace" PatchVer="0.1" AppVer="02.003.000" AppElf="eboot.bin" isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="e8 2b 85 14 fd 34 01 0f b6 c0 c4 c1 7a 10 04 86 4c 8b 35 39 da 5a 06 c5 fa 11 45 ec e8 1f b8 14" Offset="0x10" Value="b80000a041c5f96ec8c5f82fc1730db8abaa2a3fc5f96ec8c5fa59c1c5fa1143144c8b3590da5a06eb20cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc" />
+    </PatchList>
+  </Metadata>
+</Patch>

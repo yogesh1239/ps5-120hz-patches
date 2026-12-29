@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <TitleID>
+    <ID>PPSA21159</ID>
+  </TitleID>
+  <Metadata Title="SILENT HILL f" Name="Lower automatic resolution (aims at about 100 instead of 67)" Note="For the 120 fps version of the game, best with VRR. The picture gets softer in heavy scenes. Scenes that the game slows down itself keep their target. Restart the game after switching." Author="PS5-Workspace" PatchVer="0.1" AppVer="01.003.000" AppElf="eboot.bin" isEnabled="false">
+    <PatchList>
+      <Line Type="mask" Address="e8 1b 91 7c fd 34 01 0f b6 c0 c4 c1 7a 10 04 86 4c 8b 35 d9 dc 47 05 c5 fa 11 45 ec e8 cf c2 7c" Offset="0x10" Value="b80000a041c5f96ec8c5f82fc1730db8abaa2a3fc5f96ec8c5fa59c1c5fa1143144c8b3530dd4705eb20cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc" />
+    </PatchList>
+  </Metadata>
+</Patch>
